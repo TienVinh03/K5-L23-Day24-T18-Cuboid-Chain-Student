@@ -9,7 +9,7 @@ Bảng đếm nguồn T theo scripts/audit_report.py. Các dòng PL được bá
 | Tác giả | E1 | E2 | E3 | E4 | E5 | E6 | E7 | E8 | Tổng |
 | --- | ---: | ---: | ---: | ---: | ---: | ---: | ---: | ---: | ---: |
 | VINH | 2 | 0 | 0 | 0 | 1 | 0 | 0 | 0 | 3 |
-| DUNG | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 |
+| DUNG | 0 | 3 | 2 | 1 | 0 | 0 | 0 | 0 | 6 |
 | NAM | 0 | 0 | 1 | 1 | 13 | 3 | 0 | 0 | 18 |
 | KHOI | 1 | 0 | 0 | 1 | 0 | 0 | 0 | 0 | 2 |
 | MANH | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 |
@@ -33,7 +33,7 @@ Các mục tiêu dưới đây chờ thành viên xác nhận trước vòng 2. 
 | Thành viên | Bằng chứng vòng 1 | Hành động | Mục tiêu đề xuất |
 | --- | --- | --- | --- |
 | VINH | 2 dòng E1 nguồn T trong L1 | Kiểm đầu/đuôi bằng camera trước lưu | E1 nguồn T ≤1 ca trên cùng 6 frame ở vòng 2 |
-| DUNG | Audit có 15 dòng do DUNG kiểm, chưa có audit K1/K2 L2 | Hoàn tất bàn giao L2 và chốt baseline từ người kiểm | Chờ baseline, chốt trước vòng 2 |
+| DUNG | L2: 10 E2 (7 PL, 3 T), 2 E3, 1 E4; 95 hộp/6 frame | Kiểm Side/Front từng hộp với nền cục bộ | E2 còn tồn sau T ≤5 ca/6 frame, từ baseline 10; xem DUNG-cai-thien.md |
 | NAM | 13 E5 nguồn T trên L3 | Quét camera từng frame và đối chiếu hộp còn thiếu | E5 nguồn T ≤6 ca trên cùng 6 frame ở vòng 2 |
 | KHOI | K2 phát hiện 3 ca E3/E4/E6 còn lại sau K1 L3 | Kiểm kích thước, lớp và nền trên từng hộp trước chuyền | Còn tồn sau K1 ≤1 ca trên cùng L3, đối chiếu vai đổi ở vòng 2 |
 | MANH | 6 ca phát hiện trong hai lượt kiểm, L5 chưa có audit K1/K2 | Kiểm cây, lan can, ego và ghi đủ các cờ được giữ | Chờ baseline lỗi E6 L5 từ người kiểm, dự kiến giảm 50% khi baseline >0 |
@@ -47,3 +47,5 @@ Việc đổi K1/K2 ở vòng 2 làm thay đổi người nhận vai. Khi so c�
 - 2 E4 trong 40 dòng audit làm căn cứ ĐX-T18-03 về lớp xe lớn và người đi xe.
 
 Ba đề xuất đang cho_duyet trong cr_form.csv. Chưa có người duyệt trong hồ sơ.
+
+Cập nhật riêng DUNG ngày 11/12: thêm 13 dòng audit L2, tổng audit hiện 53 dòng. Các tổng khác ở đầu báo cáo là bản tổng hợp 40 dòng trước cập nhật này. Chi tiết: `DUNG-cai-thien.md`.
