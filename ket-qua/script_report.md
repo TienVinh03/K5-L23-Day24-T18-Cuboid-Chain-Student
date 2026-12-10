@@ -66,7 +66,7 @@ Sau khi NAM sửa tiếp trên CVAT: export được **80 hộp**; thêm 4, xóa
 R_CENTER=59, R_DAY=11, R_AXIS=2, R_SIZE=2. Chưa xác minh tất cả cờ và
 không gọi các cờ chưa khớp audit là cờ nhầm. Bản tác giả trước được giữ
 trong `history/`, bản hiện hành là `snapshots/r1_L3_T.csv`.
-Chi tiết: [báo cáo revision 01](nam_user_revision_01_report.md).
+Chi tiết: `nam_user_revision_01_report.md` (tệp tham chiếu lịch sử chưa có trong checkout).
 
 Tests không chứng minh chất lượng nhãn hay precision thực tế. Chưa có ví dụ
 cờ đúng/cờ nhầm đã xác minh trong CVAT; khi có dữ liệu, bổ sung tối đa
@@ -93,47 +93,50 @@ trong `audit_ngoai_mau`; không tính vào recall các lỗi hộp so được.
 Code do AI hỗ trợ theo yêu cầu NAM. Nhóm chạy synthetic tests, đối chiếu
 ngưỡng với guideline đã duyệt, rồi kiểm từng cờ mới trên dữ liệu local và
 camera trước khi dùng làm cổng QC chính thức. Không đổi guideline thay Coach.
-Hướng dẫn và lệnh CMD: [nam_handoff.md](nam_handoff.md).
+Hướng dẫn và lệnh CMD: `nam_handoff.md` (tệp tham chiếu lịch sử chưa có trong checkout).
 
-## Cập nhật đo thực tế ngày 11/12/2026
+## Cập nhật đo đủ đầu vào vòng 1 · 11/12/2026
 
-Đã chạy sáu luật hiện có trên 8/10 snapshot T/K1 của L1–L5. Hai bản còn thiếu là r1_L2_K1.csv và r1_L5_K1.csv. Kết quả là đo một phần vòng 1.
+Mục cập nhật này thay số đo một phần 8/10 snapshot trước đây. Hai tệp `script_eval_r1_partial.json` và `flags_eval_r1_partial.csv` được giữ để truy vết lịch sử, không dùng làm số hiện hành. Đã chạy đủ **10/10 snapshot T/K1** L1–L5 với 90 dòng audit; bản K1 L5 hiện 100 hộp đã đồng bộ. Lượt K2 L1/L5 còn thiếu nên chưa khóa vòng 1, dù đủ đầu vào cho evaluator.
 
-Nguồn số đo nằm trong script_eval_r1_partial.json và flags_eval_r1_partial.csv. Cách tính dùng load_checks và run_rules của scripts/script_eval.py, cùng khóa snapshot/frame/ID/mã lỗi và cách đếm của evaluator. Mỗi snapshot đã có đều được chạy, kể cả khi audit chưa ghi lỗi cho phần việc đó.
+Nguồn hiện hành: [script_eval_r1.json](script_eval_r1.json), [flags_eval_r1.csv](flags_eval_r1.csv). Lệnh thực chạy:
 
-| Chỉ số | Tử số / mẫu số | Giá trị |
+```powershell
+E:\Programs\Python312\python.exe -X utf8 scripts/script_eval.py ket-qua/checks.py ket-qua/audit_log_r1.csv --snapshots ket-qua/snapshots --data-vf E:\Downloads_C\Data-VF\Data-VF --round 1 --schedule ket-qua/schedule.csv --out ket-qua/script_eval_r1.json --flags-out ket-qua/flags_eval_r1.csv
+```
+
+| Chỉ số | Tử số/mẫu số | Giá trị |
 | --- | --- | --- |
-| Snapshot đã chạy | 8/10 | 80% phạm vi T/K1 |
-| Recall trên lỗi có hộp đối chiếu được | 4/26 | 15,38% |
-| Precision tối thiểu theo audit hiện có | 4/666 | 0,60% |
-| E5 ngoài mẫu đối chiếu hộp | 14 dòng | Báo riêng |
-
-Các cờ chưa khớp audit cần được xem lại trước khi kết luận báo nhầm. 14 E5 chưa có ID ở bản trước sửa được báo riêng và được loại khỏi mẫu số recall các lỗi có hộp.
+| Snapshot T/K1 đã chạy | 10/10 | 100% đầu vào đo vòng 1 |
+| Recall lỗi có hộp đối chiếu | 16/75 | 21,33% |
+| Precision tối thiểu | 16/860 | 1,86% |
+| E5 không có hộp ở bản trước sửa | 15 dòng | Báo riêng, ngoài mẫu số recall hộp |
 
 | Luật | Cờ | Khớp audit | Precision tối thiểu |
 | --- | ---: | ---: | --- |
-| R_DAY | 104 | 0 | 0/104 |
-| R_SIZE | 12 | 1 | 1/12 = 8,33% |
+| R_DAY | 134 | 10 | 10/134 = 7,46% |
+| R_SIZE | 15 | 3 | 3/15 = 20,00% |
 | R_PTS | 0 | 0 | null, mẫu số cờ bằng 0 |
 | R_OVERLAP | 0 | 0 | null, mẫu số cờ bằng 0 |
-| R_AXIS | 12 | 3 | 3/12 = 25% |
-| R_CENTER | 538 | 0 | 0/538 |
+| R_AXIS | 17 | 3 | 3/17 = 17,65% |
+| R_CENTER | 694 | 0 | 0/694 |
 
-Trong phạm vi audit hiện có, R_AXIS có precision tối thiểu cao nhất là 3/12. Hai lỗi E4 và 14 lỗi E6 có hộp đối chiếu được đều chưa được script bắt đúng mã. Recall E3 là 1/1, E1 là 3/9. Recall E2/E7 là null vì chưa có audit tương ứng trong mẫu đối chiếu.
+R_SIZE có precision tối thiểu cao nhất trên audit hiện có, 3/15. R_DAY khớp nhiều lỗi nhất, 10. Recall E1=3/16, E2=10/10, E3=3/3, E4=0/4, E6=0/42. E7 chưa có audit đối chiếu, recall `null`. E5 cần quét tìm vật ngoài hộp, không được tính vào recall lỗi có ID. Cờ chưa khớp audit có thể là lỗi người kiểm bỏ sót; không gọi toàn bộ 844 cờ này là cờ nhầm.
 
 ### Ca đã đối chiếu camera và điểm
 
-- R_AXIS bắt đúng E1 tại r1_L4_T, s04f22/12403. Trục điểm lệch hướng hộp khoảng 49°, camera thấy đầu xe và đèn trước.
-- R_SIZE bắt đúng E3 tại r1_L3_K1, s01f22/3744. Bus cao 2,275 m cắt phần nóc. Bản sửa offline nâng lên 3,35 m và giữ đáy.
-- R_AXIS báo nhầm tại r1_L3_K1, s01f22/3713. Camera thấy đèn hậu và lốp dự phòng SUV. PCA lấy trục ngang của mặt đuôi.
-- R_PTS bỏ qua hai hộp ma đã xác minh vì hộp chứa 27 và 36 điểm. Camera cho thấy hàng rào hoặc thân cây.
+- R_AXIS bắt đúng E1 tại r1_L4_T, s04f22/12403: hướng cũ lệch khoảng 49°, camera xác nhận đầu xe; đã sửa offline.
+- R_SIZE bắt đúng E3 tại r1_L3_K1, s01f22/3744: Bus cao 2,275 m cắt nóc; đã nâng lên 3,35 m, giữ đáy trong bản sửa offline.
+- R_AXIS báo nhầm ở r1_L3_K1, s01f22/3713: camera thấy đèn hậu/lốp dự phòng, PCA lấy trục ngang mặt đuôi SUV.
+- R_PTS bỏ qua hộp ma đã xác minh có 27/36 điểm; điểm trên hàng rào/cây không chứng minh là xe.
+- Năm E1 +180° L5 do Vinh phát hiện cần camera; PCA trục không phân biệt hướng đầu/đuôi. MANH đã áp dụng và lưu CVAT.
 
-Đã chạy cổng script trên bản L5 T hiện tại gồm 127 hộp, có 128 cờ (92 R_CENTER, 32 R_DAY, 4 R_AXIS). Cờ của Truck còn được giữ và ghi lý do trong MANH-tien-do.md. Các bước này thuộc vòng 1.
+### Cổng script K1 L5 sau đồng bộ
 
-### Vòng 2
+100 hộp, sáu luật, 106 cờ: R_CENTER=82, R_DAY=20, R_AXIS=4. Cyclist mới 8879 không có cờ. Truck nguồn 8673 còn R_CENTER vì điểm tập trung trên mặt thùng nhìn thấy; giữ tâm bao toàn thân đã đối chiếu cam05/cam09, không kéo tâm vào một mặt. [Báo cáo nhận phản hồi](MANH-L5-sync-r1.md) ghi nguyên nhân giữ cờ và 26 ứng viên chuyển K2.
 
-Hiện có 0/15 snapshot vòng 2 và audit_log_r2.csv có 0 dòng sự kiện. Chưa có số đo vòng 2 để tính recall, precision hoặc cải thiện giữa hai vòng. Cần chạy evaluator trên đủ T/K1 của vòng 2 sau khi nhóm lưu các snapshot đó.
+### Vòng 2 và môi trường
 
-### Kiểm tra môi trường hiện tại
+0/15 snapshot r2, audit vòng 2 chưa có sự kiện, nên chưa có recall/precision hoặc số cải thiện giữa hai vòng. Cần đo trên đúng T/K1 vòng 2 khi có đầu vào thật.
 
-Bộ kiểm tra có trong checkout hiện tại chạy đạt 18/18 ca với Python 3.12 và PYTHONUTF8=1. Các số synthetic và môi trường lịch sử phía trên được giữ theo bản báo cáo NAM trước đó. Các ví dụ thực tế và chỉ số cập nhật ở mục này dùng dữ liệu Data-VF cùng snapshot đã lưu.
+Bộ kiểm công cụ đạt 18/18 trên Python 3.12 với `PYTHONUTF8=1` để cả tiến trình con dùng UTF-8 trên Windows. Các thử nghiệm synthetic/môi trường lịch sử phía trên được giữ theo báo cáo Nam; chúng không chứng nhận chất lượng mọi nhãn hoặc ngưỡng guideline đã được Coach duyệt.

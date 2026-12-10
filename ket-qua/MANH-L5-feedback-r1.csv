@@ -1,0 +1,62 @@
+frame,source_id,cvat_id,ma_loi,action,status,nguoi_kiem,nguoi_thao_tac,ghi_chu
+s01f30,8622,,E6,delete,da_luu_CVAT,VINH,MANH,"cam06/cam05: thân cây và bụi cây, không có người/xe. Điểm trong hộp: 86."
+s01f30,8623,,E6,delete,da_luu_CVAT,VINH,MANH,"cam06/cam05: thân cây và giá chống cây, không có người đi xe. Điểm trong hộp: 124."
+s01f30,8624,,E6,delete,da_luu_CVAT,VINH,MANH,"cam07/cam08: gốc cây và bụi đỏ, không có người/xe. Điểm trong hộp: 510."
+s01f30,8625,,E6,delete,da_luu_CVAT,VINH,MANH,"cam06: giá chống cây và bụi cây, không có người/xe. Điểm trong hộp: 113."
+s01f30,8627,,E6,delete,da_luu_CVAT,VINH,MANH,"cam09/cam05: cây và nền tối, không có người/xe. Điểm trong hộp: 56."
+s01f30,8628,,E6,delete,da_luu_CVAT,VINH,MANH,"cam01/cam06: gốc cây/giá chống cây, không có người/xe. Điểm trong hộp: 55."
+s01f30,8629,,E6,delete,da_luu_CVAT,VINH,MANH,"cam06/cam05: thân cây và bụi, không có người/xe. Điểm trong hộp: 109."
+s01f30,8630,,E6,delete,da_luu_CVAT,VINH,MANH,"cam03/cam01: dãy xe hai bánh đỗ không có người, không phải Car. Điểm trong hộp: 60."
+s01f30,8631,,E6,delete,da_luu_CVAT,VINH,MANH,"cam06/cam05: hàng cây và nền, không có người/xe. Điểm trong hộp: 134."
+s03f18,8637,8859,E1,yaw,da_luu_CVAT,VINH,MANH,"cam09/cam05 thấy lưới tản nhiệt và đèn trước của minivan phía sau ego; yaw 89,4° chỉ về phía đuôi, cần đảo 180°."
+s03f18,8645,8867,E1,yaw,da_luu_CVAT,VINH,MANH,"cam09/cam05 thấy đầu minivan ở phía sau ego; yaw 84,2° hướng ra sau, cần đảo 180°."
+s04f08,8658,8884,E1,yaw,da_luu_CVAT,VINH,MANH,"cam03/cam01 thấy lưới tản nhiệt/đèn trước xe ở làn đối diện phía trước ego; yaw 270,4° ngược đầu, đảo 180°."
+s04f08,8662,8888,E1,yaw,da_luu_CVAT,VINH,MANH,"cam03/cam01 thấy kính sau và đèn hậu xe taxi xanh phía trước ego; yaw 94° chỉ về ego, đảo 180°."
+s04f08,8669,,E6,delete,da_luu_CVAT,VINH,MANH,"cam09/cam08: cây và bụi xanh, không có người đi xe. Điểm trong hộp: 48."
+s04f08,8670,,E6,delete,da_luu_CVAT,VINH,MANH,"cam05/cam06: hàng rào vàng, không có người/xe. Điểm trong hộp: 180."
+s04f08,8671,,E6,delete,da_luu_CVAT,VINH,MANH,"cam05/cam06: cây/bảng nền phía trên rào, không có Car tương ứng tại cụm điểm. Điểm trong hộp: 55."
+s04f08,8672,,E6,delete,da_luu_CVAT,VINH,MANH,"cam01/cam06: hàng rào xanh và cây, không có Car tại vị trí hộp. Điểm trong hộp: 19."
+s04f08,8674,8896,E1,yaw,da_luu_CVAT,VINH,MANH,"cam03/cam01/cam06 thấy mặt trước xe ở phía trước ego; điểm trong hộp tập trung trên mặt trước xe sáng màu bên cạnh/sau xe đen 8664, không phải một hộp trùng tâm 8664. Đảo yaw 263,0° thành 83,0°; giữ hình học, cần kiểm tiếp độ khít."
+s05f05,8685,,E6,delete,da_luu_CVAT,VINH,MANH,cam05/cam06: hộp bao mặt bụi cây đỏ sát dải phân cách; xe thật ở làn xa nằm ngoài cụm điểm của hộp. Điểm trong hộp: 710.
+s05f05,8691,,E6,delete,da_luu_CVAT,VINH,MANH,cam09: thân cây sơn trắng và nền; cam08 bị MPV gần che; không có cụm người/xe tại vị trí hộp. Điểm trong hộp: 80.
+s05f05,8693,,E6,delete,da_luu_CVAT,VINH,MANH,"cam06: bụi cây đỏ, không có người/xe. Điểm trong hộp: 167."
+s05f05,8694,,E6,delete,da_luu_CVAT,VINH,MANH,"cam05: bụi đỏ, không có người/xe; cam09 bị xe gần che. Điểm trong hộp: 148."
+s05f05,8697,,E6,delete,da_luu_CVAT,VINH,MANH,"cam09/cam05: cây và bụi phía sau, không có người đi xe. Điểm trong hộp: 82."
+s05f05,8703,,E6,delete,da_luu_CVAT,VINH,MANH,"cam05: bụi đỏ, không có người đi xe; cam06 bị Buick gần che. Điểm trong hộp: 293."
+s05f29,8711,,E6,delete,da_luu_CVAT,VINH,MANH,"cam05/cam06: hộp ôm mặt bụi xanh sát đường, không phải thân xe. Điểm trong hộp: 665."
+s05f29,8715,,E6,delete,da_luu_CVAT,VINH,MANH,"cam01/cam03: dải cây sát xe ego, không có ô tô tại vị trí hộp. Điểm trong hộp: 1945."
+s05f38,8732,,E6,delete,da_luu_CVAT,VINH,MANH,"cam01/cam07: cây/bụi trong vườn, không có Car tại vị trí hộp. Điểm trong hộp: 53."
+s05f38,8734,,E6,delete,da_luu_CVAT,VINH,MANH,"cam08/cam07: bụi xanh, không có Car. Điểm trong hộp: 143."
+s05f38,8735,,E6,delete,da_luu_CVAT,VINH,MANH,"cam01/cam06: bụi đỏ sát xe ego, không có Car. Điểm trong hộp: 1106."
+s05f38,8738,,E6,delete,da_luu_CVAT,VINH,MANH,"cam07/cam08: thân cây sơn trắng và bụi, không có Car. Điểm trong hộp: 125."
+s05f38,8739,,E6,delete,da_luu_CVAT,VINH,MANH,"cam06/cam05: bụi đỏ, không có Car. Điểm trong hộp: 17."
+s05f38,8740,,E6,delete,da_luu_CVAT,VINH,MANH,"cam05/cam06: bụi đỏ, không có người đi xe. Điểm trong hộp: 76."
+s05f38,8742,,E6,delete,da_luu_CVAT,VINH,MANH,"cam08/cam09: cây sơn trắng và bụi, không có Car. Điểm trong hộp: 169."
+s03f18,8651,8871,E6,retain_pending,giu_nguyen_cho_K2_phan_xu,VINH,MANH,Hộp gần tâm LiDAR bao phần xe ego; cần chốt quy tắc ego trước khi xóa.
+s03f18,8652,8872,E6,retain_pending,giu_nguyen_cho_K2_phan_xu,VINH,MANH,Hộp thứ hai gần tâm LiDAR bao xe ego; cần chốt quy tắc ego.
+s04f08,,,E5,retain_pending,giu_nguyen_cho_K2_phan_xu,VINH,MANH,Có xe buýt xanh và van trắng ở cam06 chưa thấy hộp riêng; cần đo phạm vi và fit cụm điểm.
+s05f05,8745,8919,E3,retain_pending,giu_nguyen_cho_K2_phan_xu,VINH,MANH,"Truck đang dài 4,20 m, chỉ thấy mặt trước và cabin; chưa đủ bằng chứng đuôi để chốt chiều dài."
+s05f05,8699,8916,E6,retain_pending,giu_nguyen_cho_K2_phan_xu,VINH,MANH,Hộp bao xe ego; chờ thống nhất quy tắc ego.
+s05f29,8720,8933,E6,retain_pending,giu_nguyen_cho_K2_phan_xu,VINH,MANH,"Hộp nằm sau sedan gần, hình chiếu bị che; chưa xác minh có xe ở phía sau."
+s05f29,8723,8936,E6,retain_pending,giu_nguyen_cho_K2_phan_xu,VINH,MANH,"Cyclist xa bị sedan gần che, chưa đủ bằng chứng để xóa."
+s05f29,8724,8937,E6,retain_pending,giu_nguyen_cho_K2_phan_xu,VINH,MANH,Hình chiếu vào cây/xe gần; cần phân biệt vật bị che với hộp ma.
+s05f29,8725,8938,E6,retain_pending,giu_nguyen_cho_K2_phan_xu,VINH,MANH,Hình chiếu bị sedan gần che; cần kiểm cụm điểm phía sau.
+s05f29,8726,8939,E6,retain_pending,giu_nguyen_cho_K2_phan_xu,VINH,MANH,"Hình chiếu vào cây/xe gần, cần kiểm điểm trước khi xóa."
+s05f38,8741,8947,E6,retain_pending,giu_nguyen_cho_K2_phan_xu,VINH,MANH,Hộp bao xe ego; chờ thống nhất quy tắc ego.
+s05f38,,,E5,retain_pending,giu_nguyen_cho_K2_phan_xu,VINH,MANH,Hai xe buýt/van xanh phía trước không có hộp; cần xác minh khoảng cách và cụm điểm trong 50 m.
+s05f05,8686,8907,E6,retain_pending,giu_nguyen_cho_K2_phan_xu,VINH,MANH,"Hộp xa chiếu lên Buick gần; cần tách độ sâu, chưa kết luận hộp ma."
+s05f05,8687,8908,E6,retain_pending,giu_nguyen_cho_K2_phan_xu,VINH,MANH,"Cyclist sau dải cây, chưa phân biệt người đi xe với cây/vật bị che."
+s05f05,8688,8909,E6,retain_pending,giu_nguyen_cho_K2_phan_xu,VINH,MANH,Car xa bị Buick gần che; chưa đủ căn cứ xóa.
+s05f05,8689,8910,E6,retain_pending,giu_nguyen_cho_K2_phan_xu,VINH,MANH,Car xa bị xe gần che; cần kiểm cụm điểm độc lập.
+s05f05,8690,8911,E6,retain_pending,giu_nguyen_cho_K2_phan_xu,VINH,MANH,"Car sát 50 m bị xe gần che, chưa đủ căn cứ xóa."
+s05f05,8692,8912,E6,retain_pending,giu_nguyen_cho_K2_phan_xu,VINH,MANH,Cyclist sau MPV gần; kiểm cụm điểm phía sau và người/xe.
+s05f05,8695,8913,E6,retain_pending,giu_nguyen_cho_K2_phan_xu,VINH,MANH,Car xa bị che; không suy hộp ma từ hình chiếu vật gần.
+s05f05,8696,8914,E2,retain_pending,giu_nguyen_cho_K2_phan_xu,VINH,MANH,"Đáy theo percentile nền lệch khoảng 1,28 m; ảnh bị xe gần che. Cần Side/Front để tách lỗi đáy và hộp ma."
+s05f05,8698,8915,E6,retain_pending,giu_nguyen_cho_K2_phan_xu,VINH,MANH,"Car sau MPV gần, cần phân biệt cụm xe độc lập với cạnh xe gần."
+s05f05,8702,8918,E6,retain_pending,giu_nguyen_cho_K2_phan_xu,VINH,MANH,"Car sau Buick, ít điểm nhìn thấy; chưa đủ bằng chứng xóa."
+s05f29,8721,8934,E6,retain_pending,giu_nguyen_cho_K2_phan_xu,VINH,MANH,Ảnh chủ yếu cây và xe gần; cần xác minh vật bị che ở đúng độ sâu trước khi xóa.
+s05f29,8722,8935,E6,retain_pending,giu_nguyen_cho_K2_phan_xu,VINH,MANH,Ảnh chủ yếu cây và xe gần; cần xác minh vật bị che ở đúng độ sâu trước khi xóa.
+s05f38,8733,8945,E2,retain_pending,giu_nguyen_cho_K2_phan_xu,VINH,MANH,"Percentile nền cho gap khoảng 1,14 m; vật nằm sau cây. Chưa dùng percentile làm mặt đường đã xác minh."
+s03f18,8644,8866,E8,retain_pending,giu_nguyen_cho_K2_phan_xu,VINH,MANH,Người bị người gần che một phần; occluded=0. Chờ chốt R-T18-01 rồi xác nhận thuộc tính.
+s03f18,8879,8879,E5,add,da_luu_CVAT,VINH,MANH,"Đã thêm Cyclist 8879 gồm người và scooter; cam07/cam08 xác nhận đầu xe hướng +y; tâm (-10.85,-2.07,-0.67), 1.90x0.75x1.90 m, yaw 1.40 rad, đáy -1.62 m."
+s04f08,8673,8895,E4,refit_reclass,da_luu_CVAT,VINH,MANH,"Đã đổi Car 8673 thành Truck và căn toàn thân trên cam05/cam09 + điểm đúng độ sâu; tâm (14.28,14.85,-0.57), 7.40x2.40x3.24 m, yaw 1.47 rad, đáy -2.19 m."

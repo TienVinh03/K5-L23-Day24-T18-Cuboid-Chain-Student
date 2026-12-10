@@ -1,5 +1,7 @@
 # Vinh · K1 L5 và K2 L4 · 11/12/2026
 
+> Cập nhật tiếp nhận của MANH ngày 11/12/2026: L5 đã đồng bộ CVAT, 99 → 100 hộp sau sửa cả hai lỗi xác nhận còn mở. Xem [báo cáo đồng bộ](MANH-L5-sync-r1.md) và [trạng thái từng ca](MANH-L5-feedback-r1.csv). Phần dưới giữ nguyên hồ sơ phát hiện offline của VINH; L4 chưa đồng bộ ở máy này.
+
 Đã kiểm offline theo yêu cầu của lead VINH bằng snapshot đã push, LiDAR gốc, calibration và camera Data-VF. Có **35 thay đổi trong hai CSV riêng**, **2 lỗi xác nhận chưa sửa** và **44 ca nghi vấn cần kiểm tiếp**. Kết quả có AI hỗ trợ, chưa phải xác nhận nghiệm thu của Vinh; chưa đồng bộ nhãn vào CVAT. Bộ hồ sơ này được bàn giao qua Git để nhóm thấy tiến trình; trạng thái công việc chung ở [TEAM.md](TEAM.md).
 
 ## Phạm vi và đầu vào

@@ -4,7 +4,7 @@ Ngày cập nhật 11/12/2026.
 
 ## Bàn giao L5 vòng 1
 
-Task `DAY24-T18-L5-MANH` ID 48, job 46 trên máy Mạnh. Đã lưu các chỉnh sửa và đối chiếu snapshot với API annotation của CVAT. [Mở job L5](http://localhost:8080/tasks/48/jobs/46)
+Task `DAY24-T18-L5-MANH` ID 48, job 46 trên máy Mạnh. Đã lưu các chỉnh sửa và đối chiếu snapshot với API annotation của CVAT. Hiện task đang ở bản K1 tiếp nhận phản hồi Vinh, 100 Shape; bản T 127 Shape bên dưới là mốc tác giả được giữ nguyên. [Mở job L5](http://localhost:8080/tasks/48/jobs/46)
 
 - Bản gốc `snapshots/r0_L5.csv` có 128 Shape.
 - Bản tác giả `snapshots/r1_L5_T.csv` có 127 Shape, gồm 96 Car, 23 Cyclist, 7 Pedestrian và 1 Truck. Cả hai bản có 0 Track và 0 Tag.
@@ -63,3 +63,11 @@ Phần nghiệm thu phụ thuộc 5 snapshot K2 vòng 2, guideline v1 và danh s
 Dùng cấu hình Day14 của Mạnh với score_thr=0,40, min_points=5, passes=4 và range_m=50 vì cấu hình chung T18 chưa có trên máy. Đã đối chiếu kích thước/CRC32 của 6 BIN và 42 JPEG L5 với ZIP Coach. CVAT và SDK cùng phiên bản 2.82.0, cần ghi nhận chấp nhận phiên bản này với Coach do tài liệu gốc yêu cầu tối thiểu 2.83.
 
 Datumaro import làm tròn hình học và góc đến hai chữ số thập phân. Snapshot ghi giá trị máy chủ sau nạp và lưu.
+
+## Tiếp nhận K1 L5 từ Vinh · 11/12/2026
+
+Đã thực hiện 35 thao tác: 28 xóa hộp ma, 5 đảo hướng, đổi/căn lại Truck 8673 và bổ sung Cyclist 8879. CVAT task 48/job 46 có 100 Shape, 0 Track/Tag; snapshot K1 khớp API sau nạp. Còn 26 ca nghi vấn giữ nguyên, có danh sách từng ca và lý do. VINH vẫn là người kiểm K1, MANH thao tác theo phản hồi, DUNG còn lượt K2. [Báo cáo và kiểm chứng](MANH-L5-sync-r1.md).
+
+Baseline đề xuất trước vòng 2 của Mạnh là **28 E6 đã xác nhận/127 hộp T = 2,20 E6 trên 10 hộp**, mục tiêu ≤1,10/10 hộp (giảm ít nhất 50%). Đây là baseline K1 đã ghi audit; cần cập nhật nếu K2 DUNG phát hiện thêm E6 trước khi khóa vòng 1. Không tính 26 ứng viên là lỗi xác nhận.
+
+[Danh sách đầu ra còn thiếu và người phụ trách](MANH-ban-giao.md).
