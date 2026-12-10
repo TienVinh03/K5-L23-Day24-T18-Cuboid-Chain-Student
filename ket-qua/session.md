@@ -87,7 +87,7 @@ Lead đã báo sửa xong 6 frame L1; hiện có `r1_L1_T.csv` trong hồ sơ. C
 ## Khóa phiên bản trước QC5
 
 - Bộ snapshot v1: chưa có; khi làm xong dùng `snapshots/r2_L<n>_K2.csv` của đủ 5 phần việc.
-- Lịch vòng 2: đã có `schedule_r2.csv`; guideline v1 chưa có.
+- Lịch vòng 2: đã có `schedule_r2.csv`; guideline_v1.md đã có bản chuẩn bị, 3 đề xuất đang chờ duyệt.
 - Commit khóa bản v1: chưa có.
 - QC5 đang Hold theo decision.md do thiếu bộ K2 vòng 2. Số Gold và trạng thái nộp LMS chưa có.
 
@@ -107,3 +107,12 @@ Lead đã báo sửa xong 6 frame L1; hiện có `r1_L1_T.csv` trong hồ sơ. C
 - Đã tạo bản sửa offline snapshots/r1_L4_K1.csv từ r1_L4_T.csv, 85 → 84 hộp.
 - Sáu thay đổi có bằng chứng camera/LiDAR và giữ ID nguồn, đã cập nhật audit. Xem MANH-review-r1.md.
 - Các CSV này chờ đồng bộ lên CVAT trên máy tác giả. Chưa có đầu vào để Mạnh làm vòng 2.
+
+### Báo cáo tổng hợp ngày 11/12/2026
+
+- Đã tổng hợp member_report_v0/v1 từ 40 dòng audit hiện có. Số cải thiện vòng 2 chưa có.
+- Đã đo script trên 8/10 snapshot T/K1 vòng 1, khớp 4/26 lỗi có hộp và 4/666 cờ. Số đo được đánh dấu partial.
+- Đã ghi 3 đề xuất trong cr_form.csv với trạng thái cho_duyet, người duyệt để trống.
+- guideline_v1.md là bản chuẩn bị, giữ baseline v0 và liệt kê đề xuất chờ duyệt.
+- audit_log_r2.csv mới có tiêu đề do chưa có lượt kiểm vòng 2. gold_report.md ghi trạng thái chưa có số Coach.
+- present.pdf có đủ 5 trang, trình bày số liệu hiện có và quyết định Hold. Chưa có bộ nhãn cuối vòng 2 để chốt nghiệm thu.
