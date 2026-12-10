@@ -1,6 +1,10 @@
-# Guideline v1 · T18 · Bản chuẩn bị
+# Guideline v1 · T18 · Đã duyệt đề xuất
 
-**Trạng thái chờ duyệt.** Bản này giữ nội dung baseline v0 hiện có. Cả bốn đề xuất trong cr_form.csv đang cho_duyet và chưa có người duyệt. Chưa xác nhận guideline dùng cho vòng 2. Phạm vi ban đầu: vật trong 50 m (`sqrt(x²+y²)`), cuboid Shape; 5 lớp Car, Truck, Bus, Pedestrian, Cyclist. Nguồn: `docs/lab-day24.html` §5 T1, §8.1; `RUBRIC.md`. Bảng dưới là bản một trang nội dung; các điểm chờ chốt phải ghi phân xử, không tự suy diễn.
+**Cập nhật 11/12/2026:** DUNG xác nhận trong phiên làm việc “coach đồng ý hết”, áp dụng cho ĐX-T18-01 đến ĐX-T18-04 trong `cr_form.csv`. Cả bốn đề xuất chuyển `da_duyet`, người duyệt Coach (thông tin do DUNG xác nhận). Giữ phạm vi 50 m và ngưỡng hiện có; chưa nhận đơn đổi phạm vi/sai số khác. Các dòng trạng thái chờ bên dưới là nội dung chuẩn bị trước xác nhận này và được thay thế bởi cập nhật này.
+
+Quy tắc bổ sung áp dụng vòng 2: ĐX-01 đối chiếu ít nhất hai camera và cụm điểm khi hộp nằm trên cây/lan can/ego; ĐX-02 kiểm đầu/đuôi bằng camera trước bàn giao, PCA chỉ kiểm trục; ĐX-03 kiểm dấu hiệu lớp xe lớn và tư thế người đi xe bằng camera; ĐX-04 kiểm Side/Front và đáy với nền cục bộ, ca nền chưa rõ chuyển phân xử. Duyệt ĐX-01 không tự đồng nghĩa quy tắc loại mọi hộp Ego.
+
+**Baseline v0 trước cập nhật duyệt ở đầu tài liệu.** Bản này giữ nội dung baseline v0 hiện có. Cả bốn đề xuất trong cr_form.csv đã duyệt theo xác nhận của DUNG. Phạm vi ban đầu: vật trong 50 m (`sqrt(x²+y²)`), cuboid Shape; 5 lớp Car, Truck, Bus, Pedestrian, Cyclist. Nguồn: `docs/lab-day24.html` §5 T1, §8.1; `RUBRIC.md`. Bảng dưới là bản một trang nội dung; các điểm chờ chốt phải ghi phân xử, không tự suy diễn.
 
 | Rule ID | Tiêu chí và thao tác kiểm |
 | --- | --- |
@@ -20,9 +24,9 @@
 
 | Mã đề xuất | Nội dung | Trạng thái | Áp dụng |
 | --- | --- | --- | --- |
-| ĐX-T18-01 | Kiểm hộp trên cây/lan can/ego | cho_duyet | Chờ duyệt |
-| ĐX-T18-02 | Kiểm đầu/đuôi qua camera khi bàn giao | cho_duyet | Chờ duyệt |
-| ĐX-T18-03 | Kiểm lớp xe lớn và người đi xe | cho_duyet | Chờ duyệt |
-| ĐX-T18-04 | Kiểm Side/Front và đáy với nền cục bộ trước bàn giao | cho_duyet | Chờ duyệt |
+| ĐX-T18-01 | Kiểm hộp trên cây/lan can/ego | da_duyet | Áp dụng vòng 2 |
+| ĐX-T18-02 | Kiểm đầu/đuôi qua camera khi bàn giao | da_duyet | Áp dụng vòng 2 |
+| ĐX-T18-03 | Kiểm lớp xe lớn và người đi xe | da_duyet | Áp dụng vòng 2 |
+| ĐX-T18-04 | Kiểm Side/Front và đáy với nền cục bộ trước bàn giao | da_duyet | Áp dụng vòng 2 |
 
 Đơn đổi yêu cầu phút 145 của Coach chưa có trong hồ sơ. Bất nhất R-T18-01 tiếp tục chờ phân xử. Khi có duyệt, ghi người duyệt và mã đề xuất tương ứng cho từng thay đổi trước khi khóa v1.
