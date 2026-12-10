@@ -41,7 +41,7 @@ Chạy `checks.py` trên bản T sau lưu cho 127 hộp trong 50 m, có 128 cờ
 
 ## Kiểm vòng 1 trên L3 và L4
 
-Đã đối chiếu camera và cụm điểm cho 6 ca, ghi `da_sua=khong` trong [audit vòng 1](audit_log_r1.csv). Cần áp dụng sửa và xuất snapshot trên task máy tác giả.
+Đã sửa 6 ca trong hai CSV offline `r1_L3_K2.csv` và `r1_L4_K1.csv`, giữ ID nguồn và cập nhật `da_sua=co` trong [audit vòng 1](audit_log_r1.csv). Cần đồng bộ các CSV này lên task máy Nam/Khởi. [Báo cáo kiểm chéo vòng 1](MANH-review-r1.md)
 
 | Vai của Mạnh | Đầu vào đã kiểm | Hộp ≤50 m | Cờ script | Phát hiện xác minh |
 | --- | --- | ---: | ---: | --- |
@@ -56,7 +56,7 @@ Chỉ số đề xuất là lỗi E6 do K1/K2 xác minh trên mỗi 10 hộp ở
 
 Đã có hai mẫu CSV QC, quyết định Hold, kế hoạch quét 5 frame và công cụ rút mẫu ghi seed. [Quyết định QC5](decision.md)
 
-Phần nghiệm thu phụ thuộc 5 snapshot K2 vòng 2, guideline v1 và danh sách frame khó của Coach. Phần Mạnh còn cần kết nối task máy Nam/Khởi để lưu kết quả kiểm L3/L4, nhận bản K2 L5 vòng 1 để làm vòng 2, và nhận bộ nhãn cuối nhóm để thực hiện QC5.
+Phần nghiệm thu phụ thuộc 5 snapshot K2 vòng 2, guideline v1 và danh sách frame khó của Coach. Hai bản sửa L3/L4 offline đã hoàn tất. Phần còn chờ gồm đồng bộ task máy tác giả, nhận bản K2 L5 vòng 1 để làm vòng 2, nhận r2_L3_T và r2_L4_K1 để làm lượt kiểm vòng 2, rồi nhận bộ nhãn cuối nhóm để thực hiện QC5.
 
 ## Nguồn và môi trường
 

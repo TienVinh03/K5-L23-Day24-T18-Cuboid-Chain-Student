@@ -100,3 +100,10 @@ Lead đã báo sửa xong 6 frame L1; hiện có `r1_L1_T.csv` trong hồ sơ. C
 - Nhãn nạp qua Datumaro 3D, gồm 128 Shape, 0 Track, 0 Tag. Import làm tròn hình học và yaw đến 2 chữ số thập phân. Snapshot ghi giá trị thực tế máy chủ và ID 8615–8742.
 - SHA256 r0_L5.csv là cfde453bdbdbfbbd1368face0f48af80ea6b9729f61809834465a8f161073189.
 - SHA256 r1_L5_T.csv ở mốc 127 hộp là 4522c69940d82bc209568520fbf668c6ed9dcecc48e35ea3a3625ef1daee5b91. Xem MANH-tien-do.md và MANH-L5-changes.csv để đối chiếu thay đổi. Cập nhật ngày 11/12/2026.
+
+### Kiểm chéo vòng 1 của Mạnh
+
+- Đã tạo bản sửa offline snapshots/r1_L3_K2.csv từ r1_L3_K1.csv, 93 → 92 hộp.
+- Đã tạo bản sửa offline snapshots/r1_L4_K1.csv từ r1_L4_T.csv, 85 → 84 hộp.
+- Sáu thay đổi có bằng chứng camera/LiDAR và giữ ID nguồn, đã cập nhật audit. Xem MANH-review-r1.md.
+- Các CSV này chờ đồng bộ lên CVAT trên máy tác giả. Chưa có đầu vào để Mạnh làm vòng 2.
