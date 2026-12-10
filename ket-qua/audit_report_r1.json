@@ -27,8 +27,13 @@
     },
     {
       "tac_gia": "MANH",
-      "ma_loi": "E5",
+      "ma_loi": "E3",
       "so_loi": 1
+    },
+    {
+      "tac_gia": "MANH",
+      "ma_loi": "E5",
+      "so_loi": 7
     },
     {
       "tac_gia": "NAM",
@@ -126,6 +131,26 @@
       "k1": "NAM",
       "ma_loi": "E4",
       "so_loi": 1
+    },
+    {
+      "k1": "VINH",
+      "ma_loi": "E1",
+      "so_loi": 8
+    },
+    {
+      "k1": "VINH",
+      "ma_loi": "E3",
+      "so_loi": 1
+    },
+    {
+      "k1": "VINH",
+      "ma_loi": "E5",
+      "so_loi": 5
+    },
+    {
+      "k1": "VINH",
+      "ma_loi": "E6",
+      "so_loi": 14
     }
   ]
 }

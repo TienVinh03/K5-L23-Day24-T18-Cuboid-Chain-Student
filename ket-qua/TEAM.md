@@ -5,7 +5,7 @@
 - Lead: Vũ Tiến Vinh.
 - SEED: `T18` (lead cung cấp; giữ nguyên dạng chuỗi).
 - Dữ liệu: dùng bản Data-VF đã giải nén từ Day 13, đã đối chiếu đủ 2.405 tệp khớp kích thước và CRC32 với ZIP trong Downloads; đã chép vào `data/Data-VF/`. ZIP vẫn có mật khẩu, không cần giải mã để dùng bản dữ liệu khớp này.
-- Trạng thái cập nhật 11/12/2026: đã có 30 frame thật theo SEED `T18`, hai lịch và **19/20 snapshot vòng 1** trên đĩa. Chỉ còn thiếu L5 K2 (DUNG). Đã có các bản kiểm offline (bao gồm K2 L1 của NAM); cần phân biệt có tệp với đã lưu/xác nhận trên CVAT. Xem bảng tiến độ dưới đây.
+- Trạng thái cập nhật 11/12/2026: đã có **20/20 snapshot vòng 1** (`labkit --checkpoint round-1` PASS), **141 dòng audit vòng 1**, và **4/4 đề xuất `cr_form.csv` đã duyệt** (`guideline_v1.md`). Vòng 2 đã có **2/15 snapshot** (`r2_L2_T.csv` của DUNG và `r2_L3_T.csv` của NAM). Xem bảng tiến độ dưới đây.
 - Môi trường máy Vinh: CVAT và SDK cùng phiên bản `2.74.1`; theo lead, Coach cho phép dùng bản này thay yêu cầu tối thiểu 2.83 trong tài liệu gốc. Dùng Python trong `.venv/` cho công cụ Day 24; PointPillars dùng môi trường Day 14 đã kiểm tra.
 - Căn cứ: `README.md`, `docs/lab-day24.html`, `RULES.md`, `RUBRIC.md`, `SUBMISSION.md` và `scripts/session.py`.
 
@@ -15,15 +15,15 @@
 | --- | ---: | --- | --- | --- |
 | L1 · VINH | 70 hộp | DUNG: 65 hộp | NAM: 64 hộp, bản sửa offline | NAM đã hoàn tất kiểm K2 offline (xóa 1 E6, sửa 1 E2, 1 E3, 2 E4; xem [NAM-review-r1.md](NAM-review-r1.md)); chờ đồng bộ lên task 42/job 42 máy Vinh. |
 | L2 · DUNG | 95 hộp | NAM: 95 hộp (chuyển tiếp), đã ghép 16 dòng audit K1 | KHOI: 95 hộp, 13 dòng audit K2 | NAM đã xác nhận và ghép 16 dòng audit K1 (ngày 10/12, `da_sua=khong` do không mở task máy Dũng); K2 Khởi đã sửa 13/16 ca. Còn 3 ca L2 cần xử lý ở vòng 2. |
-| L3 · NAM | 80 hộp | KHOI: 93 hộp | MANH: 92 hộp, bản sửa offline | Đồng bộ/xác nhận kết quả trên task tác giả theo [báo cáo Mạnh](MANH-review-r1.md). |
+| L3 · NAM | 80 hộp | KHOI: 93 hộp | MANH: 92 hộp, bản sửa offline | Vòng 2: NAM đã bàn giao [r2_L3_T.csv](snapshots/r2_L3_T.csv) (92 hộp, sửa 2 cờ `R_DAY`, xem [NAM-L3-r2-T.md](NAM-L3-r2-T.md)) cho MANH kiểm K1 vòng 2; chờ đồng bộ task 19 CVAT. |
 | L4 · KHOI | 85 hộp | MANH: 84 hộp, bản sửa offline | VINH: 84 hộp, bản sửa offline | Vinh sửa hướng 2 hộp; Khởi nhận kết quả, đối chiếu công việc mới hơn và đồng bộ CVAT, Vinh xác nhận lượt K2. |
-| L5 · MANH | 127 hộp | VINH: 100 hộp; MANH đã đồng bộ CVAT | DUNG: thiếu | Đã áp dụng 33 thay đổi và sửa 2 lỗi xác nhận còn mở; còn 26 ứng viên chưa chốt. Vinh đối chiếu/xác nhận, Dũng kiểm K2. Task 48/job 46; xem MANH-L5-sync-r1.md. |
+| L5 · MANH | 127 hộp | VINH: 100 hộp; MANH đã đồng bộ CVAT | DUNG: hoàn tất K2 vòng 1 | Đã đủ bộ vòng 1 (`r1_L5_K2.csv`, 28 dòng audit K2 L5); sẵn sàng cho MANH làm T vòng 2 (`r2_L5_T.csv`). |
 
 **Phản hồi mới của Vinh:** [báo cáo K1 L5/K2 L4](VINH-review-r1.md), [35 thao tác sửa](VINH-changes-r1.csv), [2 lỗi xác nhận chưa sửa và 44 ca nghi vấn](VINH-pending-r1.csv), [kết quả kiểm tra](VINH-test-r1.json). K1 L5 gồm xóa 28 hộp và đảo hướng 5 hộp; K2 L4 đảo hướng 2 hộp. Đây là hồ sơ phát hiện offline có AI hỗ trợ. Riêng L5 đã được MANH tiếp nhận và đồng bộ CVAT theo [báo cáo nhận phản hồi](MANH-L5-sync-r1.md); L4 vẫn chờ máy tác giả. Chưa có xác nhận nghiệm thu độc lập của Vinh.
 
 **Mạnh đã tiếp nhận L5:** đã pull commit `6f9c701`, áp dụng 28 xóa + 5 đảo hướng, thêm scooter `8879` ở `s03f18`, đổi/căn Truck nguồn `8673` ở `s04f08`, lưu CVAT và đối chiếu đủ 100 Shape. [61 dòng phản hồi](MANH-L5-feedback-r1.csv) gồm 35 thao tác đã lưu và 26 ca nghi vấn giữ nguyên chờ K2/phân xử. Người kiểm theo lịch vẫn là VINH, người thao tác là MANH. [Bảng nối ID nguồn → CVAT](L5_K1_id_map.csv). R0/T giữ nguyên; DUNG chưa hoàn tất K2.
 
-Audit vòng 1 hiện có **111 dòng**: 40 dòng trước đợt kiểm Vinh, 13 dòng L2 K2 của Khởi, 37 dòng từ đợt kiểm Vinh, 16 dòng L2 K1 và 5 dòng L1 K2 của Nam. Hai bản nguồn `r1_L5_T.csv`, `r1_L4_K1.csv` và mọi bản r0 được giữ nguyên. Guideline/ca mơ hồ còn chờ phân xử; chưa khóa bộ vòng 1, chưa kết luận Release hay hoàn tất QC5/Gold/LMS.
+Audit vòng 1 hiện có **141 dòng** phủ đủ 10/10 lượt K1/K2 của L1–L5. Vòng 2 đã có `r2_L2_T.csv` (DUNG, bàn giao KHOI K1) và `r2_L3_T.csv` (NAM, bàn giao MANH K1). Chưa khóa bộ vòng 2, chưa kết luận Release hay hoàn tất QC5/Gold/LMS.
 
 ## Thành viên và trách nhiệm
 
