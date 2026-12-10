@@ -1,6 +1,6 @@
 # Guideline v1 · T18 · Bản chuẩn bị
 
-**Trạng thái chờ duyệt.** Bản này giữ nội dung baseline v0 hiện có. Cả ba đề xuất trong cr_form.csv đang cho_duyet và chưa có người duyệt. Chưa xác nhận guideline dùng cho vòng 2. Phạm vi ban đầu: vật trong 50 m (`sqrt(x²+y²)`), cuboid Shape; 5 lớp Car, Truck, Bus, Pedestrian, Cyclist. Nguồn: `docs/lab-day24.html` §5 T1, §8.1; `RUBRIC.md`. Bảng dưới là bản một trang nội dung; các điểm chờ chốt phải ghi phân xử, không tự suy diễn.
+**Trạng thái chờ duyệt.** Bản này giữ nội dung baseline v0 hiện có. Cả bốn đề xuất trong cr_form.csv đang cho_duyet và chưa có người duyệt. Chưa xác nhận guideline dùng cho vòng 2. Phạm vi ban đầu: vật trong 50 m (`sqrt(x²+y²)`), cuboid Shape; 5 lớp Car, Truck, Bus, Pedestrian, Cyclist. Nguồn: `docs/lab-day24.html` §5 T1, §8.1; `RUBRIC.md`. Bảng dưới là bản một trang nội dung; các điểm chờ chốt phải ghi phân xử, không tự suy diễn.
 
 | Rule ID | Tiêu chí và thao tác kiểm |
 | --- | --- |
@@ -23,5 +23,6 @@
 | ĐX-T18-01 | Kiểm hộp trên cây/lan can/ego | cho_duyet | Chờ duyệt |
 | ĐX-T18-02 | Kiểm đầu/đuôi qua camera khi bàn giao | cho_duyet | Chờ duyệt |
 | ĐX-T18-03 | Kiểm lớp xe lớn và người đi xe | cho_duyet | Chờ duyệt |
+| ĐX-T18-04 | Kiểm Side/Front và đáy với nền cục bộ trước bàn giao | cho_duyet | Chờ duyệt |
 
 Đơn đổi yêu cầu phút 145 của Coach chưa có trong hồ sơ. Bất nhất R-T18-01 tiếp tục chờ phân xử. Khi có duyệt, ghi người duyệt và mã đề xuất tương ứng cho từng thay đổi trước khi khóa v1.

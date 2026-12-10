@@ -5,7 +5,7 @@ Ngày tổng hợp 11/12/2026. Chưa có snapshot vòng 2 và chưa có audit v�
 | Thành viên | Kết quả vòng 2 | Mức đạt tính từ bằng chứng hiện có |
 | --- | --- | --- |
 | VINH | Chưa có số đo so sánh | 0 do thiếu số vòng 2 |
-| DUNG | Chưa có baseline được người kiểm xác minh | 0 do thiếu số liệu |
+| DUNG | Baseline E2=10 ca/6 frame; mục tiêu ≤5 chốt trước vòng 2; chưa có số vòng 2 | 0 do thiếu số vòng 2 |
 | NAM | Chưa có số đo so sánh | 0 do thiếu số vòng 2 |
 | KHOI | Chưa có số đo so sánh cùng vai/mẫu số | 0 do thiếu số liệu |
 | MANH | Chưa có baseline K1/K2 L5 | 0 do thiếu số liệu |
