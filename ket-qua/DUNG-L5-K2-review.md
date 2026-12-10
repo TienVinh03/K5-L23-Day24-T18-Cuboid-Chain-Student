@@ -6,8 +6,8 @@ Kết quả `snapshots/r1_L5_K2.csv`: **88 hộp/6 frame, trong 50 m**, không n
 
 Người dùng xóa 14 hộp nhầm cây và 3 hộp Ego (UI 24/25 tại s03f18, 68 tại s05f05). Ba hộp Ego là quyết định phạm vi của người dùng, chưa ghi E6 đã được Coach duyệt. Có 8 sửa hướng; Truck 8745 nới dài; thêm 5 vật trong phạm vi. Truck mới 16269 ở s05f29 cách 60.54 m đã xóa theo chỉ định, không tính E5 trong phạm vi.
 
-Vật mới 16267 tại s03f18 được đổi Cyclist → Pedestrian sau đối chiếu camera thấy người cạnh xe đạp và người dùng đồng ý; giữ hình học người dùng vẽ, **cần rà hộp bao riêng người, không bao xe đạp**, chưa coi ca này đã khít hình học. Đây là vật khác scooter 8879, không dùng để đóng ca scooter cũ lần thứ hai.
+Vật mới 16267 tại s03f18: người dùng xác nhận **Cyclist**, đã khôi phục lớp Cyclist trên CVAT và snapshot K2; giữ hình học người dùng vẽ, hộp gồm người và xe. Nhận định Pedestrian trước đó của trợ lý đã được người kiểm sửa lại. Đây là vật khác scooter 8879, không dùng để đóng ca scooter cũ lần thứ hai.
 
 Audit bổ sung 28 dòng xác nhận từ phiên kiểm: 14 E6 cây, 8 E1, 1 E3 và 5 E5. Không đếm lại E4 Truck đã sửa trong K1 mới; không lặp E5 scooter 8879. Nguồn PL của lỗi trên hộp kế thừa đang ghi tạm, cần phân biệt tồn dư T/K1 bằng chuỗi snapshot, không coi K1 gây thêm khi chưa có bằng chứng. Các thay đổi tâm/kích thước kèm yaw không tự suy thành mã lỗi mới.
 
-Chưa có Gold/QC5 hoặc xác nhận ngoại lệ quy trình kiểm trên máy riêng. Ca hình học Pedestrian và quy tắc Ego còn mở; snapshot là bàn giao K2 với giới hạn nêu trên, không phải quyết định Release.
+Chưa có Gold/QC5 hoặc xác nhận ngoại lệ quy trình kiểm trên máy riêng. Quy tắc Ego còn mở; snapshot là bàn giao K2 với giới hạn nêu trên, không phải quyết định Release.
