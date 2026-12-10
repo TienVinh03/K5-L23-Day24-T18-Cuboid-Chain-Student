@@ -1,0 +1,65 @@
+# Day 24 · Hoàng Quốc Mạnh (`MANH`) · T18
+
+Ngày cập nhật 11/12/2026.
+
+## Bàn giao L5 vòng 1
+
+Task `DAY24-T18-L5-MANH` ID 48, job 46 trên máy Mạnh. Đã lưu các chỉnh sửa và đối chiếu snapshot với API annotation của CVAT. [Mở job L5](http://localhost:8080/tasks/48/jobs/46)
+
+- Bản gốc `snapshots/r0_L5.csv` có 128 Shape.
+- Bản tác giả `snapshots/r1_L5_T.csv` có 127 Shape, gồm 96 Car, 23 Cyclist, 7 Pedestrian và 1 Truck. Cả hai bản có 0 Track và 0 Tag.
+- SHA256 bản T hiện tại là `4522c69940d82bc209568520fbf668c6ed9dcecc48e35ea3a3625ef1daee5b91`.
+- Đã loại 5 hộp ma, căn lại xe tải, tách hộp gộp thành hai người và thêm ba người đi bộ ở xa. [Ánh xạ thay đổi](MANH-L5-changes.csv)
+
+| Frame | Số hộp sau lượt T |
+| --- | ---: |
+| s01f30 | 16 |
+| s03f18 | 24 |
+| s04f08 | 21 |
+| s05f05 | 29 |
+| s05f29 | 22 |
+| s05f38 | 15 |
+| **Tổng** | **127** |
+
+## Các ca vừa sửa
+
+| Ca | Kết quả đã lưu | Căn cứ và điều cần K1 kiểm |
+| --- | --- | --- |
+| Truck s05f05 | ID mới 8745, tâm (-0,15; 11,20; -0,10), dài/rộng/cao 4,20 × 2,65 × 3,20 m, yaw 4,71 rad | Các điểm trên mặt trước, nóc cabin và cam09/cam08 xác nhận xe tải. Đáy -1,70 m, đỉnh 1,50 m. Chiều dài dựa trên phần thân nhìn thấy tới khoảng y=13,15 m. Đuôi ít bằng chứng, cần K1 kiểm lại chiều dài. |
+| Hai người đi sát nhau s03f18 | Thay hộp gộp 8650 bằng 8743 và 8744 | Hai cụm 36 và 47 điểm khớp hai người trên cam01/cam07. Đáy cả hai là -1,97 m, khớp mặt đường lân cận. Kích thước lần lượt 0,80 × 0,65 × 1,80 m và 0,90 × 0,65 × 1,94 m. |
+| Ba người đi bộ ở xa s03f18 | Thêm 8746, 8747 và 8748 | Camera cam06/cam01 cho thấy ba người riêng. Có lần lượt 26, 12 và 13 điểm thân sau khi lọc mặt đường và nền xa. Khoảng cách ngang khoảng 38,6–39,1 m. Bật occluded cho người giữa bị che. |
+
+ID 8650 và 8701 được thay bằng hộp mới khi nạp bổ sung, sau đó xóa hộp cũ. Các hộp kế thừa khác giữ ID. Ảnh chiếu điểm, bản trước sửa và dữ liệu nguồn được giữ trong `local/evidence-manh/`.
+
+Công cụ cost so r0 với bản T hiện tại cho 121 hộp giữ, 1 hộp sửa, 6 hộp xóa và 5 hộp thêm, chi phí 7,3. Đây là kết quả ghép hình học của công cụ ở lượt tác giả. Đếm theo ID cho 121 hộp kế thừa, 7 ID cũ được bỏ và 6 ID mới.
+
+## Cổng script và kiểm chứng
+
+Chạy `checks.py` trên bản T sau lưu cho 127 hộp trong 50 m, có 128 cờ gồm 92 R_CENTER, 32 R_DAY và 4 R_AXIS. Các cờ cần người kiểm đối chiếu camera và LiDAR. Các hộp người mới đều qua sáu luật. Truck 8745 còn cờ R_AXIS và R_CENTER do cụm điểm tập trung trên mặt trước, chuyển K1 kiểm hướng và tâm cùng chiều dài ước lượng.
+
+Đã chạy bộ kiểm tra repo, đạt 18/18 ca. `git diff --check` đạt. Khi bàn giao, VINH làm K1 L5 và DUNG làm K2 L5 theo lịch.
+
+## Kiểm vòng 1 trên L3 và L4
+
+Đã đối chiếu camera và cụm điểm cho 6 ca, ghi `da_sua=khong` trong [audit vòng 1](audit_log_r1.csv). Cần áp dụng sửa và xuất snapshot trên task máy tác giả.
+
+| Vai của Mạnh | Đầu vào đã kiểm | Hộp ≤50 m | Cờ script | Phát hiện xác minh |
+| --- | --- | ---: | ---: | --- |
+| K1 L4 | r1_L4_T.csv | 80 | 83 | 3 chính gồm E1, E4, E6 |
+| K2 L3 | r1_L3_K1.csv | 87 | 73 | 2 chính gồm E3, E6 và 1 nặng E4 |
+
+R_SIZE bắt đúng E3 ở s01f22/3744, hộp Bus cắt phần nóc. R_AXIS bắt đúng E1 ở s04f22/12403, yaw lệch khoảng 49° theo camera và trục cụm điểm. R_AXIS báo nhầm ở s01f22/3713 vì PCA lấy trục ngang của mặt đuôi SUV. Hai hộp ma xác minh vẫn chứa 27 và 36 điểm. Đối chiếu đúng cả mã lỗi và ID, script bắt 2/6 ca trong lượt rà này. Đánh giá toàn vòng cần đủ các snapshot T/K1 và audit của nhóm.
+
+## Cải thiện cá nhân và QC5
+
+Chỉ số đề xuất là lỗi E6 do K1/K2 xác minh trên mỗi 10 hộp ở bản L5 sau tác giả. Hành động vòng 2 là kiểm camera tại các cụm sát cây, lan can và nắp ca-pô, kể cả khi hộp có nhiều điểm. Mục tiêu dự kiến giảm 50% khi số vòng 1 lớn hơn 0. Chốt số đích từ audit L5 vòng 1 trước khi mở vòng 2.
+
+Đã có hai mẫu CSV QC, quyết định Hold, kế hoạch quét 5 frame và công cụ rút mẫu ghi seed. [Quyết định QC5](decision.md)
+
+Phần nghiệm thu phụ thuộc 5 snapshot K2 vòng 2, guideline v1 và danh sách frame khó của Coach. Phần Mạnh còn cần kết nối task máy Nam/Khởi để lưu kết quả kiểm L3/L4, nhận bản K2 L5 vòng 1 để làm vòng 2, và nhận bộ nhãn cuối nhóm để thực hiện QC5.
+
+## Nguồn và môi trường
+
+Dùng cấu hình Day14 của Mạnh với score_thr=0,40, min_points=5, passes=4 và range_m=50 vì cấu hình chung T18 chưa có trên máy. Đã đối chiếu kích thước/CRC32 của 6 BIN và 42 JPEG L5 với ZIP Coach. CVAT và SDK cùng phiên bản 2.82.0, cần ghi nhận chấp nhận phiên bản này với Coach do tài liệu gốc yêu cầu tối thiểu 2.83.
+
+Datumaro import làm tròn hình học và góc đến hai chữ số thập phân. Snapshot ghi giá trị máy chủ sau nạp và lưu.

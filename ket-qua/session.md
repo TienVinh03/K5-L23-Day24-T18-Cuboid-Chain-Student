@@ -34,7 +34,7 @@ Lead đã yêu cầu chọn 30 frame bất kỳ từ 300 frame. Đây là danh s
 | L2 | s05f01 s01f04 s03f59 s04f18 s02f18 s02f44 | DUNG | NAM | KHOI | Chưa xác nhận |
 | L3 | s02f05 s01f25 s02f28 s04f50 s01f22 s04f07 | NAM | KHOI | MANH | Chưa xác nhận |
 | L4 | s05f57 s05f46 s02f02 s02f34 s02f43 s04f22 | KHOI | MANH | VINH | Chưa xác nhận |
-| L5 | s04f08 s05f38 s05f29 s05f05 s03f18 s01f30 | MANH | VINH | DUNG | Máy Mạnh; chờ bổ sung task ID |
+| L5 | s04f08 s05f38 s05f29 s05f05 s03f18 s01f30 | MANH | VINH | DUNG | Máy Mạnh, localhost:8080, task 48 / job 46 |
 
 Vòng 2 giữ tác giả và frame, đổi K1/K2 theo lịch trong `TEAM.md`. Thay đổi guideline chỉ áp dụng sau khi được duyệt.
 
@@ -79,14 +79,24 @@ Lead đã báo sửa xong 6 frame L1; hiện có `r1_L1_T.csv` trong hồ sơ. C
 ## Task L5 của Mạnh
 
 - Tác giả L5 trong lịch/audit: `MANH` — Hoàng Quốc Mạnh.
-- Mạnh thực hiện trên máy riêng theo xác nhận của lead; chờ bổ sung task ID và snapshot xuất từ task thực tế của Mạnh.
+- Mạnh thực hiện trên máy riêng, task DAY24-T18-L5-MANH ID 48, job 46. CVAT và SDK trên máy Mạnh cùng phiên bản 2.82.0. Task đủ 6 frame và 42 ảnh camera liên quan. Cần ghi nhận chấp nhận phiên bản 2.82.0 với Coach do tài liệu gốc yêu cầu tối thiểu 2.83.
 - Danh sách 6 frame L5 và lịch T/K1/K2 giữ nguyên theo `schedule.csv` và `schedule_r2.csv`.
 - Lịch vòng 1: Mạnh sửa → lưu/xuất `r1_L5_T.csv` → Vinh kiểm K1 và ghi audit → xuất `r1_L5_K1.csv` → Dũng kiểm K2 và ghi audit → xuất `r1_L5_K2.csv`.
-- Vòng 2 giữ tác giả Mạnh và task trên máy Mạnh, đổi K1 thành Dũng, K2 thành Vinh. Chưa ghi nhận kết quả sửa/kiểm của L5 trong hồ sơ nhóm.
+- Vòng 2 giữ tác giả Mạnh và task trên máy Mạnh, đổi K1 thành Dũng, K2 thành Vinh. Đã giữ r0 128 hộp và bản T 127 hộp, sau xóa hộp ma, căn Truck, tách hai người đi sát nhau và thêm ba người ở xa. Sẵn sàng bàn giao VINH kiểm K1, với ghi chú chiều dài Truck còn ước lượng do ít bằng chứng ở đuôi. Chưa ghi nhận K1/K2.
 
 ## Khóa phiên bản trước QC5
 
 - Bộ snapshot v1: chưa có; khi làm xong dùng `snapshots/r2_L<n>_K2.csv` của đủ 5 phần việc.
 - Lịch vòng 2: đã có `schedule_r2.csv`; guideline v1 chưa có.
 - Commit khóa bản v1: chưa có.
-- Quyết định QC5, số Gold và trạng thái nộp LMS: chưa thực hiện.
+- QC5 đang Hold theo decision.md do thiếu bộ K2 vòng 2. Số Gold và trạng thái nộp LMS chưa có.
+
+### Dấu vết chuẩn bị L5 trên máy Mạnh
+
+- Nguồn dữ liệu local tại E:/Downloads_C/Data-VF/Data-VF. Đã kiểm kích thước và CRC32 của 6 BIN và 42 JPEG L5 khớp ZIP Coach.
+- Cấu hình PointPillars dùng bản Day14 của Mạnh, score_thr=0.4, min_points=5, passes=4, range_m=50. Cấu hình chung nhóm chưa có trên máy Mạnh.
+- SHA256 cấu hình là 402bb3b6d90253a48b4b98ab636c17eb694722205be8b632472c03ae1e3f9154, weights là 482dfcf63b932cc5ccf012b4bbdad52aa51aa33becf87d0a39d61c39b377b5b1.
+- Thứ tự frame CVAT là s01f30, s03f18, s04f08, s05f05, s05f29, s05f38, khớp tập L5 trong lịch.
+- Nhãn nạp qua Datumaro 3D, gồm 128 Shape, 0 Track, 0 Tag. Import làm tròn hình học và yaw đến 2 chữ số thập phân. Snapshot ghi giá trị thực tế máy chủ và ID 8615–8742.
+- SHA256 r0_L5.csv là cfde453bdbdbfbbd1368face0f48af80ea6b9729f61809834465a8f161073189.
+- SHA256 r1_L5_T.csv ở mốc 127 hộp là 4522c69940d82bc209568520fbf668c6ed9dcecc48e35ea3a3625ef1daee5b91. Xem MANH-tien-do.md và MANH-L5-changes.csv để đối chiếu thay đổi. Cập nhật ngày 11/12/2026.

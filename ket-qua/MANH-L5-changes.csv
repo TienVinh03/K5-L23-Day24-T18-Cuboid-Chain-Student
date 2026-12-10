@@ -1,0 +1,9 @@
+frame,source_id,final_id,action,ma_loi,ghi_chu
+s01f30,8626,,delete,E6,Cây; 592 điểm; đối chiếu cam05/cam06
+s01f30,8632,,delete,E6,Mép nắp ca-pô xe ego; 216 điểm
+s03f18,8646,,delete,E6,Hộp Car trên cụm người đi bộ
+s05f29,8713,,delete,E6,Bụi cây; 218 điểm
+s05f38,8736,,delete,E6,Thân cây; 343 điểm
+s05f05,8701,8745,replace,E3 E4,Đổi sang Truck và căn hình học; chiều dài ước lượng
+s03f18,8650,8743 8744,split,E3 E5,"Hai người, 36 và 47 điểm; đáy z=-1.97 m"
+s03f18,,8746 8747 8748,add,E5,Ba người ở khoảng 38.6-39.1 m; người giữa occluded
