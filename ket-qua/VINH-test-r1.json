@@ -1,0 +1,113 @@
+{
+  "review_date": "2026-12-11",
+  "mode": "AI-assisted offline; VINH requested; no human signoff or live synchronization",
+  "parts": {
+    "L5": {
+      "input": "ket-qua\\snapshots\\r1_L5_T.csv",
+      "output": "ket-qua\\snapshots\\r1_L5_K1.csv",
+      "input_sha256": "f5d10326b8cd021b9255fb1b425e01324f1eef30b77afd792c33b47b252f080d",
+      "output_sha256": "637b88fcf984f50cc5b6b2687dd588e8024d1cb568362f0b94f286034cd90dd0",
+      "input_count": 127,
+      "output_count": 99,
+      "input_in_50m": 127,
+      "output_in_50m": 99,
+      "deleted": 28,
+      "yaw_flips": 5,
+      "added": 0,
+      "unchanged": 94,
+      "rules": {
+        "before": {
+          "unique_flags": 128,
+          "by_code": {
+            "E2": 32,
+            "E7": 92,
+            "E1": 4
+          },
+          "by_rule": {
+            "R_DAY": 32,
+            "R_CENTER": 92,
+            "R_AXIS": 4
+          }
+        },
+        "after": {
+          "unique_flags": 107,
+          "by_code": {
+            "E2": 21,
+            "E7": 82,
+            "E1": 4
+          },
+          "by_rule": {
+            "R_DAY": 21,
+            "R_CENTER": 82,
+            "R_AXIS": 4
+          }
+        }
+      }
+    },
+    "L4": {
+      "input": "ket-qua\\snapshots\\r1_L4_K1.csv",
+      "output": "ket-qua\\snapshots\\r1_L4_K2.csv",
+      "input_sha256": "472355ef974db5816b83d1253c5869336461a2884f2ecbcfb0db33ca01e8a326",
+      "output_sha256": "1b84472946933bdd1bb97e3f7db276a55aec71c7789bf209761989a0f29827b8",
+      "input_count": 84,
+      "output_count": 84,
+      "input_in_50m": 79,
+      "output_in_50m": 79,
+      "deleted": 0,
+      "yaw_flips": 2,
+      "added": 0,
+      "unchanged": 82,
+      "rules": {
+        "before": {
+          "unique_flags": 80,
+          "by_code": {
+            "E7": 66,
+            "E2": 13,
+            "E3": 1
+          },
+          "by_rule": {
+            "R_CENTER": 66,
+            "R_DAY": 13,
+            "R_SIZE": 1
+          }
+        },
+        "after": {
+          "unique_flags": 80,
+          "by_code": {
+            "E7": 66,
+            "E2": 13,
+            "E3": 1
+          },
+          "by_rule": {
+            "R_CENTER": 66,
+            "R_DAY": 13,
+            "R_SIZE": 1
+          }
+        }
+      }
+    }
+  },
+  "audit": {
+    "existing_preserved": 40,
+    "appended": 37,
+    "new_fixed": 35,
+    "new_unfixed": 2,
+    "before_sha256": "f468634f4cc782b4997483529f74ee4effbb70386960da8a2033d978306be4f7"
+  },
+  "pending": {
+    "candidate": 44,
+    "confirmed_unfixed": 2
+  },
+  "verification": {
+    "source_files_match_HEAD": true,
+    "source_hashes_unchanged": true,
+    "schema_frames_ids_finite_positive_dimensions": true,
+    "only_declared_deletes_and_pi_yaw_flips": true,
+    "unchanged_rows_preserved": true,
+    "original_audit_bytes_preserved": true,
+    "all_35_changes_have_one_audit_row": true,
+    "reviewer_author_assignment_valid": true,
+    "live_CVAT_updated": false,
+    "human_signoff": false
+  }
+}

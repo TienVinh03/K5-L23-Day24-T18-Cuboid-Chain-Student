@@ -1,0 +1,47 @@
+part,frame,box_id,ma_loi_can_kiem,status,ghi_chu
+L5,s03f18,8651,E6,candidate_chua_chot,Hộp gần tâm LiDAR bao phần xe ego; cần chốt quy tắc ego trước khi xóa.
+L5,s03f18,8652,E6,candidate_chua_chot,Hộp thứ hai gần tâm LiDAR bao xe ego; cần chốt quy tắc ego.
+L5,s04f08,,E5,candidate_chua_chot,Có xe buýt xanh và van trắng ở cam06 chưa thấy hộp riêng; cần đo phạm vi và fit cụm điểm.
+L5,s05f05,8745,E3,candidate_chua_chot,"Truck đang dài 4,20 m, chỉ thấy mặt trước và cabin; chưa đủ bằng chứng đuôi để chốt chiều dài."
+L5,s05f05,8699,E6,candidate_chua_chot,Hộp bao xe ego; chờ thống nhất quy tắc ego.
+L5,s05f29,8720,E6,candidate_chua_chot,"Hộp nằm sau sedan gần, hình chiếu bị che; chưa xác minh có xe ở phía sau."
+L5,s05f29,8723,E6,candidate_chua_chot,"Cyclist xa bị sedan gần che, chưa đủ bằng chứng để xóa."
+L5,s05f29,8724,E6,candidate_chua_chot,Hình chiếu vào cây/xe gần; cần phân biệt vật bị che với hộp ma.
+L5,s05f29,8725,E6,candidate_chua_chot,Hình chiếu bị sedan gần che; cần kiểm cụm điểm phía sau.
+L5,s05f29,8726,E6,candidate_chua_chot,"Hình chiếu vào cây/xe gần, cần kiểm điểm trước khi xóa."
+L5,s05f38,8741,E6,candidate_chua_chot,Hộp bao xe ego; chờ thống nhất quy tắc ego.
+L5,s05f38,,E5,candidate_chua_chot,Hai xe buýt/van xanh phía trước không có hộp; cần xác minh khoảng cách và cụm điểm trong 50 m.
+L5,s05f05,8686,E6,candidate_chua_chot,"Hộp xa chiếu lên Buick gần; cần tách độ sâu, chưa kết luận hộp ma."
+L5,s05f05,8687,E6,candidate_chua_chot,"Cyclist sau dải cây, chưa phân biệt người đi xe với cây/vật bị che."
+L5,s05f05,8688,E6,candidate_chua_chot,Car xa bị Buick gần che; chưa đủ căn cứ xóa.
+L5,s05f05,8689,E6,candidate_chua_chot,Car xa bị xe gần che; cần kiểm cụm điểm độc lập.
+L5,s05f05,8690,E6,candidate_chua_chot,"Car sát 50 m bị xe gần che, chưa đủ căn cứ xóa."
+L5,s05f05,8692,E6,candidate_chua_chot,Cyclist sau MPV gần; kiểm cụm điểm phía sau và người/xe.
+L5,s05f05,8695,E6,candidate_chua_chot,Car xa bị che; không suy hộp ma từ hình chiếu vật gần.
+L5,s05f05,8696,E2,candidate_chua_chot,"Đáy theo percentile nền lệch khoảng 1,28 m; ảnh bị xe gần che. Cần Side/Front để tách lỗi đáy và hộp ma."
+L5,s05f05,8698,E6,candidate_chua_chot,"Car sau MPV gần, cần phân biệt cụm xe độc lập với cạnh xe gần."
+L5,s05f05,8702,E6,candidate_chua_chot,"Car sau Buick, ít điểm nhìn thấy; chưa đủ bằng chứng xóa."
+L5,s05f29,8721,E6,candidate_chua_chot,Ảnh chủ yếu cây và xe gần; cần xác minh vật bị che ở đúng độ sâu trước khi xóa.
+L5,s05f29,8722,E6,candidate_chua_chot,Ảnh chủ yếu cây và xe gần; cần xác minh vật bị che ở đúng độ sâu trước khi xóa.
+L5,s05f38,8733,E2,candidate_chua_chot,"Percentile nền cho gap khoảng 1,14 m; vật nằm sau cây. Chưa dùng percentile làm mặt đường đã xác minh."
+L5,s03f18,8644,E8,candidate_chua_chot,Người bị người gần che một phần; occluded=0. Chờ chốt R-T18-01 rồi xác nhận thuộc tính.
+L4,s02f02,12222,E6,candidate_chua_chot,"Hộp gần tâm LiDAR bao xe ego; chờ nhóm/Coach chốt quy tắc ego, chưa tự xóa."
+L4,s02f34,12249,E6,candidate_chua_chot,"Hộp gần tâm LiDAR bao xe ego; chờ nhóm/Coach chốt quy tắc ego, chưa tự xóa."
+L4,s02f43,12268,E6,candidate_chua_chot,"Hộp gần tâm LiDAR bao xe ego; chờ nhóm/Coach chốt quy tắc ego, chưa tự xóa."
+L4,s05f46,12337,E6,candidate_chua_chot,"Hộp gần tâm LiDAR bao xe ego; chờ nhóm/Coach chốt quy tắc ego, chưa tự xóa."
+L4,s05f57,12362,E6,candidate_chua_chot,"Hộp gần tâm LiDAR bao xe ego; chờ nhóm/Coach chốt quy tắc ego, chưa tự xóa."
+L4,s02f02,12210,E6,candidate_chua_chot,Hình chiếu vào thân/cửa Bus gần; cần tách điểm theo độ sâu để xác minh Car riêng.
+L4,s02f02,12228,E6,candidate_chua_chot,"Car xa ít điểm, camera bị xe gần/khung cảnh che; chưa đủ bằng chứng xóa."
+L4,s02f02,12215,E1,candidate_chua_chot,Cyclist xa tại giao lộ; chưa thấy rõ đầu xe để chốt hướng.
+L4,s02f43,,E5,candidate_chua_chot,Người áo đen/quần sáng ở mép cam07 có thể trùng người 12392 trong cam08. Hình chiếu mép camera không đủ để kết luận có người thứ ba; cần đối chiếu liên camera/cụm điểm.
+L4,s04f22,12303,E2,candidate_chua_chot,"Percentile nền cho gap 0,35 m sát ngưỡng; cần đo mặt đường cục bộ bằng Side/Front trước khi hạ hộp."
+L4,s05f46,12333,E4,candidate_chua_chot,"Điểm trong Car chiếu lên mặt trước xe tải xanh. Cần phân tách hai xe tải và hộp Truck 12407 theo độ sâu, rồi đổi lớp/căn toàn thân; chưa sửa riêng lớp khi liên kết vật còn chưa chắc."
+L4,s05f46,12407,E3,candidate_chua_chot,"Hai xe tải xanh gần nhau trên camera; kiểm hộp dài 11,13 m đang bao một xe hay ghép hai cụm, đồng thời đối chiếu Car 12333."
+L4,s05f46,12404,E4,candidate_chua_chot,"Van xanh có cửa kính nhưng chưa rõ bố trí hàng/khách; chờ phân xử Car/Truck/Bus theo công năng, không suy từ màu kính."
+L4,s05f46,12405,E4,candidate_chua_chot,"Cyclist cao 1,40 m ở mép bụi cây/cụm người góc đường. Camera chưa đủ rõ tư thế ngồi/lái; kiểm Pedestrian, Cyclist hay cây."
+L4,s05f46,12406,E4,candidate_chua_chot,Cyclist ở cạnh cột/cụm người; cần xác minh đang đi bộ hay ngồi trên xe và căn đầy đủ chiều cao.
+L4,s05f46,12342,E2,candidate_chua_chot,"Cờ đáy khoảng 0,42 m, bị cây/cột che; xác minh nền cục bộ, không tự hạ theo percentile."
+L4,s05f46,12348,E2,candidate_chua_chot,"Cờ đáy khoảng 0,70 m, vật xa bị cây/cột che; kiểm vật và nền trước khi sửa."
+L4,s05f46,,E5,candidate_chua_chot,Xe tải ben xanh ở cam06 phía làn đối diện chưa thấy hộp tương ứng rõ; cần đo độ sâu/range và so các hộp >50 m trước khi chốt thiếu vật.
+L5,s03f18,,E5,confirmed_chua_sua,"R-T18-02/R-T18-05; cam07/cam08 thấy ba scooter có người và một xe đạp, hiện chỉ có ba hộp Cyclist. Scooter giữa có người áo vàng, mũ vàng và chắn gió xanh chưa có hộp. Điểm khu vực x≈-10,7 m, y≈-2 m xác nhận trong 30 m; chưa fit toàn bộ cụm người+xe."
+L5,s04f08,8673,E4,confirmed_chua_sua,R-T18-05; cam09/cam05 và điểm chiếu xác nhận hộp Car đang ôm phần đuôi dưới xe tải xanh. Cần đổi Truck và fit lại đầy đủ chiều dài/chiều cao; chưa sửa vì chưa chốt toàn thân xe.
