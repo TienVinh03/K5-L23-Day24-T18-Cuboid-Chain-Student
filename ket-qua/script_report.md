@@ -95,44 +95,51 @@ ngưỡng với guideline đã duyệt, rồi kiểm từng cờ mới trên d�
 camera trước khi dùng làm cổng QC chính thức. Không đổi guideline thay Coach.
 Hướng dẫn và lệnh CMD: [nam_handoff.md](nam_handoff.md).
 
-## Cập nhật đo thực tế ngày 11/12/2026
+## Cập nhật đo đầy đủ vòng 1 ngày 11/12/2026
 
-Đã chạy sáu luật hiện có trên 8/10 snapshot T/K1 của L1–L5. Hai bản còn thiếu là r1_L2_K1.csv và r1_L5_K1.csv. Kết quả là đo một phần vòng 1.
+Đã chạy sáu luật hiện có trên **đủ 10/10 snapshot T/K1 của L1–L5** (`r1_L1_T`, `r1_L1_K1`, `r1_L2_T`, `r1_L2_K1`, `r1_L3_T`, `r1_L3_K1`, `r1_L4_T`, `r1_L4_K1`, `r1_L5_T`, `r1_L5_K1`) đối chiếu với `audit_log_r1.csv` (111 dòng sau khi ghép đủ K1 L2 và K2 L1 của NAM).
 
-Nguồn số đo nằm trong script_eval_r1_partial.json và flags_eval_r1_partial.csv. Cách tính dùng load_checks và run_rules của scripts/script_eval.py, cùng khóa snapshot/frame/ID/mã lỗi và cách đếm của evaluator. Mỗi snapshot đã có đều được chạy, kể cả khi audit chưa ghi lỗi cho phần việc đó.
+Nguồn số đo đầy đủ nằm trong `script_eval_r1.json` và `flags_eval_r1.csv`, sinh trực tiếp bằng `scripts/script_eval.py`.
 
-| Chỉ số | Tử số / mẫu số | Giá trị |
+| Chỉ số (Vòng 1 — 10/10 T/K1) | Tử số / mẫu số | Giá trị |
 | --- | --- | --- |
-| Snapshot đã chạy | 8/10 | 80% phạm vi T/K1 |
-| Recall trên lỗi có hộp đối chiếu được | 4/26 | 15,38% |
-| Precision tối thiểu theo audit hiện có | 4/666 | 0,60% |
-| E5 ngoài mẫu đối chiếu hộp | 14 dòng | Báo riêng |
+| Snapshot T/K1 đã chạy | 10/10 | 100% phạm vi T/K1 vòng 1 |
+| Recall trên lỗi có hộp đối chiếu được | 30/94 | 31,9% |
+| Precision tối thiểu theo audit hiện có | 30/861 | 3,5% |
+| E5 ngoài mẫu đối chiếu hộp | 17 dòng | Báo riêng |
 
-Các cờ chưa khớp audit cần được xem lại trước khi kết luận báo nhầm. 14 E5 chưa có ID ở bản trước sửa được báo riêng và được loại khỏi mẫu số recall các lỗi có hộp.
+| Mã lỗi | Audit so được | Cờ | Khớp | Recall | Precision tối thiểu |
+| --- | ---: | ---: | ---: | --- | --- |
+| E1 | 17 | 17 | 3 | 3/17 = 17,6% | 3/17 = 17,6% |
+| E2 | 21 | 135 | 21 | 21/21 = 100,0% | 21/135 = 15,6% |
+| E3 | 6 | 15 | 6 | 6/6 = 100,0% | 6/15 = 40,0% |
+| E4 | 7 | 0 | 0 | 0/7 = 0,0% | `null` (0 cờ; chưa có luật phân lớp) |
+| E6 | 43 | 0 | 0 | 0/43 = 0,0% | `null` (0 cờ; hộp ma đều ≥5 điểm) |
+| E7 | 0 | 694 | 0 | `null` (chưa có audit E7) | 0/694 = 0,0% |
 
 | Luật | Cờ | Khớp audit | Precision tối thiểu |
 | --- | ---: | ---: | --- |
-| R_DAY | 104 | 0 | 0/104 |
-| R_SIZE | 12 | 1 | 1/12 = 8,33% |
-| R_PTS | 0 | 0 | null, mẫu số cờ bằng 0 |
-| R_OVERLAP | 0 | 0 | null, mẫu số cờ bằng 0 |
-| R_AXIS | 12 | 3 | 3/12 = 25% |
-| R_CENTER | 538 | 0 | 0/538 |
+| R_SIZE | 15 | 6 | **6/15 = 40,0%** (hiệu quả nhất vòng 1) |
+| R_AXIS | 17 | 3 | 3/17 = 17,6% |
+| R_DAY | 135 | 21 | 21/135 = 15,6% |
+| R_CENTER | 694 | 0 | 0/694 = 0,0% |
+| R_PTS | 0 | 0 | `null` (mẫu số cờ bằng 0) |
+| R_OVERLAP | 0 | 0 | `null` (mẫu số cờ bằng 0) |
 
-Trong phạm vi audit hiện có, R_AXIS có precision tối thiểu cao nhất là 3/12. Hai lỗi E4 và 14 lỗi E6 có hộp đối chiếu được đều chưa được script bắt đúng mã. Recall E3 là 1/1, E1 là 3/9. Recall E2/E7 là null vì chưa có audit tương ứng trong mẫu đối chiếu.
+Trong phạm vi vòng 1 đầy đủ, **R_SIZE có precision tối thiểu cao nhất (6/15 = 40,0%)**, đồng thời `R_DAY` (21/21) và `R_SIZE` (6/6) đạt recall 100% trên các lỗi E2/E3 được ghi trong audit. `R_CENTER` phát 694 cờ do cảm biến chỉ thấy một mặt xe làm trung vị điểm lệch khỏi tâm hình học — các cờ chưa khớp audit cần kiểm lại, không tự động kết luận là cờ nhầm.
 
 ### Ca đã đối chiếu camera và điểm
 
-- R_AXIS bắt đúng E1 tại r1_L4_T, s04f22/12403. Trục điểm lệch hướng hộp khoảng 49°, camera thấy đầu xe và đèn trước.
-- R_SIZE bắt đúng E3 tại r1_L3_K1, s01f22/3744. Bus cao 2,275 m cắt phần nóc. Bản sửa offline nâng lên 3,35 m và giữ đáy.
-- R_AXIS báo nhầm tại r1_L3_K1, s01f22/3713. Camera thấy đèn hậu và lốp dự phòng SUV. PCA lấy trục ngang của mặt đuôi.
-- R_PTS bỏ qua hai hộp ma đã xác minh vì hộp chứa 27 và 36 điểm. Camera cho thấy hàng rào hoặc thân cây.
-
-Đã chạy cổng script trên bản L5 T hiện tại gồm 127 hộp, có 128 cờ (92 R_CENTER, 32 R_DAY, 4 R_AXIS). Cờ của Truck còn được giữ và ghi lý do trong MANH-tien-do.md. Các bước này thuộc vòng 1.
+- **Cờ đúng:** `R_AXIS` bắt đúng E1 tại `r1_L4_T`, `s04f22/12403` (trục lệch ~49°, camera thấy đầu xe và đèn trước).
+- **Cờ đúng:** `R_SIZE` bắt đúng E3 tại `r1_L3_K1`, `s01f22/3744` (Bus cao 2,275 m cắt nóc, nới lên 3,35 m) và tại `r1_L1_K1`, `s03f07/6706` (Cyclist dài 1,24 m cắt bánh xe, nới lên 1,80 m).
+- **Cờ đúng:** `R_DAY` bắt đúng E2 tại `r1_L1_K1`, `s02f47/6736` (đáy lơ lửng `+0,353 m` trên mặt đường, xác nhận trên `cam09`).
+- **Cờ nhầm:** `R_AXIS` báo nhầm tại `r1_L3_K1`, `s01f22/3713` (PCA lấy trục ngang mặt đuôi SUV) và `r1_L1_K1`, `s03f07/6702` (chỉ có 37 điểm mặt trước xe nên PCA lấy trục ngang).
+- **Cờ nhầm:** `R_DAY` báo nhầm tại `r1_L1_K1`, `s05f39/6708` (xe sau dải cây, `ground_z` lấy mặt đường thấp hơn phía làn ego) và `s05f19/6721` (điểm bụi đỏ nâng `ground_z`).
+- **Bỏ sót:** `R_PTS` bỏ qua các hộp ma trên bụi cây/hàng rào (`s02f05/3650`: 27 điểm, `s02f43/12299`: 36 điểm, `s01f18/6756`: 856 điểm) vì các hộp này có nhiều hơn 5 điểm.
 
 ### Vòng 2
 
-Hiện có 0/15 snapshot vòng 2 và audit_log_r2.csv có 0 dòng sự kiện. Chưa có số đo vòng 2 để tính recall, precision hoặc cải thiện giữa hai vòng. Cần chạy evaluator trên đủ T/K1 của vòng 2 sau khi nhóm lưu các snapshot đó.
+Hiện có 0/15 snapshot vòng 2 và `audit_log_r2.csv` có 0 dòng sự kiện. Chưa có số đo vòng 2 để tính recall, precision hoặc cải thiện giữa hai vòng. Cần chạy `script_eval.py` trên đủ 10/10 T/K1 của vòng 2 sau khi nhóm lưu các snapshot đó.
 
 ### Kiểm tra môi trường hiện tại
 

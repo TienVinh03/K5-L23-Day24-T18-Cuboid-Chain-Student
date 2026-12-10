@@ -5,7 +5,7 @@
 - Lead: Vũ Tiến Vinh.
 - SEED: `T18` (lead cung cấp; giữ nguyên dạng chuỗi).
 - Dữ liệu: dùng bản Data-VF đã giải nén từ Day 13, đã đối chiếu đủ 2.405 tệp khớp kích thước và CRC32 với ZIP trong Downloads; đã chép vào `data/Data-VF/`. ZIP vẫn có mật khẩu, không cần giải mã để dùng bản dữ liệu khớp này.
-- Trạng thái cập nhật 11/12/2026: đã có 30 frame thật theo SEED `T18`, hai lịch và **18/20 snapshot vòng 1** trên đĩa. Còn thiếu L1 K2 (NAM) và L5 K2 (DUNG). Đã có các bản kiểm offline; cần phân biệt có tệp với đã lưu/xác nhận trên CVAT. Xem bảng tiến độ dưới đây.
+- Trạng thái cập nhật 11/12/2026: đã có 30 frame thật theo SEED `T18`, hai lịch và **19/20 snapshot vòng 1** trên đĩa. Chỉ còn thiếu L5 K2 (DUNG). Đã có các bản kiểm offline (bao gồm K2 L1 của NAM); cần phân biệt có tệp với đã lưu/xác nhận trên CVAT. Xem bảng tiến độ dưới đây.
 - Môi trường máy Vinh: CVAT và SDK cùng phiên bản `2.74.1`; theo lead, Coach cho phép dùng bản này thay yêu cầu tối thiểu 2.83 trong tài liệu gốc. Dùng Python trong `.venv/` cho công cụ Day 24; PointPillars dùng môi trường Day 14 đã kiểm tra.
 - Căn cứ: `README.md`, `docs/lab-day24.html`, `RULES.md`, `RUBRIC.md`, `SUBMISSION.md` và `scripts/session.py`.
 
@@ -13,8 +13,8 @@
 
 | Phần việc | Bản T | K1 | K2 | Việc còn chờ |
 | --- | ---: | --- | --- | --- |
-| L1 · VINH | 70 hộp | DUNG: 65 hộp | NAM: thiếu | Nam hoàn tất kiểm K2 và bàn giao snapshot/audit. Task/job tác giả trên máy Vinh là 42. |
-| L2 · DUNG | 95 hộp | NAM: có tệp 95 hộp, nội dung giống bản T | KHOI: có tệp 95 hộp, 13 dòng audit mới | Nhận từ commit `8ffb393`; Nam cần xác nhận việc kiểm K1, không coi bản chuyển tiếp không đổi là bằng chứng đã kiểm. Kết quả L2 mới chưa được Vinh rà camera/LiDAR. |
+| L1 · VINH | 70 hộp | DUNG: 65 hộp | NAM: 64 hộp, bản sửa offline | NAM đã hoàn tất kiểm K2 offline (xóa 1 E6, sửa 1 E2, 1 E3, 2 E4; xem [NAM-review-r1.md](NAM-review-r1.md)); chờ đồng bộ lên task 42/job 42 máy Vinh. |
+| L2 · DUNG | 95 hộp | NAM: 95 hộp (chuyển tiếp), đã ghép 16 dòng audit K1 | KHOI: 95 hộp, 13 dòng audit K2 | NAM đã xác nhận và ghép 16 dòng audit K1 (ngày 10/12, `da_sua=khong` do không mở task máy Dũng); K2 Khởi đã sửa 13/16 ca. Còn 3 ca L2 cần xử lý ở vòng 2. |
 | L3 · NAM | 80 hộp | KHOI: 93 hộp | MANH: 92 hộp, bản sửa offline | Đồng bộ/xác nhận kết quả trên task tác giả theo [báo cáo Mạnh](MANH-review-r1.md). |
 | L4 · KHOI | 85 hộp | MANH: 84 hộp, bản sửa offline | VINH: 84 hộp, bản sửa offline | Vinh sửa hướng 2 hộp; Khởi nhận kết quả, đối chiếu công việc mới hơn và đồng bộ CVAT, Vinh xác nhận lượt K2. |
 | L5 · MANH | 127 hộp | VINH: 99 hộp, bản sửa offline | DUNG: thiếu | Mạnh áp dụng phản hồi K1, xử lý lỗi còn mở, lưu và xuất lại; Vinh đối chiếu/xác nhận rồi bàn giao Dũng kiểm K2. Task 48/job 46 nằm trên máy Mạnh. |
@@ -23,7 +23,7 @@
 
 **Bàn giao cho Mạnh:** pull hồ sơ, lọc `part=L5` trong hai bảng changes/pending, áp dụng các sửa đổi đã được xác nhận và kiểm những ca còn mở trên task L5. Hai lỗi ưu tiên là thiếu Cyclist ở `s03f18` và Car `8673` ở `s04f08` cần đổi Truck/căn toàn thân. Lưu, xuất lại `r1_L5_K1.csv`, ghi thao tác thực tế vào audit và push để Vinh đối chiếu trước khi Dũng nhận K2. Phân biệt người kiểm theo lịch là VINH với người thao tác sửa theo phản hồi là MANH; chưa ghi Mạnh đã thực hiện khi chưa có bằng chứng.
 
-Audit vòng 1 hiện có **90 dòng**: 40 dòng trước đợt kiểm Vinh, 13 dòng L2 mới của Khởi và 37 dòng từ đợt kiểm Vinh. Hai bản nguồn `r1_L5_T.csv`, `r1_L4_K1.csv` và mọi bản r0 được giữ nguyên. Guideline/ca mơ hồ còn chờ phân xử; chưa khóa bộ vòng 1, chưa kết luận Release hay hoàn tất QC5/Gold/LMS.
+Audit vòng 1 hiện có **111 dòng**: 40 dòng trước đợt kiểm Vinh, 13 dòng L2 K2 của Khởi, 37 dòng từ đợt kiểm Vinh, 16 dòng L2 K1 và 5 dòng L1 K2 của Nam. Hai bản nguồn `r1_L5_T.csv`, `r1_L4_K1.csv` và mọi bản r0 được giữ nguyên. Guideline/ca mơ hồ còn chờ phân xử; chưa khóa bộ vòng 1, chưa kết luận Release hay hoàn tất QC5/Gold/LMS.
 
 ## Thành viên và trách nhiệm
 

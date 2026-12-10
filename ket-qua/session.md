@@ -32,7 +32,7 @@ Lead đã yêu cầu chọn 30 frame bất kỳ từ 300 frame. Đây là danh s
 | --- | --- | --- | --- | --- | --- |
 | L1 | s02f08 s03f07 s05f39 s05f19 s02f47 s01f18 | VINH | DUNG | NAM | Máy Vinh, localhost:8080, task 42 / job 42 |
 | L2 | s05f01 s01f04 s03f59 s04f18 s02f18 s02f44 | DUNG | NAM | KHOI | Chưa xác nhận |
-| L3 | s02f05 s01f25 s02f28 s04f50 s01f22 s04f07 | NAM | KHOI | MANH | Chưa xác nhận |
+| L3 | s02f05 s01f25 s02f28 s04f50 s01f22 s04f07 | NAM | KHOI | MANH | Máy Nam, localhost:8080, task 19 / job 19 (`D14-DAY24-T18-L3-A`) |
 | L4 | s05f57 s05f46 s02f02 s02f34 s02f43 s04f22 | KHOI | MANH | VINH | Chưa xác nhận |
 | L5 | s04f08 s05f38 s05f29 s05f05 s03f18 s01f30 | MANH | VINH | DUNG | Máy Mạnh, localhost:8080, task 48 / job 46 |
 

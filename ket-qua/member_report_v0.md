@@ -34,7 +34,7 @@ Các mục tiêu dưới đây chờ thành viên xác nhận trước vòng 2. 
 | --- | --- | --- | --- |
 | VINH | 2 dòng E1 nguồn T trong L1 | Kiểm đầu/đuôi bằng camera trước lưu | E1 nguồn T ≤1 ca trên cùng 6 frame ở vòng 2 |
 | DUNG | L2: 10 E2 (7 PL, 3 T), 2 E3, 1 E4; 95 hộp/6 frame | Kiểm Side/Front từng hộp với nền cục bộ | E2 còn tồn sau T ≤5 ca/6 frame, từ baseline 10; xem DUNG-cai-thien.md |
-| NAM | 13 E5 nguồn T trên L3 | Quét camera từng frame và đối chiếu hộp còn thiếu | E5 nguồn T ≤6 ca trên cùng 6 frame ở vòng 2 |
+| NAM | 13 E5 nguồn T trên L3 | Quét camera từng frame và đối chiếu hộp còn thiếu | **Đã chốt trước vòng 2:** E5 nguồn T ≤6 ca trên cùng 6 frame L3 ở vòng 2 (baseline 13) |
 | KHOI | K2 phát hiện 3 ca E3/E4/E6 còn lại sau K1 L3 | Kiểm kích thước, lớp và nền trên từng hộp trước chuyền | Còn tồn sau K1 ≤1 ca trên cùng L3, đối chiếu vai đổi ở vòng 2 |
 | MANH | 6 ca phát hiện trong hai lượt kiểm, L5 chưa có audit K1/K2 | Kiểm cây, lan can, ego và ghi đủ các cờ được giữ | Chờ baseline lỗi E6 L5 từ người kiểm, dự kiến giảm 50% khi baseline >0 |
 
