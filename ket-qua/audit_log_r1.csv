@@ -1,0 +1,16 @@
+round,lat,frame,box_id,class,tac_gia,nguoi_kiem,luot,ma_loi,muc,da_sua,nguon_loi,ghi_chu
+1,L1,s01f18,6754,Cyclist,VINH,DUNG,2,E6,chinh,co,PL,R-T18-02; DUNG xac nhan hop thua/khong co vat tuong ung; UI box 11; local ID 16106; lop truoc Cyclist; da xoa.
+1,L1,s02f08,6686,Cyclist,VINH,DUNG,2,E1,nang,co,PL,R-T18-03; DUNG xac nhan sai huong va da sua; UI box 23; local ID 16118; goc sua ngan nhat 168.483 do.
+1,L1,s02f08,6689,Car,VINH,DUNG,2,E1,nang,co,PL,R-T18-03; DUNG xac nhan sai huong va da sua; UI box 25; local ID 16120; goc sua ngan nhat 177.367 do.
+1,L1,s02f08,6759,Cyclist,VINH,DUNG,2,E1,chinh,co,T,R-T18-03; DUNG xac nhan sai huong va da sua; UI box 27; local ID 16122; goc sua ngan nhat 37.447 do.
+1,L1,s03f07,6697,Car,VINH,DUNG,2,E1,nang,co,PL,R-T18-03; DUNG xac nhan sai huong va da sua; UI box 40; local ID 16135; goc sua ngan nhat 179.416 do.
+1,L1,s03f07,6702,Car,VINH,DUNG,2,E1,nang,co,PL,R-T18-03; DUNG xac nhan sai huong va da sua; UI box 45; local ID 16140; goc sua ngan nhat 177.004 do.
+1,L1,s03f07,6705,Car,VINH,DUNG,2,E1,nang,co,PL,R-T18-03; DUNG xac nhan sai huong va da sua; UI box 46; local ID 16141; goc sua ngan nhat 173.912 do.
+1,L1,s03f07,6763,Car,VINH,DUNG,2,E1,nang,co,T,R-T18-03; DUNG xac nhan sai huong va da sua; UI box 48; local ID 16143; goc sua ngan nhat 177.413 do.
+1,L1,s05f19,6721,Car,VINH,DUNG,2,E1,nang,co,PL,R-T18-03; DUNG xac nhan sai huong va da sua; UI box 56; local ID 16151; goc sua ngan nhat 177.961 do.
+1,L1,s05f19,6725,Cyclist,VINH,DUNG,2,E6,chinh,co,PL,R-T18-02; DUNG xac nhan hop thua/khong co vat tuong ung; UI box 60; local ID 16155; lop truoc Cyclist; da xoa.
+1,L1,s05f19,6726,Cyclist,VINH,DUNG,2,E6,chinh,co,PL,R-T18-02; DUNG xac nhan hop thua/khong co vat tuong ung; UI box 61; local ID 16156; lop truoc Cyclist; da xoa.
+1,L1,s05f19,6729,Car,VINH,DUNG,2,E6,chinh,co,PL,R-T18-02; DUNG xac nhan hop thua/khong co vat tuong ung; UI box 62; local ID 16157; lop truoc Car; da xoa.
+1,L1,s05f39,6711,Car,VINH,DUNG,2,E6,chinh,co,PL,R-T18-02; DUNG xac nhan hop thua/khong co vat tuong ung; UI box 67; local ID 16162; lop truoc Car; da xoa.
+1,L1,s05f39,6714,Car,VINH,DUNG,2,E6,chinh,co,PL,R-T18-02; DUNG xac nhan hop thua/khong co vat tuong ung; UI box 68; local ID 16163; lop truoc Car; da xoa.
+1,L1,s05f19,16166,Truck,VINH,DUNG,2,E5,chinh,co,T,"R-T18-02; DUNG phat hien thieu Truck, da them; dist=44.92 m (>30 den 50 m); ID moi 16166 khong ton tai trong snapshot T."
