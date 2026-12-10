@@ -1,6 +1,6 @@
 # Vinh · K1 L5 và K2 L4 · 11/12/2026
 
-Đã kiểm offline theo yêu cầu của lead VINH bằng snapshot đã push, LiDAR gốc, calibration và camera Data-VF. Có **35 thay đổi trong hai CSV riêng**, **2 lỗi xác nhận chưa sửa** và **44 ca nghi vấn cần kiểm tiếp**. Kết quả có AI hỗ trợ, chưa phải xác nhận nghiệm thu của Vinh; chưa đồng bộ nhãn vào CVAT và chưa push Git.
+Đã kiểm offline theo yêu cầu của lead VINH bằng snapshot đã push, LiDAR gốc, calibration và camera Data-VF. Có **35 thay đổi trong hai CSV riêng**, **2 lỗi xác nhận chưa sửa** và **44 ca nghi vấn cần kiểm tiếp**. Kết quả có AI hỗ trợ, chưa phải xác nhận nghiệm thu của Vinh; chưa đồng bộ nhãn vào CVAT. Bộ hồ sơ này được bàn giao qua Git để nhóm thấy tiến trình; trạng thái công việc chung ở [TEAM.md](TEAM.md).
 
 ## Phạm vi và đầu vào
 
@@ -59,7 +59,7 @@ Người ở mép cam07 của s02f43 có thể trùng 12392 trong cam08; không 
 
 [VINH-changes-r1.csv](VINH-changes-r1.csv) ghi từng thao tác, ID, giá trị trước/sau và camera. [VINH-pending-r1.csv](VINH-pending-r1.csv) phân biệt 2 lỗi xác nhận chưa sửa với 44 ca nghi vấn; số ca nghi vấn không phải số lỗi đã chốt.
 
-`audit_log_r1.csv` giữ nguyên toàn bộ byte của 40 dòng cũ và nối thêm 37 dòng: 35 đã sửa trong CSV offline, 2 chưa sửa. Mỗi dòng mới nêu AI hỗ trợ, đúng tác giả/người kiểm/lượt, Rule ID, bằng chứng và trạng thái chờ đồng bộ. `da_sua=co` chỉ áp dụng cho thay đổi đã có trong CSV. Đã tạo lại `audit_report_r1.json` từ nhật ký 77 dòng; số tổng hợp này bao gồm các phát hiện offline chưa được người kiểm xác nhận trên CVAT.
+Đợt kiểm Vinh giữ nguyên 40 dòng audit cũ và thêm 37 dòng: 35 đã sửa trong CSV offline, 2 chưa sửa. Khi tích hợp commit L2 `8ffb393`, giữ thêm đầy đủ 13 dòng audit của Khởi, tổng cộng **90 dòng**. Mỗi dòng Vinh nêu AI hỗ trợ, đúng tác giả/người kiểm/lượt, Rule ID, bằng chứng và trạng thái chờ đồng bộ. `da_sua=co` ở các dòng này chỉ áp dụng cho thay đổi đã có trong CSV. Đã tạo lại `audit_report_r1.json` từ nhật ký 90 dòng; số tổng hợp bao gồm các phát hiện offline chưa được người kiểm xác nhận trên CVAT.
 
 | Kiểm tra thực chạy | Kết quả |
 | --- | --- |
@@ -67,12 +67,12 @@ Người ở mép cam07 của s02f43 có thể trùng 12392 trong cam08; không 
 | Đối chiếu thao tác với audit | Đúng 28 xóa + 7 đảo yaw 180°; không thay tọa độ/kích thước/lớp/thuộc tính hoặc dòng khác; mỗi thao tác có đúng một dòng audit. |
 | `python -X utf8 -m unittest discover -s tests -v` | **18/18 đạt**, exit 0. Kiểm công cụ, không chứng nhận mọi nhãn đều đúng. |
 | Chạy đủ sáu luật `ket-qua/checks.py` trước/sau | L5: 128 → 107 cờ duy nhất. L4: 80 → 80 cờ. Chi tiết ở [VINH-test-r1.json](VINH-test-r1.json), [VINH-flags-r1.csv](VINH-flags-r1.csv). |
-| `python -X utf8 -m labkit --checkpoint round-1` | Exit 1: còn thiếu `r1_L1_K2.csv`, `r1_L2_K1.csv`, `r1_L2_K2.csv`, `r1_L5_K2.csv`. |
+| `python -X utf8 -m labkit --checkpoint round-1` | Sau tích hợp L2, exit 1: còn thiếu `r1_L1_K2.csv` và `r1_L5_K2.csv`. |
 
-Luật trục PCA không phát hiện đảo đầu 180°, vì vậy bảy hướng sai trên được phát hiện bằng camera dù số cờ E1 không giảm. Các cờ E2/E7 còn lại là yêu cầu mở kiểm: nền percentile và mặt điểm nhìn thấy có thể lệch so với nền/tâm vật thật. Không xem mọi cờ là lỗi thật, không xem hết cờ là đạt và không báo precision/recall của toàn nhóm khi thiếu đầu vào L2 K1.
+Luật trục PCA không phát hiện đảo đầu 180°, vì vậy bảy hướng sai trên được phát hiện bằng camera dù số cờ E1 không giảm. Các cờ E2/E7 còn lại là yêu cầu mở kiểm: nền percentile và mặt điểm nhìn thấy có thể lệch so với nền/tâm vật thật. Không xem mọi cờ là lỗi thật, không xem hết cờ là đạt. Báo cáo này đo trước/sau của L5 và L4; chưa tính lại precision/recall toàn nhóm sau khi nhận L2 K1/K2, và chưa rà camera/LiDAR cho các thay đổi L2 mới. Bản K1 L2 hiện giống bản T về nội dung; cần NAM xác nhận đã kiểm, không suy từ sự có mặt của tệp.
 
 ## Bàn giao tiếp
 
-Vinh cần xác nhận các sửa đổi và các ca còn mở với camera/LiDAR trước khi ký lượt kiểm. Mạnh nhận bản L5 K1 và hai lỗi chưa sửa; Dũng dùng bản đã được xác nhận để làm K2 L5. Khởi nhận L4 K2 và danh sách ca cần xác minh. Bản CSV offline giữ ID nguồn; khi đồng bộ phải đối chiếu frame/ID với task tác giả và giữ chỉnh sửa mới hơn nếu có, sau đó lưu và xuất lại snapshot từ CVAT.
+Vinh cần xác nhận các sửa đổi và các ca còn mở với camera/LiDAR trước khi ký lượt kiểm. Mạnh nhận hồ sơ, lọc L5 trong changes/pending, áp dụng phản hồi K1 và xử lý các lỗi còn mở trên CVAT của Mạnh; sau khi lưu, xuất lại snapshot K1 và push để Vinh đối chiếu. Ghi rõ VINH là người kiểm, MANH là người thao tác sửa theo phản hồi khi việc này thực sự được thực hiện. Dũng nhận bản đã xác nhận để làm K2 L5. Khởi nhận L4 K2 và danh sách ca cần xác minh. Bản CSV offline giữ ID nguồn; khi đồng bộ phải đối chiếu frame/ID với task tác giả và giữ chỉnh sửa mới hơn nếu có.
 
-Các địa chỉ localhost trên máy tác giả không phải task trên máy lead. Không tạo lại task 43 đã gỡ. Hiện có 16/20 snapshot vòng 1 trên đĩa, trong đó các bản offline vẫn cần hoàn tất bàn giao/xác nhận. Chưa dùng trạng thái này để kết luận Release hoặc nghiệm thu QC5.
+Các địa chỉ localhost trên máy tác giả không phải task trên máy lead. Không tạo lại task 43 đã gỡ. Sau nhận L2 từ commit `8ffb393`, hiện có **18/20 snapshot vòng 1** trên đĩa, trong đó các bản offline vẫn cần hoàn tất bàn giao/xác nhận. Chưa dùng trạng thái này để kết luận Release hoặc nghiệm thu QC5.

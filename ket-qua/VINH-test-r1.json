@@ -109,5 +109,11 @@
     "reviewer_author_assignment_valid": true,
     "live_CVAT_updated": false,
     "human_signoff": false
+  },
+  "integration": {
+    "incoming_commit": "8ffb393",
+    "incoming_audit_rows_preserved": 13,
+    "current_audit_total": 90,
+    "incoming_rows_match_remote": true
   }
 }
