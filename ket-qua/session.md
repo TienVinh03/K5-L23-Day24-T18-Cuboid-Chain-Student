@@ -116,3 +116,7 @@ Lead đã báo sửa xong 6 frame L1; hiện có `r1_L1_T.csv` trong hồ sơ. C
 - guideline_v1.md là bản chuẩn bị, giữ baseline v0 và liệt kê đề xuất chờ duyệt.
 - audit_log_r2.csv mới có tiêu đề do chưa có lượt kiểm vòng 2. gold_report.md ghi trạng thái chưa có số Coach.
 - present.pdf có đủ 5 trang, trình bày số liệu hiện có và quyết định Hold. Chưa có bộ nhãn cuối vòng 2 để chốt nghiệm thu.
+
+## Tiếp nhận phản hồi L5 trên máy Mạnh · 11/12/2026
+
+Đã pull hồ sơ Vinh commit 6f9c701, áp dụng 33 thay đổi K1 và sửa thêm hai lỗi xác nhận còn mở. CVAT 2.82.0 task 48/job 46 hiện 100 Shape, 0 Track/Tag. Xuất snapshot K1 với bảng nối ID nguồn sang ID CVAT 8848–8947; R0/T giữ nguyên. Có AI hỗ trợ, người kiểm theo lịch VINH, người thao tác MANH; còn chờ xác nhận Vinh và lượt K2 Dũng. [Báo cáo đầy đủ](MANH-L5-sync-r1.md).

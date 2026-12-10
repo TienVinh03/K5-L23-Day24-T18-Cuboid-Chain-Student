@@ -1,8 +1,8 @@
 # QC5 · Nhóm T18 · Tạm giữ lô
 
-**Hold** · Hoàng Quốc Mạnh (`MANH`), QA lead · 10/12/2026
+**Hold** · Hoàng Quốc Mạnh (`MANH`), QA lead · 11/12/2026
 
-Lịch vòng 2 xác định 30 frame thuộc L1–L5. Hồ sơ hiện có **0/5 snapshot K2 vòng 2**, chưa có guideline v1 và mốc commit khóa bộ nhãn. Coach chưa cung cấp danh sách frame khó trong hồ sơ. Theo bước xác minh phạm vi của QC5, lô đang ở trạng thái Hold.
+Lịch vòng 2 xác định 30 frame thuộc L1–L5. Hồ sơ hiện có **0/5 snapshot K2 vòng 2**, chưa có guideline v1 được duyệt và mốc commit khóa bộ nhãn. Coach chưa cung cấp danh sách frame khó trong hồ sơ. Theo bước xác minh phạm vi của QC5, lô đang ở trạng thái Hold.
 
 | Chỉ số T7 | Tiến độ trên bản v1 |
 | --- | --- |
@@ -14,7 +14,7 @@ Lịch vòng 2 xác định 30 frame thuộc L1–L5. Hồ sơ hiện có **0/5 
 
 ## Kế hoạch quét frame
 
-Danh sách dự kiến ưu tiên frame ít hộp trong snapshot vòng 1 mới nhất của từng phần việc. Với L5, dùng số hộp của bản T sau sửa để xếp ưu tiên ban đầu. Chốt lại danh sách trên bản v1 trước khi quét và ghi phát hiện vào `qc5-frames.csv`.
+Danh sách dự kiến ưu tiên frame ít hộp trong snapshot vòng 1 mới nhất của từng phần việc. Với L5, dùng bản K1 đã đồng bộ để xếp ưu tiên ban đầu. Chốt lại danh sách trên bản v1 trước khi quét và ghi phát hiện vào `qc5-frames.csv`.
 
 | Phần việc | Frame dự kiến | Cuboid trong 50 m ở bản tham chiếu | Nguồn tham chiếu | Người kiểm theo TEAM |
 | --- | --- | ---: | --- | --- |
@@ -22,7 +22,7 @@ Danh sách dự kiến ưu tiên frame ít hộp trong snapshot vòng 1 mới nh
 | L2 | `s02f44` | 6 | `r1_L2_T.csv` | NAM |
 | L3 | `s04f50` | 7 | `r1_L3_K1.csv` | KHOI |
 | L4 | `s05f57` | 3 | `r1_L4_T.csv` | MANH |
-| L5 | `s05f38` | 15 | `r1_L5_T.csv` sau sửa | VINH |
+| L5 | `s01f30` | 7 | `r1_L5_K1.csv` đã đồng bộ, 100 hộp | VINH |
 
 ## Rút mẫu khi khóa bản v1
 

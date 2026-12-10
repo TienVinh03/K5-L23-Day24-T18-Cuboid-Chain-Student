@@ -1,0 +1,80 @@
+{
+  "date": "2026-12-11",
+  "input_commit": "6f9c701",
+  "task_id": 48,
+  "job_id": 46,
+  "cvat_version": "2.82.0",
+  "shapes": 100,
+  "tracks": 0,
+  "tags": 0,
+  "source_id_mapping": "L5_K1_id_map.csv",
+  "cvat_id_min": 8848,
+  "cvat_id_max": 8947,
+  "api_signature_fnv32": 382831996,
+  "api_compared_fields": "id,frame,label_id,x,y,z,rx,ry,yaw,l,w,h,occluded; geometry rounded to centimetres/0.01 rad",
+  "frame_counts": {
+    "s01f30": 7,
+    "s03f18": 25,
+    "s04f08": 17,
+    "s05f05": 23,
+    "s05f29": 20,
+    "s05f38": 8
+  },
+  "class_counts": {
+    "Car": 83,
+    "Cyclist": 8,
+    "Pedestrian": 7,
+    "Truck": 2
+  },
+  "confirmed_actions": {
+    "delete_E6": 28,
+    "reverse_E1": 5,
+    "refit_reclass_Truck": 1,
+    "add_Cyclist": 1
+  },
+  "pending_candidates": 26,
+  "preserved": [
+    "r0_L5.csv",
+    "r1_L5_T.csv"
+  ],
+  "rules": [
+    "R_DAY",
+    "R_SIZE",
+    "R_PTS",
+    "R_OVERLAP",
+    "R_AXIS",
+    "R_CENTER"
+  ],
+  "flags": 106,
+  "flags_by_rule": {
+    "R_DAY": 20,
+    "R_CENTER": 82,
+    "R_AXIS": 4
+  },
+  "new_geometry_checks": [
+    {
+      "frame": "s03f18",
+      "source_id": "8879",
+      "cvat_id": 8879,
+      "points_in_box": 621,
+      "ground_estimate": -1.6276980638504028,
+      "bottom": -1.62
+    },
+    {
+      "frame": "s04f08",
+      "source_id": "8673",
+      "cvat_id": 8895,
+      "points_in_box": 890,
+      "ground_estimate": -2.153758239746094,
+      "bottom": -2.19
+    }
+  ],
+  "artifacts_sha256": {
+    "snapshots/r1_L5_K1.csv": "cfd647378d6557e401084c2b967429c0876078908be33342aed8d6b0d3f172b2",
+    "L5_K1_id_map.csv": "263e39bd4b6bcf4b13b095b144b11f8b6e2962847ee8413125e306f7e8a1cb26",
+    "MANH-L5-feedback-r1.csv": "40a221aa33ec8bf487701b88d5812e0c13a50f929ea4132fb7c980d95cb4a14c",
+    "audit_log_r1.csv": "b7290eccf057a01c842b5ddf9e9e7a1ac61589a229766c9dd44f9db0de22bd4a"
+  },
+  "unit_tests": "18/18 pass with PYTHONUTF8=1; tests verify tools, not label quality",
+  "limitation": "AI-assisted operations by MANH on feedback credited to VINH; independent K1 confirmation and DUNG K2 pending; no r2/QC5/Gold claimed"
+}

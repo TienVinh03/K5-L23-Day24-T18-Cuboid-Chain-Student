@@ -1,36 +1,36 @@
 # Báo cáo thành viên v0 · T18
 
-Ngày tổng hợp 11/12/2026. Nguồn là audit vòng 1 hiện có, gồm 40 dòng, 23 lỗi chính và 17 lỗi nặng. Có 23 dòng nguồn T, 17 dòng nguồn PL. Ba lỗi được phát hiện sau K1 ở L3. Hồ sơ còn thiếu 6 snapshot vòng 1, nên các số đếm phản ánh phạm vi đã ghi.
+Cập nhật 11/12/2026 từ **90 dòng audit vòng 1**: 65 chính, 25 nặng; 31 nguồn T, 59 nguồn PL. Có 18/20 snapshot vòng 1, thiếu L1 K2 và L5 K2. Số liệu là phạm vi nhật ký đã ghi, gồm các lượt kiểm có AI hỗ trợ và bản sửa offline; chưa thay nghiệm thu độc lập trên CVAT.
 
 ## Mã lỗi theo tác giả
 
-Bảng đếm nguồn T theo scripts/audit_report.py. Các dòng PL được báo riêng.
+Đếm nguồn T bằng `scripts/audit_report.py`; nguồn PL được báo riêng dù lỗi còn trong nhãn sau lượt tác giả. Số 0 là chưa có dòng audit nguồn T tương ứng, không có nghĩa không sai.
 
 | Tác giả | E1 | E2 | E3 | E4 | E5 | E6 | E7 | E8 | Tổng |
 | --- | ---: | ---: | ---: | ---: | ---: | ---: | ---: | ---: | ---: |
 | VINH | 2 | 0 | 0 | 0 | 1 | 0 | 0 | 0 | 3 |
 | DUNG | 0 | 3 | 2 | 1 | 0 | 0 | 0 | 0 | 6 |
 | NAM | 0 | 0 | 1 | 1 | 13 | 3 | 0 | 0 | 18 |
-| KHOI | 1 | 0 | 0 | 1 | 0 | 0 | 0 | 0 | 2 |
-| MANH | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 |
+| KHOI | 2 | 0 | 0 | 1 | 0 | 0 | 0 | 0 | 3 |
+| MANH | 0 | 0 | 0 | 0 | 1 | 0 | 0 | 0 | 1 |
 
-17 dòng PL gồm E1=6, E6=11. Số 0 ở bảng biểu thị chưa có dòng audit nguồn T cho mã đó trong hồ sơ hiện tại.
+59 dòng PL: E1=12, E2=7, E4=1, E6=39.
 
 ## Lỗi còn tồn sau K1
 
-| K1 | E3 | E4 | E6 | Tổng | Gây thêm được xác minh |
-| --- | ---: | ---: | ---: | ---: | --- |
-| VINH | 0 | 0 | 0 | 0 | Chờ Gold |
-| DUNG | 0 | 0 | 0 | 0 | Chờ Gold |
-| NAM | 0 | 0 | 0 | 0 | Chờ Gold |
-| KHOI | 1 | 1 | 1 | 3 | Chờ Gold |
-| MANH | 0 | 0 | 0 | 0 | Chờ Gold |
+Đếm lỗi nguồn T/PL được người K2 ghi ở lượt 3. Chưa có dữ liệu Gold để đo lỗi gây thêm do K1; không suy lỗi gây thêm từ khác biệt snapshot.
 
-## Hành động và mục tiêu đề xuất
+| K1 | E1 | E2 | E3 | E4 | E6 | Tổng |
+| --- | ---: | ---: | ---: | ---: | ---: | ---: |
+| VINH | 0 | 0 | 0 | 0 | 0 | 0 |
+| DUNG | 0 | 0 | 0 | 0 | 0 | 0 |
+| NAM | 0 | 10 | 2 | 1 | 0 | 13 |
+| KHOI | 0 | 0 | 1 | 1 | 1 | 3 |
+| MANH | 2 | 0 | 0 | 0 | 0 | 2 |
 
-Các mục tiêu dưới đây chờ thành viên xác nhận trước vòng 2. Mẫu số phải được giữ theo cùng định nghĩa khi đo trước/sau.
+## Hành động và mục tiêu trước vòng 2
 
-| Thành viên | Bằng chứng vòng 1 | Hành động | Mục tiêu đề xuất |
+| Thành viên | Baseline đã ghi | Hành động | Mục tiêu / điều kiện so |
 | --- | --- | --- | --- |
 | VINH | 2 dòng E1 nguồn T trong L1 | Kiểm đầu/đuôi bằng camera trước lưu | E1 nguồn T ≤1 ca trên cùng 6 frame ở vòng 2 |
 | DUNG | L2: 10 E2 (7 PL, 3 T), 2 E3, 1 E4; 95 hộp/6 frame | Kiểm Side/Front từng hộp với nền cục bộ | E2 còn tồn sau T ≤5 ca/6 frame, từ baseline 10; xem DUNG-cai-thien.md |
@@ -38,14 +38,8 @@ Các mục tiêu dưới đây chờ thành viên xác nhận trước vòng 2. 
 | KHOI | K2 phát hiện 3 ca E3/E4/E6 còn lại sau K1 L3 | Kiểm kích thước, lớp và nền trên từng hộp trước chuyền | Còn tồn sau K1 ≤1 ca trên cùng L3, đối chiếu vai đổi ở vòng 2 |
 | MANH | 6 ca phát hiện trong hai lượt kiểm, L5 chưa có audit K1/K2 | Kiểm cây, lan can, ego và ghi đủ các cờ được giữ | Chờ baseline lỗi E6 L5 từ người kiểm, dự kiến giảm 50% khi baseline >0 |
 
-Việc đổi K1/K2 ở vòng 2 làm thay đổi người nhận vai. Khi so cải thiện cá nhân cần tách theo vai và mẫu số, hoặc chốt cùng bộ hộp để so. Các mục tiêu khác vai ở trên cần nhóm thống nhất cơ sở so sánh trước khi sử dụng.
+Mục tiêu của người khác vẫn là đề xuất trừ khi có xác nhận riêng. Không dùng các ứng viên chưa phân xử làm baseline lỗi xác nhận. Khi đổi K1/K2 phải tách vai, định nghĩa và mẫu số trước khi tính mức đạt.
 
 ## Đề xuất guideline
 
-- 14 E6 trong 40 dòng audit làm căn cứ ĐX-T18-01 về cây, hàng rào và ego.
-- 9 E1 trong 40 dòng audit làm căn cứ ĐX-T18-02 về kiểm hướng đầu bằng camera.
-- 2 E4 trong 40 dòng audit làm căn cứ ĐX-T18-03 về lớp xe lớn và người đi xe.
-
-Ba đề xuất đang cho_duyet trong cr_form.csv. Chưa có người duyệt trong hồ sơ.
-
-Cập nhật riêng DUNG ngày 11/12: thêm 13 dòng audit L2, tổng audit hiện 53 dòng. Các tổng khác ở đầu báo cáo là bản tổng hợp 40 dòng trước cập nhật này. Chi tiết: `DUNG-cai-thien.md`.
+Bốn đề xuất trong `cr_form.csv` đều chờ duyệt. Audit hiện có E6=42, E1=16, E4=4, E2=10 làm căn cứ thảo luận về vật thật, hướng, lớp và đáy. Chưa ghi duyệt của Coach. Riêng L5 đã áp dụng 35 thao tác thật lên CVAT, gồm sửa hai lỗi xác nhận còn mở, có bảng nối ID; [báo cáo tiếp nhận](MANH-L5-sync-r1.md).
