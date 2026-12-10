@@ -5,7 +5,8 @@
 - Lead: Vũ Tiến Vinh.
 - SEED: `T18` (lead cung cấp; giữ nguyên dạng chuỗi).
 - Dữ liệu: dùng bản Data-VF đã giải nén từ Day 13, đã đối chiếu đủ 2.405 tệp khớp kích thước và CRC32 với ZIP trong Downloads; đã chép vào `data/Data-VF/`. ZIP vẫn có mật khẩu, không cần giải mã để dùng bản dữ liệu khớp này.
-- Trạng thái: đã chọn 30 frame thật theo yêu cầu lead bằng SEED `T18`, đã sinh `schedule.csv` và `schedule_r2.csv`; chưa có task ID hoặc kết quả thực hành.
+- Trạng thái: đã chọn 30 frame thật theo yêu cầu lead bằng SEED `T18`, đã sinh hai lịch. L1 của Vinh: task/job 42, 81 pre-label gốc, đã có `r0_L1.csv` và `r1_L1_T.csv`. L5 do Mạnh thực hiện trên máy riêng, chờ bổ sung task ID và snapshot từ máy Mạnh; L2–L4 chưa xác nhận task. Chưa ghi nhận hoàn thành kiểm chéo.
+- Môi trường máy Vinh: CVAT và SDK cùng phiên bản `2.74.1`; theo lead, Coach cho phép dùng bản này thay yêu cầu tối thiểu 2.83 trong tài liệu gốc. Dùng Python trong `.venv/` cho công cụ Day 24; PointPillars dùng môi trường Day 14 đã kiểm tra.
 - Căn cứ: `README.md`, `docs/lab-day24.html`, `RULES.md`, `RUBRIC.md`, `SUBMISSION.md` và `scripts/session.py`.
 
 ## Thành viên và trách nhiệm

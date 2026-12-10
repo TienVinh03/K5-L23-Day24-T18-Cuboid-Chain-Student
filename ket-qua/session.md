@@ -30,11 +30,11 @@ Lead đã yêu cầu chọn 30 frame bất kỳ từ 300 frame. Đây là danh s
 
 | Phần việc | Frame được giao | T | K1 vòng 1 | K2 vòng 1 | Máy tác giả / task ID |
 | --- | --- | --- | --- | --- | --- |
-| L1 | s02f08 s03f07 s05f39 s05f19 s02f47 s01f18 | VINH | DUNG | NAM | Chưa xác nhận |
+| L1 | s02f08 s03f07 s05f39 s05f19 s02f47 s01f18 | VINH | DUNG | NAM | Máy Vinh, localhost:8080, task 42 / job 42 |
 | L2 | s05f01 s01f04 s03f59 s04f18 s02f18 s02f44 | DUNG | NAM | KHOI | Chưa xác nhận |
 | L3 | s02f05 s01f25 s02f28 s04f50 s01f22 s04f07 | NAM | KHOI | MANH | Chưa xác nhận |
 | L4 | s05f57 s05f46 s02f02 s02f34 s02f43 s04f22 | KHOI | MANH | VINH | Chưa xác nhận |
-| L5 | s04f08 s05f38 s05f29 s05f05 s03f18 s01f30 | MANH | VINH | DUNG | Chưa xác nhận |
+| L5 | s04f08 s05f38 s05f29 s05f05 s03f18 s01f30 | MANH | VINH | DUNG | Máy Mạnh; chờ bổ sung task ID |
 
 Vòng 2 giữ tác giả và frame, đổi K1/K2 theo lịch trong `TEAM.md`. Thay đổi guideline chỉ áp dụng sau khi được duyệt.
 
@@ -46,7 +46,43 @@ Vòng 2 giữ tác giả và frame, đổi K1/K2 theo lịch trong `TEAM.md`. Th
 - Đọc JSON calibration của đủ 5 sequence.
 - Lịch hai vòng đúng schema của `labkit`, mỗi phần có 6 frame; tác giả/frame giữ nguyên và K1/K2 đổi chỗ. Các danh sách riêng từng L khớp lịch chung.
 - `git check-ignore` xác nhận dữ liệu gốc và danh sách local được bỏ qua.
-- `python -X utf8 check_setup.py --data-vf data/Data-VF` chưa đạt kiểm môi trường: Python hiện thiếu module `cvat_sdk` khi mở `export_snapshot.py`. Chưa xác minh phiên bản/đăng nhập CVAT, chưa tạo task và chưa chạy PointPillars.
+- `.venv/Scripts/python.exe -X utf8 check_setup.py --data-vf data/Data-VF` đã đạt kiểm dữ liệu và mở các lệnh starter. `pip check` không báo xung đột phụ thuộc.
+
+## Môi trường và task L1 của Vinh
+
+- CVAT local: `http://localhost:8080`, server `2.74.1`; CVAT SDK trong `.venv/` của repo là `2.74.1`. Theo lead, Coach đã cho phép giữ bản này thay yêu cầu tối thiểu 2.83 của tài liệu gốc.
+- `check_setup.py` gốc vẫn có ngưỡng tối thiểu 2.83 khi dùng cờ kiểm CVAT. Xác minh phiên bản, đăng nhập, tạo task, nhãn và tải dữ liệu L1 được thực hiện trực tiếp bằng SDK cùng nhánh, không coi ngưỡng kiểm phiên bản gốc là đã đạt.
+- Python Day 24: `.venv/Scripts/python.exe`, Python 3.11.9; môi trường dùng các gói nền đã có trên máy, thêm CVAT SDK riêng. Bản pin local: `local/requirements-runtime.txt`.
+- Python PointPillars: `.venv/Scripts/python.exe` trong repo Day 14 của Vinh, PyTorch `2.15.0+cpu`. `pp_selftest.py --data <Data-VF>` báo `TẤT CẢ OK`.
+- Cấu hình dự đoán: bản `best_config.json` Day 14 của Vinh, chép vào `local/best_config_day14.json`; score threshold 0,5, min_points 10, 4 lượt quét, phạm vi 50 m. Chưa so cấu hình của thành viên khác.
+- Đầu ra nguyên gốc: `local/pp_L1.json`; bản CSV trước nạp: `local/pre_L1.csv`; gói upload: `local/DAY24-T18-L1-VINH.zip`. Các tệp này là local, không đưa dữ liệu ảnh/point cloud lên fork.
+- Task: `DAY24-T18-L1-VINH`, ID `42`, 3D, gán cho tài khoản `tienvinh`; đúng 5 nhãn Car, Truck, Bus, Cyclist, Pedestrian.
+- Job làm bài: `http://localhost:8080/tasks/42/jobs/42`, ID `42`; chỉ có 1 job cho đủ 6 frame.
+- Thứ tự frame trong CVAT là thứ tự tên tăng dần: `s01f18`, `s02f08`, `s02f47`, `s03f07`, `s05f19`, `s05f39`. Tập frame khớp danh sách L1; chỉ số frame nội bộ được nối theo metadata, không theo thứ tự danh sách lấy mẫu.
+- Đã nạp **81 cuboid dạng Shape**, không có Track/Tag. Đã xuất snapshot gốc `snapshots/r0_L1.csv` với đúng ID từ CVAT, giữ nguyên để so chi phí sửa.
+- Đã tải lại chunk gốc từ API: đủ 6 PCD nhị phân. Đã tải lại và kiểm giải mã đủ 42 ảnh camera liên quan (7 mỗi frame); mỗi frame có `has_related_context=true`.
+- API, dự đoán và r0 khớp số hộp từng frame/lớp. Kiểm tra này xác nhận chuẩn bị task, chưa xác nhận độ đúng của nhãn. Chưa kiểm trực quan job do công cụ trình duyệt không truy cập được.
+- Thông tin đăng nhập chỉ dùng trong bộ nhớ khi kết nối; không ghi mật khẩu vào repo/hồ sơ.
+
+| Frame L1 | Car | Cyclist | Pedestrian | Tổng pre-label |
+| --- | ---: | ---: | ---: | ---: |
+| s01f18 | 13 | 1 | 1 | 15 |
+| s02f08 | 14 | 3 | 0 | 17 |
+| s02f47 | 6 | 1 | 2 | 9 |
+| s03f07 | 13 | 1 | 0 | 14 |
+| s05f19 | 16 | 2 | 0 | 18 |
+| s05f39 | 8 | 0 | 0 | 8 |
+| Tổng | 70 | 8 | 3 | 81 |
+
+Lead đã báo sửa xong 6 frame L1; hiện có `r1_L1_T.csv` trong hồ sơ. Chưa ghi nhận hoàn thành K1/K2.
+
+## Task L5 của Mạnh
+
+- Tác giả L5 trong lịch/audit: `MANH` — Hoàng Quốc Mạnh.
+- Mạnh thực hiện trên máy riêng theo xác nhận của lead; chờ bổ sung task ID và snapshot xuất từ task thực tế của Mạnh.
+- Danh sách 6 frame L5 và lịch T/K1/K2 giữ nguyên theo `schedule.csv` và `schedule_r2.csv`.
+- Lịch vòng 1: Mạnh sửa → lưu/xuất `r1_L5_T.csv` → Vinh kiểm K1 và ghi audit → xuất `r1_L5_K1.csv` → Dũng kiểm K2 và ghi audit → xuất `r1_L5_K2.csv`.
+- Vòng 2 giữ tác giả Mạnh và task trên máy Mạnh, đổi K1 thành Dũng, K2 thành Vinh. Chưa ghi nhận kết quả sửa/kiểm của L5 trong hồ sơ nhóm.
 
 ## Khóa phiên bản trước QC5
 
