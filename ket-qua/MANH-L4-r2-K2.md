@@ -12,10 +12,38 @@ Ngày 11/12/2026. Đầu vào là K1 VINH từ commit `26a23b5`, snapshot SHA256
 
 [Ba thay đổi trước/sau](MANH-L4-r2-K2-changes.csv) được nối thành 3 dòng audit: tác giả KHOI, người kiểm MANH, lượt 3, round 2. E1 có nguồn K1; hai E6 đã có trong T, không khẳng định K1 tạo ra. Sáu luật không bắt đúng mã của cả ba ca này trên đầu vào K1; `co_bi_script_co=khong`. Tổng audit vòng 2 tại mốc bàn giao là 20 dòng, giữ nguyên 17 dòng trước đó.
 
-**Còn 12 dòng cần xác minh**, không phải 12 lỗi đã chốt: [danh sách](MANH-L4-r2-K2-pending.csv). Giữ Car12397 theo K1 để chờ phân xử công năng van; giữ Truck12333 đã đổi lớp/căn ở K1, cần kiểm đủ cabin/thùng. Chưa đủ cơ sở phục hồi Car12388 mà K1 xóa trong 50 m. Các ứng viên người/xe chưa có hộp, đáy12330 và công năng van12404/12410 còn chờ. Không thêm/xóa hộp chỉ để đủ số hoặc hết cờ. Thuộc tính che khuất chưa chốt theo bất nhất R-T18-01.
+Lượt rà nhanh (commit `26209ea`) để lại 12 dòng cần xác minh; cờ script lúc đó là 64. Các số này đã được thay bằng lượt kiểm tiếp bên dưới.
 
-Cổng script trên K2 còn **64 cờ**: 60 R_CENTER, 1 R_AXIS, 2 R_SIZE, 1 R_DAY; đây là yêu cầu rà tiếp, không phải 64 lỗi xác nhận. R_CENTER dựa median một mặt không đủ chứng minh E7; chưa có Gold. Cờ không giảm sau ba sửa ngữ nghĩa là kết quả thực đo.
+## Kiểm tiếp 12 ca chờ
 
-[Gói Datumaro3D](imports/r2_L4_K2-Datumaro3D.zip) chỉ chứa `annotations/default.json`; không có BIN/PCD/ảnh/Gold. [Manifest](imports/MANH-L4-r2-K2-manifest.json) và [bảng nối ID nguồn](imports/r2_L4_K2-source-ids.csv) đi kèm. Chưa đồng bộ CVAT; không có ID mới, cột `cvat_id` để trống. Kiểm metadata sáu frame, backup nhãn và đối chiếu công việc mới hơn trước khi Replace trên task L4 nhận bàn giao. Task44/job44 trên máy Vinh đang là bản K1, không mặc định trùng task trên máy Khởi.
+Đầu vào là bản rà nhanh 69 hộp ở commit `38ba7ed`. Cả **12/12 ca đã có kết luận**: 8 ca sửa, 4 ca giữ nguyên. Chi tiết và bằng chứng từng ca có trong [pending](MANH-L4-r2-K2-pending.csv) (cột `resolution`, `evidence`, `case_id` L4-P01…P12).
 
-**Trạng thái bàn giao: CSV/gói import đã xuất; nhãn chưa khóa, QC5 vẫn Hold.** Có tệp K2 không đồng nghĩa đã kiểm hết vật thiếu hoặc đạt chất lượng. Kết quả kiểm cấu trúc/gói import và các lệnh kiểm repo được ghi ở [verification](MANH-L4-r2-K2-verification.json).
+| Ca | Kết luận |
+| --- | --- |
+| L4-P01 s04f22/12397 | Đổi Car → Truck vì van có khoang hàng kín. Đây là quyết định K2 khác K1 của VINH; không ghi là Coach đã duyệt. |
+| L4-P02 s04f22/12398 | Hạ cả hộp, đáy từ -1.060 xuống -1.580 m theo nền đường đã fit; giữ chiều cao. Bật occluded. |
+| L4-P03 s05f46/12333 | Giữ Truck, nới rộng 1.85 → 2.15 m. Chênh 13.7%, chỉ ghi là tinh chỉnh, không tính E3. |
+| L4-P04 s02f02/12388 | Phục hồi Car mà K1 đã xóa, ở 49.28 m. Bật occluded. Ghi E5 chính. |
+| L4-P05 s02f34/12242 | Giữ yaw 271°. R_AXIS là cờ nhầm. |
+| L4-P06 s05f46/12330 | Giữ đáy. R_DAY lấy nhầm nền bồn cây. |
+| L4-P07 s05f57/12410 | Giữ Car vì đây là van chở người. R_SIZE chỉ vượt ngưỡng 0.8%. |
+| L4-P08 s05f46/12404 | Giữ Car vì đây là van chở người. |
+| L4-P09 s05f46/12348 | Giữ Car, bật occluded, không xóa. |
+| L4-P10–P12 s04f22, s02f34 | Thêm 6 vật thiếu: 4 Pedestrian và 2 Cyclist, ID tạm 900003–900008. Ghi E5 chính. |
+
+Đầu ra [r2_L4_K2.csv](snapshots/r2_L4_K2.csv): **76 cuboid / 6 frame**, gồm Car 58, Truck 3, Bus 1, Pedestrian 8, Cyclist 6. SHA256 `6538fde9edb5d5b318c7be9380c085cc8a655b4280c8d40d241806c4ec232a02` khớp [manifest](imports/MANH-L4-r2-K2-manifest.json). [Bảng thay đổi](MANH-L4-r2-K2-changes.csv) có 15 dòng. Audit vòng 2 thêm 11 dòng L4, nâng tổng lên **38 dòng**.
+
+Cổng script trên K2 còn **62 cờ**: 58 R_CENTER, 1 R_AXIS, 1 R_DAY, 1 R_SIZE, 1 R_PTS. Cờ là yêu cầu rà tiếp, không phải lỗi đã xác nhận. Các cờ R_AXIS 12242, R_DAY 12330 và R_SIZE 12410 đã được kiểm và giữ nguyên hộp. R_PTS 900008 đúng thực tế: hộp có 0 điểm LiDAR, chỉ được fit theo hai camera và điểm chạm nền. Cần giữ hạn chế này khi làm QC5/Gold.
+
+[Gói Datumaro3D](imports/r2_L4_K2-Datumaro3D.zip) chỉ chứa `annotations/default.json` (SHA256 `efb51edd…dcbcc`). Chưa đồng bộ CVAT, nên cột `cvat_id` để trống. Sáu ID 9000xx là ID tạm offline. Trước khi Replace trên task L4 nhận bàn giao, cần kiểm metadata sáu frame, backup nhãn và đối chiếu với công việc mới hơn. [Verification](MANH-L4-r2-K2-verification.json) chỉ ghi kết quả của lượt rà nhanh.
+
+## Ký nhận K2
+
+**Đã ký nhận lượt K2 L4 vòng 2** · Hoàng Quốc Mạnh (`MANH`), người kiểm K2 và QA lead · 11/12/2026
+
+MANH xác nhận đã xem lại 12 kết luận ở trên và chấp nhận bản 76 hộp làm đầu ra K2 L4 vòng 2. Phần phân tích có AI hỗ trợ. Chữ ký này không có nghĩa là:
+
+- nhãn đã đồng bộ hoặc lưu trên CVAT;
+- nhãn cuối đã khóa;
+- Coach hoặc Gold đã phân xử;
+- QC5 được Release. QC5 vẫn **Hold** theo [decision.md](decision.md).
