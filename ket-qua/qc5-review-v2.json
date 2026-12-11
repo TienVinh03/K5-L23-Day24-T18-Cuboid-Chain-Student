@@ -22,12 +22,20 @@
   "frame_scans": 5,
   "coach_trap_sampled": 0,
   "coach_trap_required": 0,
-  "human_QA_signed": false,
+  "human_QA_signed": true,
   "lead_lock_confirmed": true,
   "decision": "Hold",
   "gold_available": false,
   "lead_confirmed_by": "VINH via direct chat 2026-12-11",
   "coach_trap_original_required": 6,
   "coach_trap_waived": true,
-  "waiver_source": "Coach waiver reported by VINH via direct chat"
+  "waiver_source": "Coach waiver reported by VINH via direct chat",
+  "qa_signature": {
+    "name": "Hoang Quoc Manh",
+    "alias": "MANH",
+    "date": "2026-12-11",
+    "decision": "Hold",
+    "confirmation_channel": "Direct chat: participant identified as MANH, then confirmed Hold",
+    "scope": "QC5 on T18-v2-QC5-20261211; 26 pending cuboids and unresolved frame scan cases remain open; difficult-frame quota waived via VINH report of Coach waiver"
+  }
 }

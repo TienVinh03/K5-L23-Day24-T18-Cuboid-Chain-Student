@@ -1,5 +1,7 @@
 # QC5 · T18 · Hold
 
+**Cập nhật phiên bản hiện hành:** bộ v2 đã được VINH xác nhận khóa và MANH xác nhận **Hold** trong chat ngày 11/12/2026. Xem [quyết định v2](decision-v2.md) và [manifest v2](v2-lock.json). Nội dung bên dưới giữ lại làm hồ sơ QC của v1; các câu “chưa ký QA” ở bản v1 không mô tả trạng thái quyết định v2.
+
 Ngày 11/12/2026. Kết quả rà AI hỗ trợ theo yêu cầu lead VINH; **chưa có ký nghiệm thu của QA lead MANH**. Quyết định đề xuất là **Hold**, không phải Release. Người ký xác nhận còn để trống.
 
 ## Phiên bản và phạm vi
