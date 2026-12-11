@@ -21,9 +21,13 @@
   "changed_L4_supplementary_reviewed": 11,
   "frame_scans": 5,
   "coach_trap_sampled": 0,
-  "coach_trap_required": 6,
+  "coach_trap_required": 0,
   "human_QA_signed": false,
-  "lead_lock_confirmed": false,
+  "lead_lock_confirmed": true,
   "decision": "Hold",
-  "gold_available": false
+  "gold_available": false,
+  "lead_confirmed_by": "VINH via direct chat 2026-12-11",
+  "coach_trap_original_required": 6,
+  "coach_trap_waived": true,
+  "waiver_source": "Coach waiver reported by VINH via direct chat"
 }

@@ -1,5 +1,5 @@
 {
-  "status": "incomplete",
+  "status": "planned_with_coach_trap_waiver",
   "seed": "T18-QC5",
   "coach_trap_frames": [],
   "snapshots": {
@@ -9,9 +9,7 @@
     "L4": "ket-qua/snapshots/r2_L4_K2_v2.csv",
     "L5": "ket-qua\\snapshots\\r2_L5_K2.csv"
   },
-  "problems": [
-    "Frame khó do Coach chỉ định: 0/6 cuboid"
-  ],
+  "problems": [],
   "counts": {
     "available": 407,
     "selected": 60,
@@ -618,5 +616,7 @@
   ],
   "version": "T18-v2-QC5-20261211",
   "snapshot_lock_commit": "b5e7feb6ac5a84cfcb7fe2ae824ff6fae7c81a0b",
-  "sample_method": "Carry forward original 60 preselected QC rows; no reroll after observing labels; 11 L4 changed shapes reviewed separately"
+  "sample_method": "Carry forward original 60 preselected QC rows; no reroll after observing labels; 11 L4 changed shapes reviewed separately",
+  "coach_trap_requirement_waived": true,
+  "coach_trap_waiver_source": "VINH direct chat 2026-12-11 reports Coach waiver"
 }

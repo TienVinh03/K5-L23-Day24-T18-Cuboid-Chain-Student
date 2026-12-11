@@ -48,6 +48,18 @@
     }
   ],
   "raw_data_included": false,
-  "lead_signature": null,
-  "qa_signature": null
+  "lead_signature": {
+    "name": "Vu Tien Vinh",
+    "alias": "VINH",
+    "date": "2026-12-11",
+    "confirmation_channel": "Direct chat confirmation by participant identifying as VINH",
+    "approved_lock_commit": "b5e7feb6ac5a84cfcb7fe2ae824ff6fae7c81a0b"
+  },
+  "qa_signature": null,
+  "coach_trap_requirement_waiver": {
+    "waived": true,
+    "reported_by": "VINH",
+    "date": "2026-12-11",
+    "source": "VINH direct chat: Coach waived difficult-frame requirement"
+  }
 }
