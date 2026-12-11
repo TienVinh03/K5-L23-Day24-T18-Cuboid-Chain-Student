@@ -1,11 +1,13 @@
+**Nguồn số hiện hành:** [submission-readiness.md](ket-qua/submission-readiness.md), [decision.md](ket-qua/decision.md), [member_report_v1.md](ket-qua/member_report_v1.md). Các mốc cũ phía dưới giữ dấu vết tiến trình.
+
 # TEAM · Day 24 · T18
 
 - Mã nhóm: T18 (theo tên repo, cần đối chiếu mã Coach cấp).
-- Lớp/Level: chờ xác nhận theo lớp; không suy ra Level từ chuỗi L23 trong tên repo.
+- Tên repo hiện tại được lead xác nhận đúng và giữ nguyên; không đổi tên hoặc suy Level từ chuỗi L23.
 - Lead: Vũ Tiến Vinh.
 - SEED: `T18` (lead cung cấp; giữ nguyên dạng chuỗi).
 - Dữ liệu: dùng bản Data-VF đã giải nén từ Day 13, đã đối chiếu đủ 2.405 tệp khớp kích thước và CRC32 với ZIP trong Downloads; đã chép vào `data/Data-VF/`. ZIP vẫn có mật khẩu, không cần giải mã để dùng bản dữ liệu khớp này.
-- Trạng thái cập nhật 11/12/2026: có **20/20 snapshot vòng 1**, 141 dòng audit vòng 1, **4/4 đề xuất đã duyệt**, và **13/15 snapshot vòng 2**; tổng **33/35 snapshot**. Audit vòng 2 có **20 dòng**. MANH đã xuất K2 L4 69 hộp/gói import offline sau lượt rà nhanh; còn ca cần xác minh, chưa khóa nhãn. DUNG đã bàn giao K2 L1 65 hộp. Một số kết quả khác còn là CSV/gói import offline, cần phân biệt với đã lưu CVAT.
+- Trạng thái hiện hành: **35/35 snapshot** (20 vòng1,15 vòng2), audit hoạt động **139/30 dòng**, 4/4 đề xuất duyệt. Đủ5 K2 khóa tại `1e2a075`; QC rà AI60 hộp/5frame, còn32 hộp/2ca quét chờ; **Hold**, chưa ký QA/Gold. Xem [quyết định](ket-qua/decision.md), [hồ sơ nộp](ket-qua/submission-readiness.md).
 - Môi trường máy Vinh: CVAT và SDK cùng phiên bản `2.74.1`; theo lead, Coach cho phép dùng bản này thay yêu cầu tối thiểu 2.83 trong tài liệu gốc. Dùng Python trong `.venv/` cho công cụ Day 24; PointPillars dùng môi trường Day 14 đã kiểm tra.
 - Căn cứ: `README.md`, `docs/lab-day24.html`, `RULES.md`, `RUBRIC.md`, `SUBMISSION.md` và `scripts/session.py`.
 
@@ -15,15 +17,15 @@
 | --- | ---: | --- | --- | --- |
 | L1 · VINH | 70 hộp | DUNG: 65 hộp | NAM: 64 hộp | Vòng 2 đủ T/K1/K2, mỗi bản 65 hộp. DUNG K2 sửa hướng 6744, ghi 1 E1; xem [DUNG-L1-r2-K2.md](ket-qua/DUNG-L1-r2-K2.md). |
 | L2 · DUNG | 95 hộp | NAM: 95 hộp (chuyển tiếp), đã ghép 16 dòng audit K1 | KHOI: 95 hộp, 13 dòng audit K2 | Vòng 2 có T/K1 95 hộp và NAM K2 96 hộp; xem [NAM-L2-r2-K2.md](ket-qua/NAM-L2-r2-K2.md). |
-| L3 · NAM | 80 hộp | KHOI: 93 hộp | MANH: 92 hộp, bản sửa offline | Vòng 2 đã có T NAM 92 hộp và K1 MANH 93 hộp (87 trong 50 m), 5 dòng audit; chờ đồng bộ máy NAM rồi KHOI kiểm K2. Xem [báo cáo vòng 2 Mạnh](ket-qua/MANH-r2-review.md). |
+| L3 · NAM | 80 hộp | KHOI: 93 hộp | MANH: 92 hộp, bản sửa offline | Vòng2 đã đủ T92, K1/K2 cùng93 hộp (87 trong50m); KHOI đã ghi5 E2 tại K2. Đồng bộ máy tác giả vẫn cần xác nhận. Xem [báo cáo vòng 2 Mạnh](ket-qua/MANH-r2-review.md). |
 | L4 · KHOI | 85 hộp | MANH: 84 hộp, bản sửa offline | VINH: 84 hộp, bản sửa offline | Vòng 2: KHOI T79 → VINH K1 71 → MANH K2 69 hộp offline; sửa1 E1, xóa2 E6, thêm3 audit. Còn12 dòng chờ xác minh, chưa khóa nhãn. [Bàn giao K2](ket-qua/MANH-L4-r2-K2.md). |
-| L5 · MANH | 127 hộp | VINH: 100 hộp; MANH đã đồng bộ CVAT | DUNG: 88 hộp, đủ K2 vòng 1 | Vòng 2 có MANH T 89 hộp và DUNG K1 88 hộp; chờ VINH K2. Xem [DUNG-L5-r2-K1.md](ket-qua/DUNG-L5-r2-K1.md). |
+| L5 · MANH | 127 hộp | VINH: 100 hộp; MANH đã đồng bộ CVAT | DUNG: 88 hộp, đủ K2 vòng 1 | Vòng 2 có MANH T 89 hộp và DUNG K1 88 hộp; VINH đã xuất K2 91 hộp, đang Hold chờ QC/phân xử. Xem [DUNG-L5-r2-K1.md](ket-qua/DUNG-L5-r2-K1.md). |
 
 **Phản hồi mới của Vinh:** [báo cáo K1 L5/K2 L4](ket-qua/VINH-review-r1.md), [35 thao tác sửa](ket-qua/VINH-changes-r1.csv), [2 lỗi xác nhận chưa sửa và 44 ca nghi vấn](ket-qua/VINH-pending-r1.csv), [kết quả kiểm tra](ket-qua/VINH-test-r1.json). K1 L5 gồm xóa 28 hộp và đảo hướng 5 hộp; K2 L4 đảo hướng 2 hộp. Đây là hồ sơ phát hiện offline có AI hỗ trợ. Riêng L5 đã được MANH tiếp nhận và đồng bộ CVAT theo [báo cáo nhận phản hồi](ket-qua/MANH-L5-sync-r1.md); L4 vẫn chờ máy tác giả. Chưa có xác nhận nghiệm thu độc lập của Vinh.
 
 **Mạnh đã tiếp nhận L5:** đã pull commit `6f9c701`, áp dụng 28 xóa + 5 đảo hướng, thêm scooter `8879` ở `s03f18`, đổi/căn Truck nguồn `8673` ở `s04f08`, lưu CVAT và đối chiếu đủ 100 Shape. [61 dòng phản hồi](ket-qua/MANH-L5-feedback-r1.csv) gồm 35 thao tác đã lưu và 26 ca nghi vấn tại mốc bàn giao K1. Người kiểm theo lịch vẫn là VINH, người thao tác là MANH. [Bảng nối ID nguồn → CVAT](ket-qua/L5_K1_id_map.csv). R0/T giữ nguyên; sau đó DUNG đã bàn giao K2 vòng 1 gồm 88 hộp, xem [DUNG-L5-K2-review.md](ket-qua/DUNG-L5-K2-review.md). MANH đã tiếp nhận làm T vòng 2 offline, xem [báo cáo mới](ket-qua/MANH-r2-review.md).
 
-Audit vòng 1 hiện có **141 dòng**, đã sửa lại hai dòng trạng thái L5 bị lùi sau ghép nhánh. Vòng 2 có L1 T/K1/K2, L2 T/K1/K2, L3 T/K1, L4 T/K1/K2, L5 T/K1; audit có20 dòng. **Còn2 snapshot:** L3 K2 (KHOI), L5 K2 (VINH). K2 L4 là bản rà nhanh offline có ca chờ, chưa khóa nhãn cuối hoặc làm QC5/Gold.
+Audit hoạt động hiện139 dòng vòng1 và30 dòng vòng2; hai E6 được rút có lưu lịch sử. Đã đủ35 snapshot, trong đó K2 L3 của KHOI và K2 L5 của VINH đã có. Các đoạn mô tả kiểm offline phía trên giữ lịch sử, không thay quyết định Hold hiện hành.
 
 ## Thành viên và trách nhiệm
 

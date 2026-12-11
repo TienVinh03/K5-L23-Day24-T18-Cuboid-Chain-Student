@@ -1,0 +1,142 @@
+{
+  "date": "2026-12-11",
+  "round": 2,
+  "part": "L5",
+  "stage": "K2",
+  "author": "MANH",
+  "upstream_reviewer": "DUNG",
+  "reviewer": "VINH",
+  "task_id": 45,
+  "job_id": 45,
+  "status": "exported_K2_pending_QC_not_Release",
+  "reviewer_reported_complete": true,
+  "checked_snapshot": "local/vinh-L5-r2-K2/L5-check-20261211_114352_519.csv",
+  "checked_snapshot_sha256_utf8_lf": "91b5ed82cf2f58f9c3d47a015491661f0d105fb85c93c0bf27ce7471d374c8bd",
+  "baseline_sha256_utf8_lf": "139fc0d308af1f65ff1b7a5ef3b82512faa6a923819579e96786acf45277c4af",
+  "latest_K1_sha256_utf8_lf": "f3c06aec40015c291b3bc131d73b1fd9cbcabae5421b166d9fc66a0185777296",
+  "baseline_matches_latest_K1": false,
+  "before_count": 88,
+  "after_count": 91,
+  "within_50m": 91,
+  "schema_valid": true,
+  "modified": 51,
+  "added": 4,
+  "deleted": 1,
+  "unchanged": 36,
+  "flags": 83,
+  "flags_by_rule": {
+    "R_DAY": 6,
+    "R_CENTER": 75,
+    "R_AXIS": 2
+  },
+  "class_counts": {
+    "Car": 71,
+    "Truck": 4,
+    "Cyclist": 6,
+    "Pedestrian": 8,
+    "Bus": 2
+  },
+  "historical_restorations": [
+    {
+      "frame": "s05f05",
+      "new_id": "7038",
+      "old_id": "8685"
+    },
+    {
+      "frame": "s05f29",
+      "new_id": "7039",
+      "old_id": "8711"
+    }
+  ],
+  "withdrawn_prior_E6": [
+    "s05f05/8685",
+    "s05f29/8711"
+  ],
+  "historical_audit_metrics_require_recalculation": false,
+  "deletion_8690_distance_m": 49.550678098286404,
+  "deletion_8690_user_reason": "mình nghĩ box 8690 đã ra ngoài phạm vi 50m",
+  "deletion_8690_reason_supported": false,
+  "upstream_changes_after_task_creation": [
+    {
+      "frame": "s01f30",
+      "source_id": "16266",
+      "changed_fields": [
+        "z"
+      ],
+      "baseline": {
+        "z": "-0.8996567850503256"
+      },
+      "latest_K1": {
+        "z": "-0.45456942584299864"
+      },
+      "reviewed": {
+        "z": "-0.7578158759594189"
+      }
+    },
+    {
+      "frame": "s01f30",
+      "source_id": "8615",
+      "changed_fields": [
+        "z"
+      ],
+      "baseline": {
+        "z": "-1.11"
+      },
+      "latest_K1": {
+        "z": "-1.498731861114502"
+      },
+      "reviewed": {
+        "z": "-1.1053749999999969"
+      }
+    }
+  ],
+  "final_snapshot_created": true,
+  "audit_rows_appended": 2,
+  "live_annotations_changed_by_assistant": false,
+  "release_ready": false,
+  "QC5_locked": false,
+  "previous_check_snapshot": "local/vinh-L5-r2-K2/L5-check-20261211_112749_694.csv",
+  "restoration_8690": {
+    "frame": "s05f05",
+    "source_id": "8690",
+    "prior_local_id": "7014",
+    "restored_local_id": "7042",
+    "restored_box": {
+      "frame": "s05f05",
+      "id": "7042",
+      "class": "Car",
+      "x": "-3.5443036552794265",
+      "y": "-49.77100717936772",
+      "z": "-1.3194654300542112",
+      "l": "4.31",
+      "w": "1.75",
+      "h": "1.64",
+      "yaw": "4.774482537777672",
+      "occluded": "0"
+    },
+    "distance_m": 49.89704644615251,
+    "shift_xy_from_baseline_m": 0.4055415584995905,
+    "other_90_boxes_unchanged": true,
+    "live_annotations_changed_by_assistant": false,
+    "verified_by": "User reported restoring box; API export contains one new Car at the matching location; frame and identity map checked."
+  },
+  "deletion_8690_resolved": true,
+  "source_ids_preserved": true,
+  "pending_restore_8690": false,
+  "final_snapshot": "ket-qua/snapshots/r2_L5_K2.csv",
+  "final_snapshot_sha256_utf8_lf": "91b5ed82cf2f58f9c3d47a015491661f0d105fb85c93c0bf27ce7471d374c8bd",
+  "audit_total_round2": 30,
+  "historical_E6_retractions_applied": 2,
+  "snapshot_lock_commit": "1e2a0757b7fc8ed403594ae1711359329e18b775",
+  "QC5_inputs_frozen": true,
+  "QC5_decision": "Hold",
+  "concurrent_K1_8664_after_snapshot_freeze": {
+    "upstream_commit": "0316f7bf74cc76d2740746aedff271748d8507c8",
+    "upstream_z": -1.308363636363637,
+    "upstream_h": 1.7378181818181795,
+    "K2_z": -1.3338713866126648,
+    "K2_h": 1.8477427732253269,
+    "disposition": "Preserve frozen K2 geometry; current upstream K1/Audit merged for history and metrics, not auto-overwrite user saved K2."
+  },
+  "latest_K1_sha256_after_team_merge": "7f3bd95ce7ba063fe3ff23ef37a33c94cbd5df50b3ed362c72b1c8bd001752d2"
+}

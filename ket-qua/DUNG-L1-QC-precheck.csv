@@ -1,0 +1,13 @@
+sample_id,frame,box_id,class,dist_m,status,note,source_sha256
+1,s01f18,6747,Car,37.533,pending,"Overlapping projection with near Car; sparse visible surface. Verify depth association, heading and hidden dimensions.",8b7d50c705ed399141fc50f650b74b842914c27d970b195c2954b4f888e24d5f
+2,s01f18,6748,Car,36.780,retain_preliminary,"Real distant light minivan in cam09/cam05; front visible, sparse LiDAR, no confirmed new error from preliminary view.",8b7d50c705ed399141fc50f650b74b842914c27d970b195c2954b4f888e24d5f
+3,s02f08,6760,Pedestrian,20.627,pending,Person beside two-wheel vehicles in cam01/cam07; verify standing/walking vs seated/riding before confirming Pedestrian.,8b7d50c705ed399141fc50f650b74b842914c27d970b195c2954b4f888e24d5f
+4,s02f08,6686,Cyclist,22.119,retain_preliminary,Rider and scooter visible cam07; longitudinal cluster and box bottom near road. No confirmed new error in preliminary view.,8b7d50c705ed399141fc50f650b74b842914c27d970b195c2954b4f888e24d5f
+5,s02f47,6737,Car,19.638,retain_preliminary,Real Audi front cam09; cam05 partly ego-occluded; visible face consistent with box.,8b7d50c705ed399141fc50f650b74b842914c27d970b195c2954b4f888e24d5f
+6,s02f47,6735,Car,16.063,retain_preliminary,"Real white sedan cam03/cam01; barrier blocks wheels; LiDAR covers body, road-contact precision limited.",8b7d50c705ed399141fc50f650b74b842914c27d970b195c2954b4f888e24d5f
+7,s03f07,6701,Car,29.508,pending,Distant object partly occluded by nearer flatbed/Car; projected overlap is not proof of matching depth. Verify class and geometry.,8b7d50c705ed399141fc50f650b74b842914c27d970b195c2954b4f888e24d5f
+8,s03f07,6695,Car,8.385,retain_preliminary,"Real silver sedan cam09/cam05; dense visible body points, front camera evidence; retain preliminary.",8b7d50c705ed399141fc50f650b74b842914c27d970b195c2954b4f888e24d5f
+9,s05f19,6720,Car,28.333,retain_preliminary,"Real dark hatchback rear cam03/cam01, box spans sparse body returns; retain preliminary.",8b7d50c705ed399141fc50f650b74b842914c27d970b195c2954b4f888e24d5f
+10,s05f19,6716,Car,25.584,retain_preliminary,"Real Car behind trees/bushes cam09, cam05 obscured; visible body returns support object, hidden geometry limited.",8b7d50c705ed399141fc50f650b74b842914c27d970b195c2954b4f888e24d5f
+11,s05f39,6766,Car,25.441,pending,"Blue van rear visible cam03/cam01; Car/Truck/Bus depends on passenger/cargo function, not color or size. Confirm function.",8b7d50c705ed399141fc50f650b74b842914c27d970b195c2954b4f888e24d5f
+12,s05f39,6709,Car,32.497,retain_preliminary,"Real distant red Car front cam09/cam08; sparse points support object, exact hidden dimensions limited.",8b7d50c705ed399141fc50f650b74b842914c27d970b195c2954b4f888e24d5f

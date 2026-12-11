@@ -1,0 +1,619 @@
+{
+  "status": "incomplete",
+  "seed": "T18-QC5",
+  "coach_trap_frames": [],
+  "snapshots": {
+    "L1": "ket-qua\\snapshots\\r2_L1_K2.csv",
+    "L2": "ket-qua\\snapshots\\r2_L2_K2.csv",
+    "L3": "ket-qua\\snapshots\\r2_L3_K2.csv",
+    "L4": "ket-qua\\snapshots\\r2_L4_K2.csv",
+    "L5": "ket-qua\\snapshots\\r2_L5_K2.csv"
+  },
+  "problems": [
+    "Frame khó do Coach chỉ định: 0/6 cuboid"
+  ],
+  "counts": {
+    "available": 400,
+    "selected": 60,
+    "available_by_part": {
+      "L1": 65,
+      "L2": 88,
+      "L3": 87,
+      "L4": 69,
+      "L5": 91
+    },
+    "selected_by_part": {
+      "L1": 10,
+      "L2": 13,
+      "L3": 16,
+      "L4": 10,
+      "L5": 11
+    },
+    "trap": {
+      "available": 0,
+      "selected": 0
+    },
+    "truck_or_bus": {
+      "available": 27,
+      "selected": 2
+    },
+    "over_30_m": {
+      "available": 127,
+      "selected": 16
+    }
+  },
+  "cuboids": [
+    {
+      "lat": "L1",
+      "frame": "s02f08",
+      "box_id": "6679",
+      "class": "Car",
+      "dist_m": 27.973062780435676,
+      "coach_trap": false,
+      "status": "unverified"
+    },
+    {
+      "lat": "L1",
+      "frame": "s02f08",
+      "box_id": "6689",
+      "class": "Car",
+      "dist_m": 28.953778419947074,
+      "coach_trap": false,
+      "status": "unverified"
+    },
+    {
+      "lat": "L1",
+      "frame": "s02f47",
+      "box_id": "6735",
+      "class": "Car",
+      "dist_m": 16.0630644876777,
+      "coach_trap": false,
+      "status": "unverified"
+    },
+    {
+      "lat": "L1",
+      "frame": "s03f07",
+      "box_id": "6696",
+      "class": "Car",
+      "dist_m": 10.268337877287495,
+      "coach_trap": false,
+      "status": "unverified"
+    },
+    {
+      "lat": "L1",
+      "frame": "s03f07",
+      "box_id": "6697",
+      "class": "Car",
+      "dist_m": 15.730877281849795,
+      "coach_trap": false,
+      "status": "unverified"
+    },
+    {
+      "lat": "L1",
+      "frame": "s03f07",
+      "box_id": "6763",
+      "class": "Car",
+      "dist_m": 24.978445982748074,
+      "coach_trap": false,
+      "status": "unverified"
+    },
+    {
+      "lat": "L1",
+      "frame": "s05f19",
+      "box_id": "16166",
+      "class": "Truck",
+      "dist_m": 44.916968703190186,
+      "coach_trap": false,
+      "status": "unverified"
+    },
+    {
+      "lat": "L1",
+      "frame": "s05f19",
+      "box_id": "6715",
+      "class": "Car",
+      "dist_m": 11.073588929438936,
+      "coach_trap": false,
+      "status": "unverified"
+    },
+    {
+      "lat": "L1",
+      "frame": "s05f19",
+      "box_id": "6716",
+      "class": "Car",
+      "dist_m": 25.583848030544583,
+      "coach_trap": false,
+      "status": "unverified"
+    },
+    {
+      "lat": "L1",
+      "frame": "s05f19",
+      "box_id": "6721",
+      "class": "Car",
+      "dist_m": 22.248027219132535,
+      "coach_trap": false,
+      "status": "unverified"
+    },
+    {
+      "lat": "L2",
+      "frame": "s01f04",
+      "box_id": "15884",
+      "class": "Car",
+      "dist_m": 6.618360358880438,
+      "coach_trap": false,
+      "status": "unverified"
+    },
+    {
+      "lat": "L2",
+      "frame": "s01f04",
+      "box_id": "15890",
+      "class": "Car",
+      "dist_m": 35.67100121048436,
+      "coach_trap": false,
+      "status": "unverified"
+    },
+    {
+      "lat": "L2",
+      "frame": "s01f04",
+      "box_id": "15900",
+      "class": "Cyclist",
+      "dist_m": 42.56921069339372,
+      "coach_trap": false,
+      "status": "unverified"
+    },
+    {
+      "lat": "L2",
+      "frame": "s01f04",
+      "box_id": "15902",
+      "class": "Cyclist",
+      "dist_m": 18.382380223374476,
+      "coach_trap": false,
+      "status": "unverified"
+    },
+    {
+      "lat": "L2",
+      "frame": "s02f18",
+      "box_id": "15913",
+      "class": "Car",
+      "dist_m": 4.3912105950409615,
+      "coach_trap": false,
+      "status": "unverified"
+    },
+    {
+      "lat": "L2",
+      "frame": "s02f18",
+      "box_id": "15915",
+      "class": "Car",
+      "dist_m": 15.368654646389839,
+      "coach_trap": false,
+      "status": "unverified"
+    },
+    {
+      "lat": "L2",
+      "frame": "s02f18",
+      "box_id": "15916",
+      "class": "Car",
+      "dist_m": 16.437304774506067,
+      "coach_trap": false,
+      "status": "unverified"
+    },
+    {
+      "lat": "L2",
+      "frame": "s02f18",
+      "box_id": "16088",
+      "class": "Car",
+      "dist_m": 48.05414025856268,
+      "coach_trap": false,
+      "status": "unverified"
+    },
+    {
+      "lat": "L2",
+      "frame": "s02f44",
+      "box_id": "15940",
+      "class": "Car",
+      "dist_m": 22.71697202844329,
+      "coach_trap": false,
+      "status": "unverified"
+    },
+    {
+      "lat": "L2",
+      "frame": "s03f59",
+      "box_id": "15989",
+      "class": "Cyclist",
+      "dist_m": 24.570282351857497,
+      "coach_trap": false,
+      "status": "unverified"
+    },
+    {
+      "lat": "L2",
+      "frame": "s04f18",
+      "box_id": "16024",
+      "class": "Car",
+      "dist_m": 9.104588492073654,
+      "coach_trap": false,
+      "status": "unverified"
+    },
+    {
+      "lat": "L2",
+      "frame": "s04f18",
+      "box_id": "16038",
+      "class": "Car",
+      "dist_m": 29.250115939086463,
+      "coach_trap": false,
+      "status": "unverified"
+    },
+    {
+      "lat": "L2",
+      "frame": "s05f01",
+      "box_id": "16072",
+      "class": "Car",
+      "dist_m": 42.749550960105,
+      "coach_trap": false,
+      "status": "unverified"
+    },
+    {
+      "lat": "L3",
+      "frame": "s01f22",
+      "box_id": "3707",
+      "class": "Car",
+      "dist_m": 6.6049867418489185,
+      "coach_trap": false,
+      "status": "unverified"
+    },
+    {
+      "lat": "L3",
+      "frame": "s01f22",
+      "box_id": "3711",
+      "class": "Car",
+      "dist_m": 3.200960212186337,
+      "coach_trap": false,
+      "status": "unverified"
+    },
+    {
+      "lat": "L3",
+      "frame": "s01f22",
+      "box_id": "3746",
+      "class": "Pedestrian",
+      "dist_m": 29.986137099697114,
+      "coach_trap": false,
+      "status": "unverified"
+    },
+    {
+      "lat": "L3",
+      "frame": "s01f25",
+      "box_id": "3658",
+      "class": "Car",
+      "dist_m": 9.14500389557052,
+      "coach_trap": false,
+      "status": "unverified"
+    },
+    {
+      "lat": "L3",
+      "frame": "s01f25",
+      "box_id": "3659",
+      "class": "Car",
+      "dist_m": 23.668527275054526,
+      "coach_trap": false,
+      "status": "unverified"
+    },
+    {
+      "lat": "L3",
+      "frame": "s02f05",
+      "box_id": "3636",
+      "class": "Cyclist",
+      "dist_m": 18.8273756779855,
+      "coach_trap": false,
+      "status": "unverified"
+    },
+    {
+      "lat": "L3",
+      "frame": "s02f05",
+      "box_id": "3743",
+      "class": "Bus",
+      "dist_m": 40.08503461393042,
+      "coach_trap": false,
+      "status": "unverified"
+    },
+    {
+      "lat": "L3",
+      "frame": "s02f05",
+      "box_id": "3762",
+      "class": "Cyclist",
+      "dist_m": 33.70741005077607,
+      "coach_trap": false,
+      "status": "unverified"
+    },
+    {
+      "lat": "L3",
+      "frame": "s02f28",
+      "box_id": "3684",
+      "class": "Car",
+      "dist_m": 22.57232920989768,
+      "coach_trap": false,
+      "status": "unverified"
+    },
+    {
+      "lat": "L3",
+      "frame": "s04f07",
+      "box_id": "3723",
+      "class": "Car",
+      "dist_m": 5.0283594630853505,
+      "coach_trap": false,
+      "status": "unverified"
+    },
+    {
+      "lat": "L3",
+      "frame": "s04f07",
+      "box_id": "3729",
+      "class": "Car",
+      "dist_m": 31.380008815327,
+      "coach_trap": false,
+      "status": "unverified"
+    },
+    {
+      "lat": "L3",
+      "frame": "s04f07",
+      "box_id": "3740",
+      "class": "Car",
+      "dist_m": 24.25210234227128,
+      "coach_trap": false,
+      "status": "unverified"
+    },
+    {
+      "lat": "L3",
+      "frame": "s04f07",
+      "box_id": "3764",
+      "class": "Car",
+      "dist_m": 17.194939563510566,
+      "coach_trap": false,
+      "status": "unverified"
+    },
+    {
+      "lat": "L3",
+      "frame": "s04f50",
+      "box_id": "3700",
+      "class": "Car",
+      "dist_m": 29.862992830759612,
+      "coach_trap": false,
+      "status": "unverified"
+    },
+    {
+      "lat": "L3",
+      "frame": "s04f50",
+      "box_id": "3701",
+      "class": "Car",
+      "dist_m": 7.670837550750243,
+      "coach_trap": false,
+      "status": "unverified"
+    },
+    {
+      "lat": "L3",
+      "frame": "s04f50",
+      "box_id": "900002",
+      "class": "Cyclist",
+      "dist_m": 14.073467945037569,
+      "coach_trap": false,
+      "status": "unverified"
+    },
+    {
+      "lat": "L4",
+      "frame": "s02f34",
+      "box_id": "12250",
+      "class": "Car",
+      "dist_m": 31.252899201752786,
+      "coach_trap": false,
+      "status": "unverified"
+    },
+    {
+      "lat": "L4",
+      "frame": "s02f43",
+      "box_id": "12285",
+      "class": "Pedestrian",
+      "dist_m": 12.642805967361905,
+      "coach_trap": false,
+      "status": "unverified"
+    },
+    {
+      "lat": "L4",
+      "frame": "s04f22",
+      "box_id": "12304",
+      "class": "Car",
+      "dist_m": 15.782192975629211,
+      "coach_trap": false,
+      "status": "unverified"
+    },
+    {
+      "lat": "L4",
+      "frame": "s04f22",
+      "box_id": "12308",
+      "class": "Car",
+      "dist_m": 13.135271719563656,
+      "coach_trap": false,
+      "status": "unverified"
+    },
+    {
+      "lat": "L4",
+      "frame": "s04f22",
+      "box_id": "12311",
+      "class": "Car",
+      "dist_m": 21.39769138505367,
+      "coach_trap": false,
+      "status": "unverified"
+    },
+    {
+      "lat": "L4",
+      "frame": "s04f22",
+      "box_id": "12318",
+      "class": "Car",
+      "dist_m": 39.443819987898294,
+      "coach_trap": false,
+      "status": "unverified"
+    },
+    {
+      "lat": "L4",
+      "frame": "s04f22",
+      "box_id": "12319",
+      "class": "Car",
+      "dist_m": 15.084803746728316,
+      "coach_trap": false,
+      "status": "unverified"
+    },
+    {
+      "lat": "L4",
+      "frame": "s04f22",
+      "box_id": "12323",
+      "class": "Car",
+      "dist_m": 44.06158195854978,
+      "coach_trap": false,
+      "status": "unverified"
+    },
+    {
+      "lat": "L4",
+      "frame": "s04f22",
+      "box_id": "12324",
+      "class": "Car",
+      "dist_m": 30.372357735010603,
+      "coach_trap": false,
+      "status": "unverified"
+    },
+    {
+      "lat": "L4",
+      "frame": "s04f22",
+      "box_id": "12403",
+      "class": "Cyclist",
+      "dist_m": 14.19159511738108,
+      "coach_trap": false,
+      "status": "unverified"
+    },
+    {
+      "lat": "L5",
+      "frame": "s01f30",
+      "box_id": "8621",
+      "class": "Car",
+      "dist_m": 42.56403931811043,
+      "coach_trap": false,
+      "status": "unverified"
+    },
+    {
+      "lat": "L5",
+      "frame": "s03f18",
+      "box_id": "16267",
+      "class": "Cyclist",
+      "dist_m": 14.801272983669636,
+      "coach_trap": false,
+      "status": "unverified"
+    },
+    {
+      "lat": "L5",
+      "frame": "s03f18",
+      "box_id": "8645",
+      "class": "Car",
+      "dist_m": 24.504033663134596,
+      "coach_trap": false,
+      "status": "unverified"
+    },
+    {
+      "lat": "L5",
+      "frame": "s03f18",
+      "box_id": "8648",
+      "class": "Car",
+      "dist_m": 42.69499385173864,
+      "coach_trap": false,
+      "status": "unverified"
+    },
+    {
+      "lat": "L5",
+      "frame": "s03f18",
+      "box_id": "8748",
+      "class": "Pedestrian",
+      "dist_m": 38.59308357724218,
+      "coach_trap": false,
+      "status": "unverified"
+    },
+    {
+      "lat": "L5",
+      "frame": "s04f08",
+      "box_id": "8662",
+      "class": "Car",
+      "dist_m": 47.44342022901527,
+      "coach_trap": false,
+      "status": "unverified"
+    },
+    {
+      "lat": "L5",
+      "frame": "s04f08",
+      "box_id": "8665",
+      "class": "Car",
+      "dist_m": 12.85083812066131,
+      "coach_trap": false,
+      "status": "unverified"
+    },
+    {
+      "lat": "L5",
+      "frame": "s04f08",
+      "box_id": "8668",
+      "class": "Car",
+      "dist_m": 16.631704990550702,
+      "coach_trap": false,
+      "status": "unverified"
+    },
+    {
+      "lat": "L5",
+      "frame": "s05f05",
+      "box_id": "8676",
+      "class": "Car",
+      "dist_m": 16.830796178434333,
+      "coach_trap": false,
+      "status": "unverified"
+    },
+    {
+      "lat": "L5",
+      "frame": "s05f38",
+      "box_id": "8729",
+      "class": "Car",
+      "dist_m": 29.82250588420646,
+      "coach_trap": false,
+      "status": "unverified"
+    },
+    {
+      "lat": "L5",
+      "frame": "s05f38",
+      "box_id": "8730",
+      "class": "Car",
+      "dist_m": 13.552402001121425,
+      "coach_trap": false,
+      "status": "unverified"
+    }
+  ],
+  "frame_scans": [
+    {
+      "lat": "L1",
+      "frame": "s02f47",
+      "in_range_boxes": 5,
+      "status": "unverified"
+    },
+    {
+      "lat": "L2",
+      "frame": "s02f44",
+      "in_range_boxes": 6,
+      "status": "unverified"
+    },
+    {
+      "lat": "L3",
+      "frame": "s04f50",
+      "in_range_boxes": 8,
+      "status": "unverified"
+    },
+    {
+      "lat": "L4",
+      "frame": "s05f57",
+      "in_range_boxes": 2,
+      "status": "unverified"
+    },
+    {
+      "lat": "L5",
+      "frame": "s05f38",
+      "in_range_boxes": 8,
+      "status": "unverified"
+    }
+  ]
+}

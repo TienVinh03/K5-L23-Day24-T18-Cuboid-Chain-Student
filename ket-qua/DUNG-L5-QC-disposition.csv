@@ -30,9 +30,9 @@ s04f08,8660,E7,R_CENTER,cho_xac_minh,"R_CENTER measures median of visible return
 s04f08,8661,E7,R_CENTER,cho_xac_minh,"R_CENTER measures median of visible returns, not full object center. Prior user full-frame check retained label; independent per-box disposition still pending, not certified false positive."
 s04f08,8662,E7,R_CENTER,cho_xac_minh,"R_CENTER measures median of visible returns, not full object center. Prior user full-frame check retained label; independent per-box disposition still pending, not certified false positive."
 s04f08,8663,E7,R_CENTER,cho_xac_minh,"R_CENTER measures median of visible returns, not full object center. Prior user full-frame check retained label; independent per-box disposition still pending, not certified false positive."
-s04f08,8664,E2,R_DAY,cho_xac_minh,Real black SUV cam03/cam01; low road returns partly outside current box. Confirm wheel-plane before lowering.
+s04f08,8664,E2,R_DAY,da_sua_cho_K2,"Saved user change: z -1.22 -> -1.308364, h 1.62 -> 1.737818; bottom lowered 0.147273m. See audit."
 s04f08,8664,E7,R_CENTER,cho_xac_minh,Real black SUV cam03/cam01; low road returns partly outside current box. Confirm wheel-plane before lowering.
-s04f08,8665,E2,R_DAY,cho_xac_minh,"Real silver SUV behind barrier cam06/cam05; LiDAR road row below box. Priority UI44, confirm local road depth before lowering."
+s04f08,8665,E2,R_DAY,giu_theo_nguoi_kiem,"DUNG explicitly confirmed box8665 is not floating; retain unchanged, no further lowering."
 s04f08,8665,E7,R_CENTER,cho_xac_minh,"Real silver SUV behind barrier cam06/cam05; LiDAR road row below box. Priority UI44, confirm local road depth before lowering."
 s04f08,8666,E7,R_CENTER,cho_xac_minh,"R_CENTER measures median of visible returns, not full object center. Prior user full-frame check retained label; independent per-box disposition still pending, not certified false positive."
 s04f08,8667,E7,R_CENTER,cho_xac_minh,"R_CENTER measures median of visible returns, not full object center. Prior user full-frame check retained label; independent per-box disposition still pending, not certified false positive."

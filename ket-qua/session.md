@@ -120,3 +120,7 @@ Lead đã báo sửa xong 6 frame L1; hiện có `r1_L1_T.csv` trong hồ sơ. C
 ## Tiếp nhận phản hồi L5 trên máy Mạnh · 11/12/2026
 
 Đã pull hồ sơ Vinh commit 6f9c701, áp dụng 33 thay đổi K1 và sửa thêm hai lỗi xác nhận còn mở. CVAT 2.82.0 task 48/job 46 hiện 100 Shape, 0 Track/Tag. Xuất snapshot K1 với bảng nối ID nguồn sang ID CVAT 8848–8947; R0/T giữ nguyên. Có AI hỗ trợ, người kiểm theo lịch VINH, người thao tác MANH; còn chờ xác nhận Vinh và lượt K2 Dũng. [Báo cáo đầy đủ](MANH-L5-sync-r1.md).
+
+## Tổng hợp cuối 11/12/2026 · Nguồn hiện hành
+
+Các mục thiếu/cờ cũ phía trên là nhật ký theo thời điểm. Hiện đủ35/35 snapshot;4/4 đề xuất đã duyệt theo xác nhận DUNG. Khóa bộ K2 tại `1e2a0757b7fc8ed403594ae1711359329e18b775`, manifest v1-lock.json, 400/414 hộp trong50m. VINH xác nhận giữ tên repo hiện tại; Coach chưa cấp frame khó/Gold. QC rà AI60 hộp và5 frame, còn32 hộp/2ca quét chờ, chưa ký QA. Hai auditE6 rút có lưu nội dung gốc trong audit_retractions.csv; audit hoạt động139/30 dòng. Không có thông tin thời gian thao tác thực đo nên chưa tính hộp/giờ; không dùng lịch240 phút làm thời gian đã thực hiện.

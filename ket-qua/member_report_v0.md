@@ -1,3 +1,7 @@
+# Cập nhật đối soát sau vòng 2
+
+Hai E6 8685/8711 đã rút, audit hoạt động còn 139 dòng; baseline MANH là 40/127 = 3,15 E6/10 hộp. Giữ nguyên mục tiêu ≤1,10 đã lưu trước vòng 2. Nội dung v0 bên dưới là kế hoạch/lịch sử tại thời điểm ghi, không sửa ngược các mục tiêu. Xem audit_retractions.csv và member_report_v1.md để biết số hiện hành.
+
 # Báo cáo thành viên v0 · T18
 
 Bảng tổng hợp dưới đây là mốc **90 dòng audit vòng 1** trước khi nhận thêm NAM/DUNG; audit hiện 141 dòng. Riêng baseline Mạnh đã chốt lại sau K2 ở bảng hành động. Mốc 90 dòng gồm: 65 chính, 25 nặng; 31 nguồn T, 59 nguồn PL. Ở mốc lịch sử này có 18/20 snapshot vòng 1; hiện đã nhận đủ 20/20. Số liệu là phạm vi nhật ký đã ghi, gồm các lượt kiểm có AI hỗ trợ và bản sửa offline; chưa thay nghiệm thu độc lập trên CVAT.
