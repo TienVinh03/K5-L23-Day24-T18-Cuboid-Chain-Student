@@ -10,3 +10,4 @@ round,lat,frame,box_id,class,tac_gia,nguoi_kiem,luot,ma_loi,muc,da_sua,nguon_loi
 2,L5,s05f05,8696,Car,MANH,DUNG,2,E6,chinh,co,T,"R-T18-02; DUNG confirmed UI box 66 / source ID 8696 was on a tree, not a real Car; deleted. Not ego.",khong
 2,L5,s05f05,8702,Car,MANH,DUNG,2,E6,chinh,co,T,"R-T18-02; DUNG confirmed UI box 67 / source ID 8702 was on a tree, not a real Car; deleted. Not ego.",khong
 2,L5,s03f18,16457,Pedestrian,MANH,DUNG,2,E5,nang,co,T,DUNG added missing Pedestrian; range 20.70m.,khong
+2,L1,s01f18,6744,Car,VINH,DUNG,3,E1,nang,co,PL,"R-T18-03; DUNG confirmed wrong heading (UI box 9); local ID 16460 maps source 6744; yaw 4.7325 -> 1.600902 rad, correction 179.427 deg. XY also moved slightly; not automatically recorded as E7. Retained from earlier snapshots; no proof K1 introduced it.",khong
