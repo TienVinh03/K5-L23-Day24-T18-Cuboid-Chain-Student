@@ -1,6 +1,6 @@
 # Báo cáo thành viên v1 · T18
 
-Ngày tổng hợp 11/12/2026. Đã có 6/15 snapshot vòng 2 và 5 dòng audit K1 L3; một số đầu ra còn offline, chưa đủ chuỗi K2 để đo kết quả cuối. Baseline và các mục tiêu đề xuất nằm trong member_report_v0.md. Các mục tiêu cần được thành viên chốt trước khi thực hiện vòng 2.
+Ngày tổng hợp 11/12/2026. Đã có 7/15 snapshot vòng 2 và 5 dòng audit K1 L3; một số đầu ra còn offline, chưa đủ chuỗi K2 để đo kết quả cuối. Baseline và các mục tiêu đề xuất nằm trong member_report_v0.md. Các mục tiêu cần được thành viên chốt trước khi thực hiện vòng 2.
 
 | Thành viên | Kết quả vòng 2 | Mức đạt tính từ bằng chứng hiện có |
 | --- | --- | --- |

@@ -112,9 +112,10 @@
     "not_full_group_round2_evaluation": true
   },
   "validation": {
-    "unit_tests": "18/18 PASS with PYTHONUTF8=1",
+    "unit_tests": "20/20 PASS after integrating bb7c3c7, with PYTHONUTF8=1",
     "data_contract": "PASS: exact snapshot edits, all six out-of-range L3 source rows preserved, exactly two audit repairs, five round2 audit rows, CSV/ZIP equality and SHA256",
     "round1_checkpoint": "PASS structure",
-    "submit_checkpoint": "FAIL: nine round2 snapshots missing; QC5/Gold not completed"
-  }
+    "submit_checkpoint": "FAIL: eight round2 snapshots missing after integrating Vinh L1 T; QC5/Gold not completed"
+  },
+  "merged_remote_commit": "bb7c3c7"
 }

@@ -61,9 +61,12 @@ Baseline E6 của Mạnh sau đủ K2 vòng 1: **42 ID E6 xác nhận / 127 hộ
 
 ## Kiểm tra đã chạy trước push
 
-- 18/18 unit tests đạt với `PYTHONUTF8=1` cho cả tiến trình con.
+- 20/20 unit tests đạt sau ghép cập nhật Vinh với `PYTHONUTF8=1` cho cả tiến trình con.
 - Kiểm dữ liệu đạt: chỉ đúng bốn hộp cập nhật và một hộp thêm ở mỗi lượt; không xóa hộp nguồn. Hai dòng audit vòng 1 được khôi phục, 139 dòng khác không đổi. Sáu hộp L3 ngoài 50 m giữ nguyên toàn bộ giá trị.
 - Hai ZIP chỉ có `annotations/default.json`; từng vị trí/kích thước/yaw/lớp/occluded/ID nguồn khớp CSV. Manifest SHA256 và bảng nối nguồn đầy đủ, ID CVAT vẫn để trống.
 - Đầu vào L3 lấy đúng bytes `r2_L3_T.csv` ở commit 3c9b2d4, SHA256 `a468225c64d56ec4874a3f44c4b0fa84908f1bf5783484bd06288ca53c1f25df`. Khác SHA ghi trong báo cáo Nam cũ; đã đối chiếu dữ liệu T chỉ đổi z của 3710 và z/h của 3746 so K2 vòng 1, không sửa nguồn để ép khớp SHA.
-- `labkit round-1` đạt cấu trúc. `labkit submit` chưa đạt vì còn đúng chín snapshot vòng 2; các mẫu QC5/Gold vẫn chưa phải kết quả cuối.
+- `labkit round-1` đạt cấu trúc. `labkit submit` chưa đạt vì còn đúng tám snapshot vòng 2; các mẫu QC5/Gold vẫn chưa phải kết quả cuối.
 - [MANH-r2-verification.json](MANH-r2-verification.json) chứa số đo trước/sau, phạm vi đánh giá script riêng K1 L3 và trạng thái kiểm chứng. Công cụ không chứng nhận tất cả nhãn đúng hoặc đã lưu CVAT.
+
+
+Khi push, đã ghép cập nhật T L1 của Vinh ở commit `bb7c3c7` thay vì ghi đè remote. Đầu vào hai lượt của Mạnh không đổi. Hồ sơ sau ghép có 27/35 snapshot, còn tám snapshot vòng 2.

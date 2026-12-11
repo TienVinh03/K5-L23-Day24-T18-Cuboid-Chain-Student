@@ -1,6 +1,6 @@
 # Bàn giao của Mạnh · cập nhật vòng 2 · 11/12/2026
 
-Đã có **26/35 snapshot**: vòng 1 đủ 20/20, vòng 2 có 6/15. Mạnh đã làm T L5 và K1 L3 bằng dữ liệu local/camera/LiDAR, xuất **CSV/gói import offline theo lựa chọn của Mạnh, đồng bộ CVAT sau**. [Báo cáo vòng 2](MANH-r2-review.md), [gói import](imports/README.md).
+Đã có **27/35 snapshot**: vòng 1 đủ 20/20, vòng 2 có 7/15. Mạnh đã làm T L5 và K1 L3 bằng dữ liệu local/camera/LiDAR, xuất **CSV/gói import offline theo lựa chọn của Mạnh, đồng bộ CVAT sau**. [Báo cáo vòng 2](MANH-r2-review.md), [gói import](imports/README.md).
 
 | Output vừa làm | Kết quả |
 | --- | --- |
@@ -11,14 +11,13 @@
 
 Hai vật mới dùng **ID tạm 900001/900002**, chưa phải ID CVAT. Không coi có CSV là đã lưu task hoặc đủ chuỗi kiểm trên máy tác giả. R0 và các snapshot đầu vào giữ nguyên.
 
-## Chín snapshot còn thiếu
+## Tám snapshot còn thiếu
 
 Tất cả nằm dưới `ket-qua/snapshots/`, người phụ trách theo `schedule_r2.csv`.
 
 | Tệp | Người phụ trách | Phụ thuộc |
 | --- | --- | --- |
-| r2_L1_T.csv | VINH | Bản K2 vòng 1 đã có; cần đồng bộ task tác giả và thực hiện T vòng 2 |
-| r2_L1_K1.csv | NAM | r2_L1_T |
+| r2_L1_K1.csv | NAM | T VINH mới đã có, 65 hộp; NAM nhận K1 |
 | r2_L1_K2.csv | DUNG | r2_L1_K1 |
 | r2_L2_K2.csv | NAM | K1 KHOI đã có, cần kiểm/xuất K2 |
 | r2_L3_K2.csv | KHOI | K1 MANH mới, đồng bộ/xác nhận task NAM trước chuyền |
@@ -36,9 +35,12 @@ Tất cả nằm dưới `ket-qua/snapshots/`, người phụ trách theo `sched
 
 ## Việc nhóm/Coach còn thiếu
 
-- Hoàn tất chín snapshot trên, đồng bộ/xác nhận các bản offline và ghi audit đúng từng lượt. Có tệp chưa đồng nghĩa đã kiểm CVAT.
+- Hoàn tất tám snapshot trên, đồng bộ/xác nhận các bản offline và ghi audit đúng từng lượt. Có tệp chưa đồng nghĩa đã kiểm CVAT.
 - Đơn đổi yêu cầu/frame khó Coach và phân xử ego/occluded/công năng van còn chưa đủ trong hồ sơ. **Bốn CR đã được duyệt**, không còn ghi thiếu duyệt CR.
 - NAM đo script vòng 2 khi đủ đầu vào T/K1; KHOI tổng hợp kết quả/cải thiện từ audit độc lập; VINH khóa bản cuối, tổng hợp Gold Coach công bố và ghép PDF cuối. `present.pdf` hiện là bản tiến độ trước cập nhật này, cần làm mới khi có kết quả vòng 2/QC5/Gold.
 - `gold_report.md` chưa có bảng số Gold. Mỗi người vẫn cần nộp URL fork lên LMS và thực hiện thủ tục exit ticket riêng theo Coach; có phiếu trong Git không phải bằng chứng đã nộp.
 
 [MANH-r2-pending.csv](MANH-r2-pending.csv) có 17 dòng giữ lại/ứng viên/phân xử, không phải 17 lỗi đã xác nhận. Các ca thiếu bằng chứng không được tự xóa, tự gán số Gold hay tự ghi duyệt Coach để điền đủ hồ sơ.
+
+
+Đã ghép commit `bb7c3c7` của VINH: giữ nguyên T L1 mới, các công cụ export và test của Vinh; cập nhật số thiếu theo danh mục thực tế sau ghép.

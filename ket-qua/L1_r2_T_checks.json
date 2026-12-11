@@ -1,0 +1,50 @@
+{
+  "date": "2026-12-11",
+  "host": "http://localhost:8080",
+  "task_id": 42,
+  "job_id": 42,
+  "round": 2,
+  "part": "L1",
+  "stage": "T",
+  "author": "VINH",
+  "reviewers": [
+    "NAM",
+    "DUNG"
+  ],
+  "source": "ket-qua\\snapshots\\r1_L1_K2.csv",
+  "snapshot": "ket-qua\\snapshots\\r2_L1_T.csv",
+  "boxes": 65,
+  "in_50m": 65,
+  "frames": 6,
+  "class_counts": {
+    "Car": 50,
+    "Pedestrian": 2,
+    "Bus": 5,
+    "Cyclist": 5,
+    "Truck": 3
+  },
+  "changes": {
+    "edit": 5,
+    "add": 1
+  },
+  "flags": 61,
+  "flags_by_rule": {
+    "R_CENTER": 59,
+    "R_AXIS": 1,
+    "R_DAY": 1
+  },
+  "snapshot_sha256_utf8_lf": "bd5e38f622370b978f36adddb9553bb430c30774de043587346b1065e320e5e6",
+  "source_ids_preserved": true,
+  "new_ids": [
+    "6869"
+  ],
+  "id_mapping": "L1_r2_id_map.csv",
+  "author_reported_complete_and_saved": true,
+  "independent_K1_K2_pending": true,
+  "candidates_for_K1": [
+    "s01f18/6752: confirm real pedestrian and local ground; flag disappearance is not semantic proof",
+    "s03f07/6702: prior NAM report documents PCA false positive; verify camera",
+    "s05f19/6721: prior NAM report documents ground false positive; verify local road",
+    "59 R_CENTER flags require independent review, not automatic translation"
+  ]
+}
