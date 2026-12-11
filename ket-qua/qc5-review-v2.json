@@ -1,0 +1,29 @@
+{
+  "version": "T18-v2-QC5-20261211",
+  "snapshot_lock_commit": "b5e7feb6ac5a84cfcb7fe2ae824ff6fae7c81a0b",
+  "total_cuboids": 421,
+  "in_50m": 407,
+  "cuboids_reviewed": 60,
+  "correct_recorded": 34,
+  "ambiguous_pending": 26,
+  "l4_sample_rows_unchanged": [
+    "QC40",
+    "QC41",
+    "QC42",
+    "QC43",
+    "QC44",
+    "QC45",
+    "QC46",
+    "QC47",
+    "QC48",
+    "QC49"
+  ],
+  "changed_L4_supplementary_reviewed": 11,
+  "frame_scans": 5,
+  "coach_trap_sampled": 0,
+  "coach_trap_required": 6,
+  "human_QA_signed": false,
+  "lead_lock_confirmed": false,
+  "decision": "Hold",
+  "gold_available": false
+}
