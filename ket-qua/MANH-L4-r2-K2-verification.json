@@ -1,0 +1,52 @@
+{
+  "status": "PASS_structure_and_package",
+  "review_mode": "rapid_offline",
+  "input_commit": "26a23b5042310ad705bf6cae09c46c9651171ed8",
+  "source": 71,
+  "output": 69,
+  "modified": 1,
+  "deleted": 2,
+  "added": 0,
+  "unchanged": 68,
+  "frames": [
+    "s02f02",
+    "s02f34",
+    "s02f43",
+    "s04f22",
+    "s05f46",
+    "s05f57"
+  ],
+  "class_counts": {
+    "Car": 58,
+    "Cyclist": 4,
+    "Bus": 1,
+    "Pedestrian": 4,
+    "Truck": 2
+  },
+  "flags": 64,
+  "flags_by_rule": {
+    "R_CENTER": 60,
+    "R_AXIS": 1,
+    "R_SIZE": 2,
+    "R_DAY": 1
+  },
+  "audit_existing_preserved": 17,
+  "audit_added": 3,
+  "audit_total": 20,
+  "r1_audit_unchanged": true,
+  "zip_annotations_only": true,
+  "zip_geometry_matches_csv": true,
+  "source_ids_preserved": true,
+  "synced_to_cvat": false,
+  "semantic_review_complete": false,
+  "final_labels_locked": false,
+  "pending_rows": 12,
+  "release": "Hold",
+  "repo_checks": {
+    "unit_tests": "PASS 20/20",
+    "checkpoint_round_1": "PASS",
+    "checkpoint_submit": "FAIL_missing_two_group_snapshots",
+    "missing": ["snapshots/r2_L3_K2.csv", "snapshots/r2_L5_K2.csv"],
+    "git_diff_check": "PASS"
+  }
+}

@@ -80,3 +80,7 @@ Theo lựa chọn của Mạnh, đã kiểm và xuất **CSV/gói import để �
 Đã thêm 5 dòng audit K1 L3 và sửa lại hai dòng trạng thái audit L5 vòng 1 về `da_sua=co`, không đổi 139 dòng khác. ID mới 900001/900002 tạm offline, cột ID CVAT để trống. [Báo cáo đầy đủ](MANH-r2-review.md), [gói import và bảng nối ID](imports/README.md).
 
 Baseline chốt sau đủ K2 L5 vòng 1 là 42 E6/127 hộp T = 3,31/10 hộp, gồm 28 VINH và 14 DUNG. Giữ mục tiêu đã đặt ≤1,10/10 hộp; chưa có K1/K2 L5 vòng 2 nên chưa chốt cải thiện. Còn K2 L4 vòng 2 chờ VINH, đồng bộ hai gói lên đúng task tác giả, rồi QC5 khi có đủ bản cuối nhóm.
+
+## K2 L4 vòng2 · 11/12/2026
+
+Đã nhận K1 VINH commit26a23b5 và xuất69 hộp CSV/gói import theo yêu cầu rà nhanh, làm ngầm. Sửa1 E1, xóa2 E6, thêm3 audit lượt3; giữ68 hộp khác nguyên trường. Còn12 dòng chờ xác minh và chưa hoàn tất quétE5, chưa đồng bộ CVAT/khóa nhãn. [Báo cáo](MANH-L4-r2-K2.md), [tiến độ hiện tại](MANH-ban-giao.md) thay các trạng thái chờ K1 L4 ở những mốc lịch sử phía trên.

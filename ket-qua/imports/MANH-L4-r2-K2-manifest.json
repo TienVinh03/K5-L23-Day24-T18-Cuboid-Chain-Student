@@ -1,0 +1,41 @@
+{
+  "date": "2026-12-11",
+  "reviewer": "MANH",
+  "author": "KHOI",
+  "stage": "r2_L4_K2",
+  "review_mode": "rapid_offline_user_authorized",
+  "input_commit": "26a23b5042310ad705bf6cae09c46c9651171ed8",
+  "input_snapshot": "ket-qua/snapshots/r2_L4_K1.csv",
+  "input_sha256_utf8_lf": "bb5dbc2f49aec0ca3055b06062b54967bb334cec7fc585338fc90f16ada14caa",
+  "output_snapshot": "snapshots/r2_L4_K2.csv",
+  "output_sha256_utf8_lf": "22ca3dd6c1278fe997fdee19db0806ddbabb45830bb5d26de0c939aad5104f67",
+  "output_sha256_bytes": "22ca3dd6c1278fe997fdee19db0806ddbabb45830bb5d26de0c939aad5104f67",
+  "rows": 69,
+  "frames": {
+    "s02f02": 7,
+    "s02f34": 9,
+    "s02f43": 6,
+    "s04f22": 36,
+    "s05f46": 9,
+    "s05f57": 2
+  },
+  "classes": {
+    "Car": 58,
+    "Cyclist": 4,
+    "Bus": 1,
+    "Pedestrian": 4,
+    "Truck": 2
+  },
+  "modified": 1,
+  "deleted": 2,
+  "added": 0,
+  "unchanged": 68,
+  "source_ids_preserved": true,
+  "new_ids": [],
+  "synced_to_cvat": false,
+  "final_labels_locked": false,
+  "qc5_release": false,
+  "remaining_pending": 12,
+  "import_zip": "r2_L4_K2-Datumaro3D.zip",
+  "zip_sha256": "0a1ed47ff7921306aedf9941d7122c42db9be3623a6487919daf4755e3dd45e6"
+}

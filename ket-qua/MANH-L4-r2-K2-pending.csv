@@ -1,0 +1,13 @@
+stage,frame,source_id,code,reason,status
+r2_L4_K2,s04f22,12397,E4/E3,"Giữ Car theo bản K1 và giải thích VINH; van kín có dấu hiệu chở hàng, chưa đủ chứng cứ công năng để đảo quyết định. R_SIZE còn; cần phân xử lớp, không tự coi đổi lớp là nghiệm thu.",cho_xac_minh_khong_tinh_loi_da_chot
+r2_L4_K2,s04f22,12398,E2/E8,"Đã sửa hướng E1; đáy -1.06 m, xe bị che bởi hai xe gần. Chưa có nền cục bộ đủ rõ để sửa z hoặc chốt thuộc tính occluded theo bất nhất R01.",cho_xac_minh_khong_tinh_loi_da_chot
+r2_L4_K2,s05f46,12333,E3,"Giữ Truck và hình học K1; đủ tách với Truck12407. Nóc K1 khoảng1.65m đã chứa điểm nóc~1.56m; rộng1.85m cần kiểm đủ cabin/thùng, không refit chỉ để giảm cờ.",cho_xac_minh_khong_tinh_loi_da_chot
+r2_L4_K2,s02f02,12388,E5/E6,K1 đã xóa hộp ở49.28m. Chưa đủ chứng cứ độc lập phục hồi hoặc xác nhận hộp ma; xem lại T tại vị trí cũ. Không cộng E6/E5 xác nhận và không phục hồi mù.,cho_xac_minh_khong_tinh_loi_da_chot
+r2_L4_K2,s02f34,12242,E1,"R_AXIS còn; camera thấy đuôi scooter, không tự đảo180 theo PCA. Chưa chốt góc tối ưu trong lượt rà nhanh.",cho_xac_minh_khong_tinh_loi_da_chot
+r2_L4_K2,s05f46,12330,E2,"R_DAY: đáy-1.867m, nền5%~-1.44m nhưng khác làn/bụi cây. Giữ hình học; cần Side/Front và nền đúng làn xe, không kéo z theo percentile.",cho_xac_minh_khong_tinh_loi_da_chot
+r2_L4_K2,s05f57,12410,E3/E4,"R_SIZE do rộng2.434m; vanIVECO chưa rõ công năng hàng/khách. Giữ lớpCar/hình học từK1, chuyển phân xử.",cho_xac_minh_khong_tinh_loi_da_chot
+r2_L4_K2,s05f46,12404,E4,"Van xanh gần9m, chưa đủ chứng cứ chở hàng/khách; giữCar từK1.",cho_xac_minh_khong_tinh_loi_da_chot
+r2_L4_K2,s05f46,12348,E6,"21điểm, bị bụi che ở48.1m; chưa đủ chứng cứ xóa trong lượt rà nhanh.",cho_xac_minh_khong_tinh_loi_da_chot
+r2_L4_K2,s04f22,,E5,Ứng viên người áo sáng cạnh cột/booth trêncam07/cam01; ROI có cụm30-35m lẫn cột. Chưa tách/fit cuboid đầy đủ nên chưa thêm và chưa tính là lỗi xác nhận.,cho_xac_minh_khong_tinh_loi_da_chot
+r2_L4_K2,s04f22,,E5/E4,"Ba người/xe bên hàng rào vàng trongcam07/cam01: nhiều lớp điểm25-50m và nền xa; cần tách độ sâu, phân biệt người dắt xe và đang ngồi lái trước khi thêm. Lượt rà nhanh chưa hoàn tất quétE5.",cho_xac_minh_khong_tinh_loi_da_chot
+r2_L4_K2,s02f34,,E5/E4,Người/xe phía sau scooter12242 trêncam03 cần đo phạm vi/độ sâu và tư thế. Chưa fit và chưa cộng lỗi.,cho_xac_minh_khong_tinh_loi_da_chot

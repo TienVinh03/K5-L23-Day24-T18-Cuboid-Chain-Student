@@ -2,7 +2,7 @@
 
 **Hold** · Hoàng Quốc Mạnh (`MANH`), QA lead · 11/12/2026
 
-Lịch vòng 2 xác định 30 frame thuộc L1–L5. Hồ sơ hiện có **0/5 snapshot K2 vòng 2**, guideline v1 đã ghi nhận bốn đề xuất được Coach duyệt qua DUNG, nhưng chưa có mốc commit khóa bộ nhãn cuối. Coach chưa cung cấp danh sách frame khó trong hồ sơ. Theo bước xác minh phạm vi của QC5, lô đang ở trạng thái Hold.
+Lịch vòng 2 xác định 30 frame thuộc L1–L5. Hồ sơ hiện có **3/5 snapshot K2 vòng 2 đã có tệp (L1, L2, L4), chưa đủ bộ năm bản đã khóa**, guideline v1 đã ghi nhận bốn đề xuất được Coach duyệt qua DUNG, nhưng chưa có mốc commit khóa bộ nhãn cuối. Coach chưa cung cấp danh sách frame khó trong hồ sơ. Theo bước xác minh phạm vi của QC5, lô đang ở trạng thái Hold.
 
 | Chỉ số T7 | Tiến độ trên bản v1 |
 | --- | --- |
