@@ -4,7 +4,7 @@
 
 - Đầu ra offline: [r2_L3_T.csv](snapshots/r2_L3_T.csv) gồm **92 hộp / 6 frame** (86 hộp trong 50 m; giữ nguyên ID nguồn).
 - SHA256 đầu ra: `5d4112b40279391c6ea16dfac170e55a235a15475c92ed9c9cc494bd162dc0fc`.
-- Ghi chú đồng bộ: Bản sửa offline có AI hỗ trợ từ `r1_L3_K2.csv`; cần đồng bộ lên task 19 / job 19 trên CVAT máy NAM.
+- Ghi chú đồng bộ: **Đã đồng bộ lên task 19 / job 19 trên CVAT local** (`D14-DAY24-T18-L3-A`) ngày 11/12/2026: 92 Shape, 0 Track/Tag (`updated=5, deleted=7, created=19`), đọc lại từ server khớp 100% với `r2_L3_T.csv` (bản sao lưu trước đồng bộ và bảng nối ID lưu tại `local/L3_r2_T_review/`).
 
 ## Thay đổi so với `r1_L3_K2.csv` (2 hộp sửa theo cổng QC `R_DAY`)
 
