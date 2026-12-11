@@ -30,3 +30,11 @@ Chốt ngày 11/12/2026 theo yêu cầu DUNG triển khai kế hoạch cải thi
 Bản K2 trên repo là bản xuất offline của người kiểm, chưa chứng minh task 58 trên máy Dũng đã đồng bộ. Trước khi bắt đầu vòng 2: sao lưu task, đối chiếu ID/hình học và đồng bộ đúng r1_L2_K2.csv; giữ r0, T, K1, K2 vòng 1. Không xuất nhãn K2 vòng 1 thành T vòng 2 để giả lượt thực hành mới.
 
 ĐX-T18-04 về kiểm đáy được thêm vào cr_form.csv và changelog chuẩn bị v1 ở trạng thái cho_duyet. Cần Coach duyệt; chưa áp dụng quy tắc mới. Ba đề xuất cũ và bất nhất che khuất/thưa điểm vẫn chờ duyệt/phân xử.
+
+## Cập nhật sau K1 vòng 2
+
+Coach đã duyệt bốn đề xuất theo xác nhận DUNG, ghi trong cr_form.csv và guideline_v1.md. Đã nhận `r2_L2_K1.csv` từ KHOI ở commit aa1de3b (11/12/2026). Đối chiếu bằng khóa frame + ID: T và K1 cùng 95 hộp, không thêm/xóa hoặc đổi lớp, hình học, thuộc tính (so số thực với dung sai 1e-6).
+
+Audit vòng 2 hiện chỉ có header; chưa có báo cáo K1 nêu rõ phạm vi kiểm hoặc xử lý các cờ. Kết luận hiện tại: **K1 giữ nguyên nhãn**. Không suy diễn audit trống thành không có lỗi thực, chưa gán E2 vòng 2 = 0 và chưa tính mức đạt mục tiêu. Chờ NAM kiểm K2 và/hoặc xác nhận độc lập của KHOI về E2 trên bản T, đúng cùng định nghĩa 6 frame và phạm vi như baseline.
+
+Phần tác giả L2 vòng 2 đã bàn giao. DUNG còn K1 L5 (chờ r2_L5_T.csv), K2 L1 (chờ r2_L1_K1.csv), rồi kiểm mẫu QC L1 sau khóa nhãn. Không tạo snapshot cho lượt chưa thực hiện.
