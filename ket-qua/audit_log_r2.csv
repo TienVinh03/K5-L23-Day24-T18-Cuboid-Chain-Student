@@ -8,5 +8,5 @@ round,lat,frame,box_id,class,tac_gia,nguoi_kiem,luot,ma_loi,muc,da_sua,nguon_loi
 2,L2,s05f01,,Bus,DUNG,NAM,3,E5,chinh,co,PL,"R-T18-02: Thieu xe Bus xanh lan giua tren cam03; LiDAR 52 diem mat sau tai y=-44.18m, nen cuc bo -2.06m. Da them hop moi ID 16096 (0.35,-49.2,-0.7355, l=10.2, w=2.55, h=2.65, yaw=4.7124, occluded=1, r=49.2m trong 30-50m).",khong
 2,L5,s01f30,8619,Car,MANH,DUNG,2,E1,nang,co,T,DUNG confirmed wrong heading; yaw correction 179 deg; UI5.,khong
 2,L5,s05f05,8696,Car,MANH,DUNG,2,E6,chinh,co,T,"DUNG confirmed surplus UI66 and deleted; object/background cause not specified; verify in K2, not classified as ego.",khong
-2,L5,s05f05,8702,Car,MANH,DUNG,2,E6,chinh,co,T,"DUNG confirmed surplus UI67 and deleted; object/background cause not specified; verify in K2, not classified as ego.",khong
+2,L5,s05f05,8702,Car,MANH,DUNG,2,E6,chinh,co,T,"R-T18-02; DUNG confirmed UI box 67 / source ID 8702 was on a tree, not a real Car; deleted. Not ego.",khong
 2,L5,s03f18,16457,Pedestrian,MANH,DUNG,2,E5,nang,co,T,DUNG added missing Pedestrian; range 20.70m.,khong
