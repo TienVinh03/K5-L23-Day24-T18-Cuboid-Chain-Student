@@ -1,5 +1,5 @@
 param(
-    [ValidateSet('open', 'check', 'export', 'reviewL4')]
+    [ValidateSet('open', 'check', 'export', 'reviewL4', 'openL4', 'checkL4', 'exportL4')]
     [string]$Action = 'open'
 )
 
@@ -16,6 +16,11 @@ switch ($Action) {
     'open' {
         Start-Process 'http://localhost:8080/tasks/42/jobs/42'
     }
+    'openL4' {
+        $record = Get-Content -LiteralPath 'ket-qua/VINH-L4-K1-setup.json' -Raw -Encoding UTF8 | ConvertFrom-Json
+        if (-not $record.verified) { throw 'L4 task setup is not verified.' }
+        Start-Process $record.url
+    }
     'reviewL4' {
         & $pythonPath ket-qua/checks.py ket-qua/snapshots/r2_L4_T.csv --data-vf data/Data-VF --out "$localReview/L4-start-flags.csv"
         if ($LASTEXITCODE -ne 0) { throw 'L4 checks failed.' }
@@ -23,25 +28,40 @@ switch ($Action) {
         if (-not (Test-Path -LiteralPath $guidePath)) { throw 'Local visual guide is missing.' }
         Start-Process $guidePath
     }
-    { $_ -in 'check', 'export' } {
-        if (-not (Test-Path -LiteralPath $mappingPath)) { throw 'Missing L1 round-two ID map.' }
+    { $_ -in 'check', 'export', 'checkL4', 'exportL4' } {
+        $isL4 = $Action -in 'checkL4', 'exportL4'
+        $isFinal = $Action -in 'export', 'exportL4'
+        $part = 'L1'
+        $stage = 'T'
+        $taskNumber = 42
+        if ($isL4) {
+            $record = Get-Content -LiteralPath 'ket-qua/VINH-L4-K1-setup.json' -Raw -Encoding UTF8 | ConvertFrom-Json
+            if (-not $record.verified) { throw 'L4 task setup is not verified.' }
+            $part = 'L4'
+            $stage = 'K1'
+            $taskNumber = $record.task_id
+            $localReview = Join-Path $projectRoot 'local/vinh-L4-r2-K1'
+            $mappingPath = Join-Path $projectRoot 'ket-qua/L4_r2_K1_id_map.csv'
+        }
+        if (-not (Test-Path -LiteralPath $mappingPath)) { throw 'Missing round-two source ID map.' }
         New-Item -ItemType Directory -Path $localReview -Force | Out-Null
-        if ($Action -eq 'export') {
-            $snapshotPath = Join-Path $projectRoot 'ket-qua/snapshots/r2_L1_T.csv'
-            $flagsPath = Join-Path $projectRoot 'ket-qua/L1_r2_T_flags.csv'
+        if ($isFinal) {
+            $snapshotPath = Join-Path $projectRoot "ket-qua/snapshots/r2_${part}_${stage}.csv"
+            $flagsPath = Join-Path $projectRoot "ket-qua/${part}_r2_${stage}_flags.csv"
         } else {
             $runStamp = Get-Date -Format 'yyyyMMdd_HHmmss_fff'
-            $snapshotPath = Join-Path $localReview "L1-check-$runStamp.csv"
-            $flagsPath = Join-Path $localReview "L1-check-$runStamp-flags.csv"
+            $snapshotPath = Join-Path $localReview "${part}-check-$runStamp.csv"
+            $flagsPath = Join-Path $localReview "${part}-check-$runStamp-flags.csv"
         }
         if (Test-Path -LiteralPath $snapshotPath) { throw "Snapshot exists: $snapshotPath. Preserve it before exporting another revision." }
-        & $pythonPath scripts/export_snapshot.py --host http://localhost:8080 --user tienvinh --task 42 --id-map $mappingPath --out $snapshotPath
+        & $pythonPath scripts/export_snapshot.py --host http://localhost:8080 --user tienvinh --task $taskNumber --id-map $mappingPath --out $snapshotPath
         if ($LASTEXITCODE -ne 0) { throw 'Export failed. No final snapshot should be handed off.' }
         & $pythonPath ket-qua/checks.py $snapshotPath --data-vf data/Data-VF --out $flagsPath
         if ($LASTEXITCODE -ne 0) { throw 'Checks failed; inspect the snapshot before handoff.' }
         Write-Host "Snapshot: $snapshotPath"
         Write-Host "Flags: $flagsPath"
         Write-Host 'Review flags using camera/LiDAR. Flags are not automatic label corrections.'
-        if ($Action -eq 'export') { Write-Host 'After review: hand L1 to NAM (K1), then DUNG (K2). Nothing was pushed automatically.' }
+        if ($isFinal -and $isL4) { Write-Host 'After review: reconcile edits and audit, then hand L4 K1 to MANH (K2). Nothing was pushed automatically.' }
+        elseif ($isFinal) { Write-Host 'After review: hand L1 to NAM (K1), then DUNG (K2). Nothing was pushed automatically.' }
     }
 }

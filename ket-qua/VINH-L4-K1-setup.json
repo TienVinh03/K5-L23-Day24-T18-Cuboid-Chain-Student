@@ -1,0 +1,52 @@
+{
+  "host": "http://localhost:8080",
+  "task_id": 44,
+  "job_id": 44,
+  "url": "http://localhost:8080/tasks/44/jobs/44",
+  "name": "DAY24-T18-R2-L4-K1-VINH",
+  "server_version": "2.74.1",
+  "source": "ket-qua/snapshots/r2_L4_T.csv",
+  "source_sha256": "ac1e9467ed6f96e628b5f7c13797791960c9f96648ca48b306cfef57ce6898a9",
+  "source_sha256_utf8_lf": "3d80139af2c801cd5f0d77a051b19473d3bde398bf3c3958639012bab04f8d6f",
+  "source_author": "KHOI",
+  "reviewer": "VINH",
+  "round": 2,
+  "stage": "K1",
+  "next_reviewer": "MANH",
+  "shapes": 79,
+  "within_50m": 74,
+  "outside_50m_preserved": 5,
+  "tracks": 0,
+  "tags": 0,
+  "frames": [
+    "s02f02",
+    "s02f34",
+    "s02f43",
+    "s04f22",
+    "s05f46",
+    "s05f57"
+  ],
+  "camera_images_verified": 42,
+  "class_counts": {
+    "Car": 66,
+    "Cyclist": 6,
+    "Bus": 1,
+    "Pedestrian": 4,
+    "Truck": 2
+  },
+  "source_id_map": "ket-qua/L4_r2_K1_id_map.csv",
+  "baseline_copy": "local/vinh-L4-r2-K1/baseline-source.csv",
+  "task_backup": "local/vinh-L4-r2-K1/task-before-review.zip",
+  "verified": true,
+  "review_completed": true,
+  "procedure": "Separate local review task on VINH machine explicitly requested by lead; not the original KHOI CVAT task.",
+  "reviewer_reported_complete": true,
+  "current_shapes": 71,
+  "handoff_snapshot": "ket-qua/snapshots/r2_L4_K1.csv",
+  "K2_pending": true,
+  "id_replacement": {
+    "source_id": "12398",
+    "old_local_id": "6928",
+    "new_local_id": "6949"
+  }
+}

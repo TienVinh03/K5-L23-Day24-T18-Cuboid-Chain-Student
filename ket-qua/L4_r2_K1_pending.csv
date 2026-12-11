@@ -1,0 +1,8 @@
+frame,source_id,code,reason
+s04f22,12397,E4/E3,"VINH xác nhận Car theo camera/guideline; hình ảnh có dấu hiệu van kín, cần MANH phân biệt công năng hàng/khách. R_SIZE còn cờ vì h=2,4596 m với lớp Car."
+s04f22,12398,E1,"VINH xác nhận xe ngược hướng nên đảo; yaw mới 1,600585 rad khác gần 180° với đầu vào 4,701093 rad. K2 xác minh đầu/đuôi bằng camera, không dùng PCA để chọn phía."
+s05f46,12333,E3,"Car đã đổi Truck; cần đối chiếu cabin/thùng và hai xe tải gần nhau để xác nhận toàn bộ kích thước, không coi đổi lớp là đã đủ hình học."
+s02f02,12388,E6/E5,"VINH xóa Car ở 49,28 m, vẫn trong phạm vi. Chưa đủ bằng chứng để chốt hộp ma; MANH xem lại vị trí cũ từ T, phục hồi nếu có xe thật. Chưa cộng E6/E5 đã xác nhận."
+s02f34,12242,E1,R_AXIS còn cờ sau sửa yaw; kiểm trục cụm điểm và đầu scooter trên camera.
+s05f46,12330,E2,R_DAY còn cờ sau căn lại; kiểm nền cục bộ và phân biệt xe phía sau với bụi/cột gần.
+s05f57,12410,E3,"R_SIZE còn cờ chiều rộng Car; kiểm công năng van và độ khít thực tế, không chỉ đổi số để hết cờ."

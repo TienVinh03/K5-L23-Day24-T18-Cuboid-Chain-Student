@@ -1,0 +1,61 @@
+{
+  "date": "2026-12-11",
+  "round": 2,
+  "part": "L4",
+  "stage": "K1",
+  "author": "KHOI",
+  "reviewer": "VINH",
+  "next_reviewer": "MANH",
+  "host": "http://localhost:8080",
+  "task_id": 44,
+  "job_id": 44,
+  "source": "snapshots/r2_L4_T.csv",
+  "snapshot": "snapshots/r2_L4_K1.csv",
+  "source_sha256_utf8_lf": "3d80139af2c801cd5f0d77a051b19473d3bde398bf3c3958639012bab04f8d6f",
+  "snapshot_sha256_utf8_lf": "bb5dbc2f49aec0ca3055b06062b54967bb334cec7fc585338fc90f16ada14caa",
+  "before_count": 79,
+  "after_count": 71,
+  "within_50m": 71,
+  "outside_50m": 0,
+  "modified": 45,
+  "deleted": 8,
+  "added": 0,
+  "unchanged": 26,
+  "deleted_outside_50m_not_E6": 5,
+  "class_counts": {
+    "Car": 58,
+    "Cyclist": 6,
+    "Bus": 1,
+    "Pedestrian": 4,
+    "Truck": 2
+  },
+  "flags": 64,
+  "flags_by_rule": {
+    "R_CENTER": 60,
+    "R_AXIS": 1,
+    "R_SIZE": 2,
+    "R_DAY": 1
+  },
+  "audit_existing_preserved": 11,
+  "audit_appended": 5,
+  "audit_total": 16,
+  "audit_codes": {
+    "E6": 2,
+    "E4": 2,
+    "E1": 1
+  },
+  "priority_pending": 7,
+  "source_ids_preserved": true,
+  "replacement": {
+    "source_id": "12398",
+    "old_local_id": "6928",
+    "new_local_id": "6949"
+  },
+  "human_confirmed_decisions": [
+    "s04f22/12397: keep Car",
+    "s04f22/12398: keep reviewer heading"
+  ],
+  "reviewer_reported_complete": true,
+  "independent_K2_pending": true,
+  "live_annotations_changed_by_assistant": false
+}
