@@ -38,3 +38,9 @@ Coach đã duyệt bốn đề xuất theo xác nhận DUNG, ghi trong cr_form.c
 Audit vòng 2 hiện chỉ có header; chưa có báo cáo K1 nêu rõ phạm vi kiểm hoặc xử lý các cờ. Kết luận hiện tại: **K1 giữ nguyên nhãn**. Không suy diễn audit trống thành không có lỗi thực, chưa gán E2 vòng 2 = 0 và chưa tính mức đạt mục tiêu. Chờ NAM kiểm K2 và/hoặc xác nhận độc lập của KHOI về E2 trên bản T, đúng cùng định nghĩa 6 frame và phạm vi như baseline.
 
 Phần tác giả L2 vòng 2 đã bàn giao. DUNG còn K1 L5 (chờ r2_L5_T.csv), K2 L1 (chờ r2_L1_K1.csv), rồi kiểm mẫu QC L1 sau khóa nhãn. Không tạo snapshot cho lượt chưa thực hiện.
+
+## Cập nhật sau K2 NAM · commit 1eed821
+
+Đã nhận `NAM-L2-r2-K2.md` và r2_L2_K2.csv: NAM xác nhận rà độc lập đủ 6 frame, E2 còn tồn sau T/K1 là **0 ca**. Baseline 10, mục tiêu 5, kết quả 0: mức đạt chặn [0,1] là **1,00 (100%)**. Đây là kết quả theo báo cáo kiểm offline có AI hỗ trợ của NAM; giảm lỗi trong dây chuyền đã nhận sửa K2 vòng 1, không tách riêng hiệu quả học cá nhân khỏi phản hồi nhóm.
+
+NAM còn sửa E1 nặng s04f18/16034 và thêm Bus s05f01/16096; nên đạt mục tiêu E2 không đồng nghĩa toàn bộ nhãn hết lỗi. Đầu ra K2 96 hộp, 88 trong 50 m, 8 ngoài phạm vi giữ nguyên. Chưa đồng bộ hai thay đổi NAM lên task 61 tại máy DUNG. L5 tác giả vòng 2 của MANH đã có 89 hộp, sẵn sàng để DUNG kiểm K1; L1 K1 vòng 2 vẫn chưa có trong repo tại lúc cập nhật.
