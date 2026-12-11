@@ -1,0 +1,224 @@
+{
+  "date": "2026-12-11",
+  "checkpoint_submit": "passed_structure_only",
+  "snapshot_files": 35,
+  "historical_r0_r1_unchanged": true,
+  "locked_snapshot_hashes_verified": true,
+  "snapshot_lock_commit": "1e2a0757b7fc8ed403594ae1711359329e18b775",
+  "snapshots": [
+    {
+      "name": "r0_L1.csv",
+      "in_50m": 81,
+      "rows": 81
+    },
+    {
+      "name": "r1_L1_T.csv",
+      "in_50m": 70,
+      "rows": 70
+    },
+    {
+      "name": "r1_L1_K1.csv",
+      "in_50m": 65,
+      "rows": 65
+    },
+    {
+      "name": "r1_L1_K2.csv",
+      "in_50m": 64,
+      "rows": 64
+    },
+    {
+      "name": "r2_L1_T.csv",
+      "in_50m": 65,
+      "rows": 65
+    },
+    {
+      "name": "r2_L1_K1.csv",
+      "in_50m": 65,
+      "rows": 65
+    },
+    {
+      "name": "r2_L1_K2.csv",
+      "in_50m": 65,
+      "rows": 65
+    },
+    {
+      "name": "r0_L2.csv",
+      "in_50m": 197,
+      "rows": 197
+    },
+    {
+      "name": "r1_L2_T.csv",
+      "in_50m": 87,
+      "rows": 95
+    },
+    {
+      "name": "r1_L2_K1.csv",
+      "in_50m": 87,
+      "rows": 95
+    },
+    {
+      "name": "r1_L2_K2.csv",
+      "in_50m": 87,
+      "rows": 95
+    },
+    {
+      "name": "r2_L2_T.csv",
+      "in_50m": 87,
+      "rows": 95
+    },
+    {
+      "name": "r2_L2_K1.csv",
+      "in_50m": 87,
+      "rows": 95
+    },
+    {
+      "name": "r2_L2_K2.csv",
+      "in_50m": 88,
+      "rows": 96
+    },
+    {
+      "name": "r0_L3.csv",
+      "in_50m": 111,
+      "rows": 111
+    },
+    {
+      "name": "r1_L3_T.csv",
+      "in_50m": 80,
+      "rows": 80
+    },
+    {
+      "name": "r1_L3_K1.csv",
+      "in_50m": 87,
+      "rows": 93
+    },
+    {
+      "name": "r1_L3_K2.csv",
+      "in_50m": 86,
+      "rows": 92
+    },
+    {
+      "name": "r2_L3_T.csv",
+      "in_50m": 86,
+      "rows": 92
+    },
+    {
+      "name": "r2_L3_K1.csv",
+      "in_50m": 87,
+      "rows": 93
+    },
+    {
+      "name": "r2_L3_K2.csv",
+      "in_50m": 87,
+      "rows": 93
+    },
+    {
+      "name": "r0_L4.csv",
+      "in_50m": 183,
+      "rows": 183
+    },
+    {
+      "name": "r1_L4_T.csv",
+      "in_50m": 80,
+      "rows": 85
+    },
+    {
+      "name": "r1_L4_K1.csv",
+      "in_50m": 79,
+      "rows": 84
+    },
+    {
+      "name": "r1_L4_K2.csv",
+      "in_50m": 79,
+      "rows": 84
+    },
+    {
+      "name": "r2_L4_T.csv",
+      "in_50m": 74,
+      "rows": 79
+    },
+    {
+      "name": "r2_L4_K1.csv",
+      "in_50m": 71,
+      "rows": 71
+    },
+    {
+      "name": "r2_L4_K2.csv",
+      "in_50m": 69,
+      "rows": 69
+    },
+    {
+      "name": "r0_L5.csv",
+      "in_50m": 128,
+      "rows": 128
+    },
+    {
+      "name": "r1_L5_T.csv",
+      "in_50m": 127,
+      "rows": 127
+    },
+    {
+      "name": "r1_L5_K1.csv",
+      "in_50m": 100,
+      "rows": 100
+    },
+    {
+      "name": "r1_L5_K2.csv",
+      "in_50m": 88,
+      "rows": 88
+    },
+    {
+      "name": "r2_L5_T.csv",
+      "in_50m": 89,
+      "rows": 89
+    },
+    {
+      "name": "r2_L5_K1.csv",
+      "in_50m": 88,
+      "rows": 88
+    },
+    {
+      "name": "r2_L5_K2.csv",
+      "in_50m": 91,
+      "rows": 91
+    }
+  ],
+  "audit_r1_rows": 139,
+  "audit_r2_rows": 29,
+  "retractions_preserved": 2,
+  "script_eval_snapshots_each_round": 10,
+  "tool_unittests": {
+    "command": ".venv/Scripts/python.exe -X utf8 -m unittest discover -s tests -v",
+    "count": 20,
+    "result": "OK",
+    "observed_date": "2026-12-11"
+  },
+  "qc5": {
+    "cuboids_reviewed_AI": 60,
+    "frames_scanned_AI": 5,
+    "ambiguous_boxes": 32,
+    "pending_frame_findings": 2,
+    "coach_trap_quota": "0/6_not_supplied",
+    "human_QA_signed": false,
+    "decision": "Hold"
+  },
+  "pdf": {
+    "pages": 5,
+    "embedded_images": 0,
+    "all_pages_rendered_and_visually_inspected": true
+  },
+  "repository_visibility": {
+    "status": "public_anonymous_read_verified",
+    "http_status": 200
+  },
+  "raw_VF_images_or_credentials_added": false,
+  "final_handoff_commit": "See git log after this generated file; frozen snapshot commit above remains stable.",
+  "push_status": "pending_final_commit",
+  "LMS_submitted": false,
+  "fully_completed_assignment": false,
+  "remaining": [
+    "Coach frame khó và Gold",
+    "QA phân xử32 hộp/2ca frame rồi ký",
+    "Xác nhận/đồng bộ task offline theo quy trình lớp",
+    "Exit ticket và nộp LMS"
+  ]
+}

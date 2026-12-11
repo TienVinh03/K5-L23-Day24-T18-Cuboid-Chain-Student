@@ -1,0 +1,34 @@
+{
+  "snapshot_lock_commit": "1e2a0757b7fc8ed403594ae1711359329e18b775",
+  "version": "T18-v1-QC5-20261211",
+  "sample_seed": "T18-QC5",
+  "cuboids_reviewed": 60,
+  "no_clear_error_observed": 28,
+  "ambiguous_pending": 32,
+  "selected_by_part": {
+    "L1": 10,
+    "L2": 13,
+    "L3": 16,
+    "L4": 10,
+    "L5": 11
+  },
+  "truck_bus_sampled": 2,
+  "over_30m_sampled": 16,
+  "coach_trap_sampled": 0,
+  "coach_trap_required": 6,
+  "frame_scans": 5,
+  "frame_scans_pending": 2,
+  "confirmed_severe": 0,
+  "confirmed_major": 0,
+  "confirmed_E5_frames": 0,
+  "error_rate_is_not_a_quality_certification": true,
+  "human_QA_signed": false,
+  "ai_assisted_visual_review": true,
+  "decision": "Hold",
+  "gold_available": false,
+  "additional_priority_boxes_reviewed_outside_sample": [
+    "L5/s01f30/8615",
+    "L5/s01f30/16266"
+  ],
+  "additional_priority_disposition": "Keep VINH saved K2; not auto-merge later K1 ground estimates; true ground remains pending."
+}

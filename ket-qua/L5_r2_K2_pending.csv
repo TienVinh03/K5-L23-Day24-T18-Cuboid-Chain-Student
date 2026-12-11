@@ -1,0 +1,16 @@
+frame,source_id,code,status,reason
+s05f38,8741,scope,ego_scope_decision_pending,"VINH xóa hộp xe ego; ĐX-01 yêu cầu kiểm camera/điểm, chưa phải quyết định loại mọi ego. Không ghi E6 nếu chưa có quy tắc phạm vi phù hợp."
+s05f05,7038,history/E8,historical_restoration,"Gần hộp 8685 đã bị xóa theo phản hồi AI hỗ trợ K1 vòng 1; cụm điểm có thân/nóc xe dù cam05/cam06 bị cây che. Rút kết luận E6 trước đó, không quy thành thiếu mới do MANH. Kiểm occluded=0 theo che khuất thực tế trước khóa."
+s05f29,7039,history/E8,historical_restoration,Gần hộp 8711 đã bị xóa theo phản hồi AI hỗ trợ K1 vòng 1; cụm điểm có cấu trúc xe sau dải cây. Rút kết luận E6 trước đó; giữ lịch sử ID. Kiểm occluded=0 và độ khít trước khóa.
+s05f29,7040,E2/E3/E8,visual_confirmation_pending,"Hộp Car mới, ít điểm tập trung một đầu và camera bị cây che; chưa đủ đo chắc toàn chiều dài/đáy, còn R_DAY. Không tự xác nhận đầy đủ hình học từ mẫu kích thước."
+s05f38,7041,E1/E3/E8,visual_confirmation_pending,"Hộp Truck mới khoảng 39.08 m; điểm có dạng thùng/cabin, chưa trùng hộp cũ. Cần xác nhận đầu/đuôi, toàn kích thước và occluded trước khóa."
+s01f30,16266,E2/upstream,concurrent_K1_revision,DUNG vừa đổi K1 sau khi tạo task45: z baseline=-0.8996567850503256; K1 mới=-0.45456942584299864; bản VINH vừa sửa=-0.7578158759594189. Đối chiếu nền cục bộ để chốt; không chép đè thao tác VINH hoặc trộn hai bản tự động.
+s01f30,8615,E2/upstream,concurrent_K1_revision,DUNG vừa đổi K1 sau khi tạo task45: z baseline=-1.11; K1 mới=-1.498731861114502; bản VINH vừa sửa=-1.1053749999999969. Đối chiếu nền cục bộ để chốt; không chép đè thao tác VINH hoặc trộn hai bản tự động.
+s01f30,8615,E2,heuristic_candidate_only,R_DAY còn cờ; đối chiếu camera/Top/Side/Front. Cờ không tự chứng minh lỗi hoặc cho phép dịch hộp theo ground/PCA.
+s01f30,16266,E2,heuristic_candidate_only,R_DAY còn cờ; đối chiếu camera/Top/Side/Front. Cờ không tự chứng minh lỗi hoặc cho phép dịch hộp theo ground/PCA.
+s05f05,8683,E2,heuristic_candidate_only,R_DAY còn cờ; đối chiếu camera/Top/Side/Front. Cờ không tự chứng minh lỗi hoặc cho phép dịch hộp theo ground/PCA.
+s05f05,8686,E1,heuristic_candidate_only,R_AXIS còn cờ; đối chiếu camera/Top/Side/Front. Cờ không tự chứng minh lỗi hoặc cho phép dịch hộp theo ground/PCA.
+s05f05,8745,E1,heuristic_candidate_only,R_AXIS còn cờ; đối chiếu camera/Top/Side/Front. Cờ không tự chứng minh lỗi hoặc cho phép dịch hộp theo ground/PCA.
+s05f29,7040,E2,heuristic_candidate_only,R_DAY còn cờ; đối chiếu camera/Top/Side/Front. Cờ không tự chứng minh lỗi hoặc cho phép dịch hộp theo ground/PCA.
+s05f29,8719,E2,heuristic_candidate_only,R_DAY còn cờ; đối chiếu camera/Top/Side/Front. Cờ không tự chứng minh lỗi hoặc cho phép dịch hộp theo ground/PCA.
+s05f38,8730,E2,heuristic_candidate_only,R_DAY còn cờ; đối chiếu camera/Top/Side/Front. Cờ không tự chứng minh lỗi hoặc cho phép dịch hộp theo ground/PCA.

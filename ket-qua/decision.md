@@ -1,39 +1,30 @@
-# QC5 · Nhóm T18 · Tạm giữ lô
+# QC5 · T18 · Hold
 
-**Hold** · Hoàng Quốc Mạnh (`MANH`), QA lead · 11/12/2026
+Ngày 11/12/2026. Kết quả rà AI hỗ trợ theo yêu cầu lead VINH; **chưa có ký nghiệm thu của QA lead MANH**. Quyết định đề xuất là **Hold**, không phải Release. Người ký xác nhận còn để trống.
 
-Lịch vòng 2 xác định 30 frame thuộc L1–L5. Hồ sơ hiện có **3/5 snapshot K2 vòng 2 đã có tệp (L1, L2, L4), chưa đủ bộ năm bản đã khóa**, guideline v1 đã ghi nhận bốn đề xuất được Coach duyệt qua DUNG, nhưng chưa có mốc commit khóa bộ nhãn cuối. Coach chưa cung cấp danh sách frame khó trong hồ sơ. Theo bước xác minh phạm vi của QC5, lô đang ở trạng thái Hold.
+## Phiên bản và phạm vi
 
-| Chỉ số T7 | Tiến độ trên bản v1 |
+Khóa đầu vào v1 tại commit `1e2a0757b7fc8ed403594ae1711359329e18b775`; [manifest hash](v1-lock.json). Đủ 5 bản K2, 414 hộp lưu trong CSV, 400 hộp có tâm ≤50 m trên 30 frame. L2 có 8 và L3 có 6 hộp ngoài 50 m được giữ trong snapshot lịch sử nhưng không lấy vào mẫu QC. Tên repo hiện tại được lead xác nhận giữ nguyên. L4/L5 là các lượt có bản offline/task local riêng, không mặc định đồng bộ task tác giả.
+
+## Mẫu đã rà
+
+Seed `T18-QC5`; chọn mẫu trước khi xem từng hộp. [Kế hoạch](qc5-plan.json), [60 dòng kiểm](qc5.csv), [5 dòng quét frame](qc5-frames.csv), [số đo](qc5-review.json).
+
+| Tiêu chí | Kết quả |
 | --- | --- |
-| Cuboid duy nhất đã kiểm | 0/60 tối thiểu, yêu cầu ≥10 mỗi phần việc |
-| Cuboid ở frame khó của Coach đã kiểm | 0/6 tối thiểu |
-| Truck hoặc Bus và dải trên 30–50 m nếu có | Chờ xác minh từ bản v1 |
-| Frame đã quét tìm vật thiếu | 0/5 frame dự kiến |
-| Tỷ lệ lỗi chính và tỷ lệ frame có E5 xác minh | Chờ có mẫu số |
+| Cuboid đã rà AI | 60; L1=10, L2=13, L3=16, L4=10, L5=11 |
+| Truck/Bus và dải >30–50 m | 2 hộp xe lớn; 16 hộp xa |
+| Frame khó do Coach chỉ định | 0/6 hộp; lead xác nhận chưa được cấp danh sách |
+| Quan sát trên hộp | 28 chưa thấy lỗi rõ; 32 còn chờ xác minh |
+| Frame đã quét | 5/5 theo kế hoạch; 2 frame có ứng viên chưa chốt cự ly |
+| Lỗi chính/nặng đã xác minh trong mẫu | 0 ở lượt rà này; không suy thành toàn mẫu đạt |
+| Frame có E5 đã xác minh | 0/5; còn 2 ca chờ, không suy không có vật thiếu |
+| Ký nghiệm thu QA / Gold | Chưa có / Coach chưa cấp |
 
-## Kế hoạch quét frame
+## Căn cứ Hold và bước tiếp
 
-Danh sách dự kiến ưu tiên frame ít hộp trong snapshot vòng 1 mới nhất của từng phần việc. Với L5, dùng bản K1 đã đồng bộ để xếp ưu tiên ban đầu. Chốt lại danh sách trên bản v1 trước khi quét và ghi phát hiện vào `qc5-frames.csv`.
+Theo §8.5 đề bài, thiếu hạn ngạch frame khó và còn ca chưa phân xử dẫn đến Hold. `ambiguous_pending=yes` không được tính là hộp đúng; 0 lỗi xác nhận là giới hạn bằng chứng, không phải chứng nhận tỷ lệ lỗi 0%. Hình ảnh đã xem gồm hai camera phù hợp và Top/Side/Front từng hộp (một số hộp chỉ có một camera dùng được), cùng overview 7 camera/BEV cho mỗi frame quét; tệp ảnh chỉ ở local.
 
-| Phần việc | Frame dự kiến | Cuboid trong 50 m ở bản tham chiếu | Nguồn tham chiếu | Người kiểm theo TEAM |
-| --- | --- | ---: | --- | --- |
-| L1 | `s02f47` | 5 | `r1_L1_K1.csv` | DUNG |
-| L2 | `s02f44` | 6 | `r1_L2_T.csv` | NAM |
-| L3 | `s04f50` | 7 | `r1_L3_K1.csv` | KHOI |
-| L4 | `s05f57` | 3 | `r1_L4_T.csv` | MANH |
-| L5 | `s01f30` | 7 | `r1_L5_K1.csv` đã đồng bộ, 100 hộp | VINH |
+Ưu tiên QC15 L2/15913 (đáy/kích thước SUV), QC49 L4/12403 và QC51 L5/16267 (tư thế người và xe), QC56–57 L5/8665/8668 (đáy/nóc sau rào). Đây là ứng viên, chưa tính thành E2/E3/E4 đã xác nhận. L3/s04f50 và L4/s05f57 cần định vị ứng viên chưa có hộp chiếu rõ để xác minh trong 50 m. Ca ego 8741 và che khuất R-T18-01 tiếp tục chờ quy tắc/phân xử.
 
-## Rút mẫu khi khóa bản v1
-
-Chọn seed `T18-QC5`. Công cụ lấy các hộp duy nhất theo phần việc, frame và ID trong phạm vi 50 m. Công cụ ưu tiên hạn ngạch frame khó, Truck hoặc Bus, dải trên 30–50 m và từng phần việc trước khi bù cho đủ 60 hộp. Mỗi hàng trong kế hoạch có trạng thái `unverified` cho đến khi được kiểm bằng LiDAR và camera.
-
-```powershell
-python -m scripts.qc_sample --schedule ket-qua/schedule_r2.csv --snapshots ket-qua/snapshots --trap-frames local/coach_trap_frames.txt --seed T18-QC5 --out local/qc5-plan.json
-```
-
-Khi kiểm, ghi một dòng cho mỗi cuboid trong `qc5.csv`, dùng mức lỗi cao nhất đã xác minh. Ghi riêng các frame đã quét và lỗi E5 trong `qc5-frames.csv`. Trên bản v1 đã khóa, lỗi nặng trong mẫu hoặc E5 nặng đã xác minh ở cự ly ≤30 m dẫn đến Rework. Khi đủ mẫu và đủ bằng chứng, 3/60 lỗi chính bằng 5%, còn 4/60 vượt ngưỡng.
-
-## Nội dung chuyển cho slide 5
-
-**T18 đang Hold.** Phạm vi dự kiến 30 frame, 5 phần việc. Đã khóa 0/5 snapshot cuối, đã kiểm 0/60 hộp tối thiểu và quét 0/5 frame dự kiến. Chờ kết quả đối chiếu Gold do Coach công bố để ghi F1 theo lớp, số ca ngược đầu và sai số hình học trên cùng bản v1.
+Sau khi Coach cấp frame khó: bổ sung ≥6 hộp từ đúng frame, giữ phần đã rà để truy vết; kiểm/ghi quyết định cho các dòng mơ hồ; QA đối chiếu rồi ký. Nếu sửa nhãn, tạo phiên bản và hash mới, rà lại các hộp bị ảnh hưởng trước quyết định. Gold chỉ cập nhật từ bảng Coach công bố trên chính bộ v1 này. Không dùng hồ sơ Hold làm bằng chứng lô đã được nghiệm thu Release.

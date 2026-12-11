@@ -1,27 +1,17 @@
 # Đối chiếu Gold · T18
 
-Ngày kiểm hồ sơ 11/12/2026. Coach chưa cung cấp số Gold trong repo. Bộ K2 vòng 2 hiện có 0/5 snapshot, chưa khóa commit bản v1. Chưa có cơ sở tính điểm Gold.
+Cập nhật 11/12/2026: lead VINH xác nhận **Coach chưa cấp bảng kết quả Gold**. Bộ tham chiếu là đủ 5 snapshot K2 v1 tại commit `1e2a0757b7fc8ed403594ae1711359329e18b775`, 400 hộp trong 50 m; xem [manifest](v1-lock.json). Chưa có số đo chất lượng Gold, không điền 0 thay cho chưa đo và không suy Gold từ audit/script.
 
-| Chỉ số cần Coach công bố | Trạng thái |
+| Chỉ số | Kết quả |
 | --- | --- |
-| Số hộp Gold từng lớp và TP/FP/FN | Chưa có |
-| F1 từng lớp và F1 trọng số số hộp Gold | Chưa có |
-| Số cặp đúng lớp với BEV-IoU ≥0,50 | Chưa có |
-| Số cặp IoU từ 0,50 đến dưới 0,70, E7 | Chưa có |
-| Số ca hướng lệch >90° | Chưa có |
-| Sai số đáy trung bình, mét | Chưa có |
-| Trung bình sai số tương đối lớn nhất trong 3 chiều | Chưa có |
+| Số hộp Gold, TP/FP/FN từng lớp | Chờ Coach |
+| F1 từng lớp và trung bình theo số hộp Gold | Chờ Coach |
+| Số cặp đúng lớp BEV-IoU ≥0,50 | Chờ Coach |
+| Số cặp 0,50≤IoU<0,70 (E7) | Chờ Coach |
+| Số ca hướng lệch >90° | Chờ Coach |
+| Sai số đáy trung bình (m) | Chờ Coach |
+| Sai số tương đối kích thước trung bình | Chờ Coach |
 
-## Cơ sở tính khi nhận số
+F1 lớp = 2TP/(2TP+FP+FN); F1 trọng số = tổng(F1 lớp × số hộp Gold lớp)/tổng số hộp Gold. Điểm F1 = 15×clamp((F1−0,50)/0,35,0,1). Điểm hướng 4/3/1/0 ứng với 0/1/2/≥3 ca ngược đầu. Sai số đáy và kích thước theo RUBRIC.md, chỉ trên cặp đúng lớp đã ghép. Không tự tính điểm khi thiếu bảng Coach.
 
-F1 từng lớp = 2TP / (2TP + FP + FN). F1 trọng số = tổng(F1_lớp × số hộp Gold_lớp) / tổng số hộp Gold. Điểm F1 = 15 × clamp((F1_trọng_số - 0,50) / 0,35, 0, 1).
-
-Điểm hướng là 4, 3, 1 hoặc 0 khi có tương ứng 0, 1, 2 hoặc từ 3 ca ngược đầu. Điểm đáy/kích thước theo RUBRIC.md cần các cặp ghép đúng lớp và số đo do Coach công bố. Khi không có cặp đúng lớp, cả hai mục hình học bằng 0.
-
-## Ba đối chiếu có số hiện xác định được
-
-1. Có 0/5 snapshot K2 vòng 2 để đối chiếu đúng bản v1.
-2. Có 0 bảng số Gold được Coach lưu trong repo tại thời điểm tổng hợp.
-3. Có 0 cặp dự đoán–Gold đã tính, nên chưa có F1 hoặc sai số hình học để báo.
-
-Các số 0 ở trên đếm mức sẵn có của bằng chứng. Các chỉ số chất lượng nhãn đang chờ đo. Khi Coach mở Gold, cập nhật cùng commit v1 đã dùng QC5 và ghi ba nhận xét có số từ bảng Coach công bố.
+Ba quan sát có số hiện có: đã khóa 5/5 snapshot đầu vào; 0 bảng Gold được cấp; 0 cặp dự đoán–Gold đã đo. Đây là số về bằng chứng sẵn có, không phải số lỗi chất lượng. Gold và exit ticket do Coach cung cấp/chấm vẫn chưa hoàn tất; hồ sơ hiện nộp với trạng thái Hold minh bạch.
