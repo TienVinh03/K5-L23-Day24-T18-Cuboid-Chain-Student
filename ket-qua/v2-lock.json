@@ -1,0 +1,53 @@
+{
+  "date": "2026-12-11",
+  "version": "T18-v2-QC5-20261211",
+  "purpose": "Freeze updated inputs requested by DUNG; not QA acceptance",
+  "previous_lock": "ket-qua/v1-lock.json",
+  "source_commit": "7da3ce2c4cb9f185365f29f7054346af3054cd05",
+  "seed": "T18-QC5",
+  "snapshots": [
+    {
+      "part": "L1",
+      "path": "ket-qua/snapshots/r2_L1_K2.csv",
+      "sha256_utf8_lf": "402e3242ade0136db3874ab6983a21d6dc4ed1f8214495a68a906a655ca63a2f",
+      "cuboids": 65,
+      "in_50m": 65,
+      "within_30m": 49
+    },
+    {
+      "part": "L2",
+      "path": "ket-qua/snapshots/r2_L2_K2.csv",
+      "sha256_utf8_lf": "90d58da3c78710b2267a28287f2cd884faeed77b99dd231d3060cca4740c7f94",
+      "cuboids": 96,
+      "in_50m": 88,
+      "within_30m": 63
+    },
+    {
+      "part": "L3",
+      "path": "ket-qua/snapshots/r2_L3_K2.csv",
+      "sha256_utf8_lf": "323a0d5a8b1f2c30538e8a714def383cdedc2b3fcbd7b4e4ba71ce024676f5ba",
+      "cuboids": 93,
+      "in_50m": 87,
+      "within_30m": 57
+    },
+    {
+      "part": "L4",
+      "path": "ket-qua/snapshots/r2_L4_K2_v2.csv",
+      "sha256_utf8_lf": "6538fde9edb5d5b318c7be9380c085cc8a655b4280c8d40d241806c4ec232a02",
+      "cuboids": 76,
+      "in_50m": 76,
+      "within_30m": 45
+    },
+    {
+      "part": "L5",
+      "path": "ket-qua/snapshots/r2_L5_K2.csv",
+      "sha256_utf8_lf": "91b5ed82cf2f58f9c3d47a015491661f0d105fb85c93c0bf27ce7471d374c8bd",
+      "cuboids": 91,
+      "in_50m": 91,
+      "within_30m": 59
+    }
+  ],
+  "raw_data_included": false,
+  "lead_signature": null,
+  "qa_signature": null
+}
