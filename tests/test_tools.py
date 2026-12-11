@@ -191,6 +191,35 @@ class ToolTest(unittest.TestCase):
             "--data-vf", self.tmp / "vf", "--out", self.tmp / "img")
         self.assertTrue((self.tmp / "img" / "s01f00_1.png").stat().st_size > 1000)
 
+    def test_export_id_map_preserves_source_and_new_ids(self):
+        state, env = self.fake_cvat("export-id-map")
+        cuboid = lambda x: dict(type="cuboid", frame=0, label_id=1,
+                                points=[x, 0, -0.95, 0, 0, 0, 4.4, 1.8, 1.5] + [0] * 7)
+        state.write_text(json.dumps([cuboid(10), cuboid(20)]))
+        mapping = self.tmp / "source-ids.csv"
+        mapping.write_text("frame,source_id,local_id\ns01f02,900,1\ns01f03,800,2\n")
+        out = self.tmp / "mapped-export.csv"
+        subprocess.run([sys.executable, SCRIPTS / "export_snapshot.py", "--host", "fake", "--user", "u",
+                        "--task", "1", "--id-map", mapping, "--out", out],
+                       env=env, capture_output=True, text=True, check=True)
+        with out.open(newline="", encoding="utf-8") as handle:
+            rows = list(csv.DictReader(handle))
+        self.assertEqual({float(r["x"]): r["id"] for r in rows}, {10.0: "900", 20.0: "2"})
+
+    def test_export_id_map_rejects_collision_without_writing(self):
+        state, env = self.fake_cvat("export-id-collision")
+        cuboid = lambda x: dict(type="cuboid", frame=0, label_id=1,
+                                points=[x, 0, -0.95, 0, 0, 0, 4.4, 1.8, 1.5] + [0] * 7)
+        state.write_text(json.dumps([cuboid(10), cuboid(20)]))
+        mapping = self.tmp / "colliding-ids.csv"
+        mapping.write_text("frame,source_id,local_id\ns01f02,2,1\n")
+        out = self.tmp / "colliding-export.csv"
+        result = subprocess.run([sys.executable, SCRIPTS / "export_snapshot.py", "--host", "fake", "--user", "u",
+                                 "--task", "1", "--id-map", mapping, "--out", out],
+                                env=env, capture_output=True, text=True)
+        self.assertNotEqual(result.returncode, 0)
+        self.assertFalse(out.exists())
+
 
 if __name__ == "__main__":
     unittest.main()

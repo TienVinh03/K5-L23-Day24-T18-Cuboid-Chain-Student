@@ -19,7 +19,7 @@
 
 ## Bắt đầu ở đây
 
-**Nhóm T18:** xem [tiến độ và việc cần nhận tiếp](ket-qua/TEAM.md) · [kết quả Vinh kiểm K1 L5/K2 L4](ket-qua/VINH-review-r1.md). Cập nhật 11/12/2026: có 18/20 snapshot vòng 1; các bản sửa offline còn chờ đồng bộ/xác nhận CVAT.
+**Nhóm T18:** xem [tiến độ và việc cần nhận tiếp](ket-qua/TEAM.md) · [L1 vòng 2: Vinh bàn giao Nam K1](ket-qua/VINH-L1-r2-T.md). Cập nhật 11/12/2026: có 20/20 snapshot vòng 1 và 5/15 snapshot vòng 2; một số kết quả còn chờ đồng bộ/xác nhận CVAT.
 
 Sau khi clone, mở các tệp HTML bằng trình duyệt từ thư mục `docs/` trên máy. Ví dụ, mở `docs/lab/nhap-mon-day-24.html` để làm bài cá nhân hoặc `docs/qc5.html` để tính quyết định QC5.
 
