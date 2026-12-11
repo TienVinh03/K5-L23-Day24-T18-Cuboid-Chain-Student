@@ -22,7 +22,7 @@ Giữ hai thao tác đúng như Vinh đã lưu, không tự đổi lớp hoặc 
 
 ## Audit và cờ
 
-Đã nối **5 dòng K1 L4** vào `audit_log_r2.csv`: 2 E6, 2 E4 và 1 E1. Giữ nguyên 11 dòng trước đó, tổng hiện tại 16 dòng. Tác giả KHOI, người kiểm VINH, lượt 2. Ghi chú phân biệt xác nhận trực tiếp của Vinh, đối chiếu hình ảnh của trợ lý và các điểm cần K2 phân xử. Không tự ghi mỗi lần kéo cạnh/di chuyển là một lỗi mới.
+Đã nối **5 dòng K1 L4** vào `audit_log_r2.csv`: 2 E6, 2 E4 và 1 E1. Giữ nguyên 11 dòng trước đó; sau tích hợp thêm 1 dòng K2 L1 của DUNG ở commit `430d0f4`, tổng hiện tại **17 dòng**. Năm dòng L4 có tác giả KHOI, người kiểm VINH, lượt 2. Ghi chú phân biệt xác nhận trực tiếp của Vinh, đối chiếu hình ảnh của trợ lý và các điểm cần K2 phân xử. Không tự ghi mỗi lần kéo cạnh/di chuyển là một lỗi mới.
 
 Cổng sáu luật trên bản K1 cuối: **64 cờ** = 60 R_CENTER, 1 R_AXIS, 2 R_SIZE, 1 R_DAY. Đầu vào T có 61 R_CENTER; số cờ tăng không tự kết luận chất lượng tốt/xấu. [File cờ](L4_r2_K1_flags.csv) · [Số đo và kiểm tra](L4_r2_K1_checks.json).
 

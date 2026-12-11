@@ -38,7 +38,7 @@
   },
   "audit_existing_preserved": 11,
   "audit_appended": 5,
-  "audit_total": 16,
+  "audit_total": 17,
   "audit_codes": {
     "E6": 2,
     "E4": 2,
@@ -57,5 +57,7 @@
   ],
   "reviewer_reported_complete": true,
   "independent_K2_pending": true,
-  "live_annotations_changed_by_assistant": false
+  "live_annotations_changed_by_assistant": false,
+  "audit_incoming_preserved": 1,
+  "incoming_commit": "430d0f4"
 }
