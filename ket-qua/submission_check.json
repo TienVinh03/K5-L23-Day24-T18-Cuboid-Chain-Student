@@ -212,7 +212,7 @@
   },
   "raw_VF_images_or_credentials_added": false,
   "final_handoff_commit": "See git log after this generated file; frozen snapshot commit above remains stable.",
-  "push_status": "pending_final_commit",
+  "push_status": "verified_content_commit_on_origin_main",
   "LMS_submitted": false,
   "fully_completed_assignment": false,
   "remaining": [
@@ -220,5 +220,8 @@
     "QA phân xử32 hộp/2ca frame rồi ký",
     "Xác nhận/đồng bộ task offline theo quy trình lớp",
     "Exit ticket và nộp LMS"
-  ]
+  ],
+  "verified_remote_content_commit": "63fe20417ea0e0c24a01d6149d797c2730163e98",
+  "remote_url": "https://github.com/TienVinh03/K5-L23-Day24-T18-Cuboid-Chain-Student",
+  "verification_note": "This report records successful push of its content parent. The evidence-only commit containing this file is pushed afterward; final HEAD is reported in chat."
 }
