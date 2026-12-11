@@ -1,0 +1,69 @@
+snapshot,frame,box_id,ma_loi,luat,status,ghi_chu
+r2_L3_T.csv,s01f22,3707,E7,R_CENTER,giu_cho_K2_kiem,Đã xem camera liên kết vật; median lệch vì điểm trên mặt nhìn thấy/che khuất. Không tự dịch XY theo median; chưa có Gold-IoU để kết luận E7.
+r2_L3_T.csv,s01f22,3708,E7,R_CENTER,giu_cho_K2_kiem,Đã xem camera liên kết vật; median lệch vì điểm trên mặt nhìn thấy/che khuất. Không tự dịch XY theo median; chưa có Gold-IoU để kết luận E7.
+r2_L3_T.csv,s01f22,3709,E7,R_CENTER,giu_cho_K2_kiem,Đã xem camera liên kết vật; median lệch vì điểm trên mặt nhìn thấy/che khuất. Không tự dịch XY theo median; chưa có Gold-IoU để kết luận E7.
+r2_L3_T.csv,s01f22,3710,E7,R_CENTER,giu_cho_K2_kiem,Đã xem camera liên kết vật; median lệch vì điểm trên mặt nhìn thấy/che khuất. Không tự dịch XY theo median; chưa có Gold-IoU để kết luận E7.
+r2_L3_T.csv,s01f22,3711,E7,R_CENTER,giu_cho_K2_kiem,Đã xem camera liên kết vật; median lệch vì điểm trên mặt nhìn thấy/che khuất. Không tự dịch XY theo median; chưa có Gold-IoU để kết luận E7.
+r2_L3_T.csv,s01f22,3712,E7,R_CENTER,giu_cho_K2_kiem,Đã xem camera liên kết vật; median lệch vì điểm trên mặt nhìn thấy/che khuất. Không tự dịch XY theo median; chưa có Gold-IoU để kết luận E7.
+r2_L3_T.csv,s01f22,3713,E1,R_AXIS,giu_huong_camera,cam01/cam03 thấy đuôi SUV và lốp dự phòng; PCA lấy trục ngang mặt đuôi. Giữ yaw 264.8°.
+r2_L3_T.csv,s01f22,3713,E7,R_CENTER,giu_cho_K2_kiem,Đã xem camera liên kết vật; median lệch vì điểm trên mặt nhìn thấy/che khuất. Không tự dịch XY theo median; chưa có Gold-IoU để kết luận E7.
+r2_L3_T.csv,s01f22,3744,E7,R_CENTER,giu_cho_K2_kiem,Đã xem camera liên kết vật; median lệch vì điểm trên mặt nhìn thấy/che khuất. Không tự dịch XY theo median; chưa có Gold-IoU để kết luận E7.
+r2_L3_T.csv,s01f25,3658,E7,R_CENTER,giu_cho_K2_kiem,Đã xem camera liên kết vật; median lệch vì điểm trên mặt nhìn thấy/che khuất. Không tự dịch XY theo median; chưa có Gold-IoU để kết luận E7.
+r2_L3_T.csv,s01f25,3659,E7,R_CENTER,giu_cho_K2_kiem,Đã xem camera liên kết vật; median lệch vì điểm trên mặt nhìn thấy/che khuất. Không tự dịch XY theo median; chưa có Gold-IoU để kết luận E7.
+r2_L3_T.csv,s01f25,3660,E7,R_CENTER,giu_cho_K2_kiem,Đã xem camera liên kết vật; median lệch vì điểm trên mặt nhìn thấy/che khuất. Không tự dịch XY theo median; chưa có Gold-IoU để kết luận E7.
+r2_L3_T.csv,s01f25,3661,E7,R_CENTER,giu_cho_K2_kiem,Đã xem camera liên kết vật; median lệch vì điểm trên mặt nhìn thấy/che khuất. Không tự dịch XY theo median; chưa có Gold-IoU để kết luận E7.
+r2_L3_T.csv,s01f25,3662,E7,R_CENTER,giu_cho_K2_kiem,Đã xem camera liên kết vật; median lệch vì điểm trên mặt nhìn thấy/che khuất. Không tự dịch XY theo median; chưa có Gold-IoU để kết luận E7.
+r2_L3_T.csv,s01f25,3663,E7,R_CENTER,giu_cho_K2_kiem,Đã xem camera liên kết vật; median lệch vì điểm trên mặt nhìn thấy/che khuất. Không tự dịch XY theo median; chưa có Gold-IoU để kết luận E7.
+r2_L3_T.csv,s01f25,3664,E7,R_CENTER,giu_cho_K2_kiem,Đã xem camera liên kết vật; median lệch vì điểm trên mặt nhìn thấy/che khuất. Không tự dịch XY theo median; chưa có Gold-IoU để kết luận E7.
+r2_L3_T.csv,s01f25,3665,E7,R_CENTER,giu_cho_K2_kiem,Đã xem camera liên kết vật; median lệch vì điểm trên mặt nhìn thấy/che khuất. Không tự dịch XY theo median; chưa có Gold-IoU để kết luận E7.
+r2_L3_T.csv,s01f25,3666,E2,R_DAY,cho_phan_xu_nen,"Đã xem camera và điểm cùng độ sâu; percentile nền quanh hộp không chứng nhận nền đúng làn. Giữ hộp, chuyển kiểm Side/Front/nền bị che; không coi cờ là lỗi đã chốt."
+r2_L3_T.csv,s01f25,3667,E7,R_CENTER,giu_cho_K2_kiem,Đã xem camera liên kết vật; median lệch vì điểm trên mặt nhìn thấy/che khuất. Không tự dịch XY theo median; chưa có Gold-IoU để kết luận E7.
+r2_L3_T.csv,s01f25,3671,E7,R_CENTER,giu_cho_K2_kiem,Đã xem camera liên kết vật; median lệch vì điểm trên mặt nhìn thấy/che khuất. Không tự dịch XY theo median; chưa có Gold-IoU để kết luận E7.
+r2_L3_T.csv,s01f25,3672,E2,R_DAY,cho_phan_xu_nen,"Đã xem camera và điểm cùng độ sâu; percentile nền quanh hộp không chứng nhận nền đúng làn. Giữ hộp, chuyển kiểm Side/Front/nền bị che; không coi cờ là lỗi đã chốt."
+r2_L3_T.csv,s01f25,3673,E7,R_CENTER,giu_cho_K2_kiem,Đã xem camera liên kết vật; median lệch vì điểm trên mặt nhìn thấy/che khuất. Không tự dịch XY theo median; chưa có Gold-IoU để kết luận E7.
+r2_L3_T.csv,s01f25,3675,E7,R_CENTER,giu_cho_K2_kiem,Đã xem camera liên kết vật; median lệch vì điểm trên mặt nhìn thấy/che khuất. Không tự dịch XY theo median; chưa có Gold-IoU để kết luận E7.
+r2_L3_T.csv,s01f25,3676,E2,R_DAY,cho_phan_xu_nen,"Đã xem camera và điểm cùng độ sâu; percentile nền quanh hộp không chứng nhận nền đúng làn. Giữ hộp, chuyển kiểm Side/Front/nền bị che; không coi cờ là lỗi đã chốt."
+r2_L3_T.csv,s01f25,3676,E7,R_CENTER,giu_cho_K2_kiem,Đã xem camera liên kết vật; median lệch vì điểm trên mặt nhìn thấy/che khuất. Không tự dịch XY theo median; chưa có Gold-IoU để kết luận E7.
+r2_L3_T.csv,s01f25,3747,E7,R_CENTER,giu_cho_K2_kiem,Đã xem camera liên kết vật; median lệch vì điểm trên mặt nhìn thấy/che khuất. Không tự dịch XY theo median; chưa có Gold-IoU để kết luận E7.
+r2_L3_T.csv,s01f25,3755,E7,R_CENTER,giu_cho_K2_kiem,Đã xem camera liên kết vật; median lệch vì điểm trên mặt nhìn thấy/che khuất. Không tự dịch XY theo median; chưa có Gold-IoU để kết luận E7.
+r2_L3_T.csv,s01f25,3761,E7,R_CENTER,giu_cho_K2_kiem,Đã xem camera liên kết vật; median lệch vì điểm trên mặt nhìn thấy/che khuất. Không tự dịch XY theo median; chưa có Gold-IoU để kết luận E7.
+r2_L3_T.csv,s02f05,3632,E7,R_CENTER,giu_cho_K2_kiem,Đã xem camera liên kết vật; median lệch vì điểm trên mặt nhìn thấy/che khuất. Không tự dịch XY theo median; chưa có Gold-IoU để kết luận E7.
+r2_L3_T.csv,s02f05,3633,E7,R_CENTER,giu_cho_K2_kiem,Đã xem camera liên kết vật; median lệch vì điểm trên mặt nhìn thấy/che khuất. Không tự dịch XY theo median; chưa có Gold-IoU để kết luận E7.
+r2_L3_T.csv,s02f05,3634,E7,R_CENTER,giu_cho_K2_kiem,Đã xem camera liên kết vật; median lệch vì điểm trên mặt nhìn thấy/che khuất. Không tự dịch XY theo median; chưa có Gold-IoU để kết luận E7.
+r2_L3_T.csv,s02f05,3635,E7,R_CENTER,giu_cho_K2_kiem,Đã xem camera liên kết vật; median lệch vì điểm trên mặt nhìn thấy/che khuất. Không tự dịch XY theo median; chưa có Gold-IoU để kết luận E7.
+r2_L3_T.csv,s02f05,3638,E7,R_CENTER,giu_cho_K2_kiem,Đã xem camera liên kết vật; median lệch vì điểm trên mặt nhìn thấy/che khuất. Không tự dịch XY theo median; chưa có Gold-IoU để kết luận E7.
+r2_L3_T.csv,s02f05,3639,E7,R_CENTER,giu_cho_K2_kiem,Đã xem camera liên kết vật; median lệch vì điểm trên mặt nhìn thấy/che khuất. Không tự dịch XY theo median; chưa có Gold-IoU để kết luận E7.
+r2_L3_T.csv,s02f05,3640,E7,R_CENTER,giu_cho_K2_kiem,Đã xem camera liên kết vật; median lệch vì điểm trên mặt nhìn thấy/che khuất. Không tự dịch XY theo median; chưa có Gold-IoU để kết luận E7.
+r2_L3_T.csv,s02f05,3641,E7,R_CENTER,giu_cho_K2_kiem,Đã xem camera liên kết vật; median lệch vì điểm trên mặt nhìn thấy/che khuất. Không tự dịch XY theo median; chưa có Gold-IoU để kết luận E7.
+r2_L3_T.csv,s02f05,3642,E7,R_CENTER,giu_cho_K2_kiem,Đã xem camera liên kết vật; median lệch vì điểm trên mặt nhìn thấy/che khuất. Không tự dịch XY theo median; chưa có Gold-IoU để kết luận E7.
+r2_L3_T.csv,s02f05,3743,E7,R_CENTER,giu_cho_K2_kiem,Đã xem camera liên kết vật; median lệch vì điểm trên mặt nhìn thấy/che khuất. Không tự dịch XY theo median; chưa có Gold-IoU để kết luận E7.
+r2_L3_T.csv,s02f28,3682,E7,R_CENTER,giu_cho_K2_kiem,Đã xem camera liên kết vật; median lệch vì điểm trên mặt nhìn thấy/che khuất. Không tự dịch XY theo median; chưa có Gold-IoU để kết luận E7.
+r2_L3_T.csv,s02f28,3683,E7,R_CENTER,giu_cho_K2_kiem,Đã xem camera liên kết vật; median lệch vì điểm trên mặt nhìn thấy/che khuất. Không tự dịch XY theo median; chưa có Gold-IoU để kết luận E7.
+r2_L3_T.csv,s02f28,3684,E7,R_CENTER,giu_cho_K2_kiem,Đã xem camera liên kết vật; median lệch vì điểm trên mặt nhìn thấy/che khuất. Không tự dịch XY theo median; chưa có Gold-IoU để kết luận E7.
+r2_L3_T.csv,s02f28,3685,E7,R_CENTER,giu_cho_K2_kiem,Đã xem camera liên kết vật; median lệch vì điểm trên mặt nhìn thấy/che khuất. Không tự dịch XY theo median; chưa có Gold-IoU để kết luận E7.
+r2_L3_T.csv,s02f28,3686,E7,R_CENTER,giu_cho_K2_kiem,Đã xem camera liên kết vật; median lệch vì điểm trên mặt nhìn thấy/che khuất. Không tự dịch XY theo median; chưa có Gold-IoU để kết luận E7.
+r2_L3_T.csv,s02f28,3687,E7,R_CENTER,giu_cho_K2_kiem,Đã xem camera liên kết vật; median lệch vì điểm trên mặt nhìn thấy/che khuất. Không tự dịch XY theo median; chưa có Gold-IoU để kết luận E7.
+r2_L3_T.csv,s02f28,3688,E7,R_CENTER,giu_cho_K2_kiem,Đã xem camera liên kết vật; median lệch vì điểm trên mặt nhìn thấy/che khuất. Không tự dịch XY theo median; chưa có Gold-IoU để kết luận E7.
+r2_L3_T.csv,s02f28,3694,E7,R_CENTER,giu_cho_K2_kiem,Đã xem camera liên kết vật; median lệch vì điểm trên mặt nhìn thấy/che khuất. Không tự dịch XY theo median; chưa có Gold-IoU để kết luận E7.
+r2_L3_T.csv,s02f28,3697,E7,R_CENTER,giu_cho_K2_kiem,Đã xem camera liên kết vật; median lệch vì điểm trên mặt nhìn thấy/che khuất. Không tự dịch XY theo median; chưa có Gold-IoU để kết luận E7.
+r2_L3_T.csv,s04f07,3719,E7,R_CENTER,giu_cho_K2_kiem,Đã xem camera liên kết vật; median lệch vì điểm trên mặt nhìn thấy/che khuất. Không tự dịch XY theo median; chưa có Gold-IoU để kết luận E7.
+r2_L3_T.csv,s04f07,3721,E7,R_CENTER,giu_cho_K2_kiem,Đã xem camera liên kết vật; median lệch vì điểm trên mặt nhìn thấy/che khuất. Không tự dịch XY theo median; chưa có Gold-IoU để kết luận E7.
+r2_L3_T.csv,s04f07,3723,E7,R_CENTER,giu_cho_K2_kiem,Đã xem camera liên kết vật; median lệch vì điểm trên mặt nhìn thấy/che khuất. Không tự dịch XY theo median; chưa có Gold-IoU để kết luận E7.
+r2_L3_T.csv,s04f07,3724,E7,R_CENTER,giu_cho_K2_kiem,Đã xem camera liên kết vật; median lệch vì điểm trên mặt nhìn thấy/che khuất. Không tự dịch XY theo median; chưa có Gold-IoU để kết luận E7.
+r2_L3_T.csv,s04f07,3725,E7,R_CENTER,giu_cho_K2_kiem,Đã xem camera liên kết vật; median lệch vì điểm trên mặt nhìn thấy/che khuất. Không tự dịch XY theo median; chưa có Gold-IoU để kết luận E7.
+r2_L3_T.csv,s04f07,3726,E7,R_CENTER,giu_cho_K2_kiem,Đã xem camera liên kết vật; median lệch vì điểm trên mặt nhìn thấy/che khuất. Không tự dịch XY theo median; chưa có Gold-IoU để kết luận E7.
+r2_L3_T.csv,s04f07,3727,E7,R_CENTER,giu_cho_K2_kiem,Đã xem camera liên kết vật; median lệch vì điểm trên mặt nhìn thấy/che khuất. Không tự dịch XY theo median; chưa có Gold-IoU để kết luận E7.
+r2_L3_T.csv,s04f07,3728,E2,R_DAY,cho_phan_xu_nen,"Đã xem camera và điểm cùng độ sâu; percentile nền quanh hộp không chứng nhận nền đúng làn. Giữ hộp, chuyển kiểm Side/Front/nền bị che; không coi cờ là lỗi đã chốt."
+r2_L3_T.csv,s04f07,3729,E7,R_CENTER,giu_cho_K2_kiem,Đã xem camera liên kết vật; median lệch vì điểm trên mặt nhìn thấy/che khuất. Không tự dịch XY theo median; chưa có Gold-IoU để kết luận E7.
+r2_L3_T.csv,s04f07,3731,E7,R_CENTER,giu_cho_K2_kiem,Đã xem camera liên kết vật; median lệch vì điểm trên mặt nhìn thấy/che khuất. Không tự dịch XY theo median; chưa có Gold-IoU để kết luận E7.
+r2_L3_T.csv,s04f07,3734,E7,R_CENTER,giu_cho_K2_kiem,Đã xem camera liên kết vật; median lệch vì điểm trên mặt nhìn thấy/che khuất. Không tự dịch XY theo median; chưa có Gold-IoU để kết luận E7.
+r2_L3_T.csv,s04f07,3735,E2,R_DAY,cho_phan_xu_nen,"Đã xem camera và điểm cùng độ sâu; percentile nền quanh hộp không chứng nhận nền đúng làn. Giữ hộp, chuyển kiểm Side/Front/nền bị che; không coi cờ là lỗi đã chốt."
+r2_L3_T.csv,s04f07,3735,E7,R_CENTER,giu_cho_K2_kiem,Đã xem camera liên kết vật; median lệch vì điểm trên mặt nhìn thấy/che khuất. Không tự dịch XY theo median; chưa có Gold-IoU để kết luận E7.
+r2_L3_T.csv,s04f07,3764,E7,R_CENTER,giu_cho_K2_kiem,Đã xem camera liên kết vật; median lệch vì điểm trên mặt nhìn thấy/che khuất. Không tự dịch XY theo median; chưa có Gold-IoU để kết luận E7.
+r2_L3_T.csv,s04f07,3765,E7,R_CENTER,giu_cho_K2_kiem,Đã xem camera liên kết vật; median lệch vì điểm trên mặt nhìn thấy/che khuất. Không tự dịch XY theo median; chưa có Gold-IoU để kết luận E7.
+r2_L3_T.csv,s04f50,3698,E7,R_CENTER,giu_cho_K2_kiem,Đã xem camera liên kết vật; median lệch vì điểm trên mặt nhìn thấy/che khuất. Không tự dịch XY theo median; chưa có Gold-IoU để kết luận E7.
+r2_L3_T.csv,s04f50,3699,E2,R_DAY,cho_phan_xu_nen,"Đã xem camera và điểm cùng độ sâu; percentile nền quanh hộp không chứng nhận nền đúng làn. Giữ hộp, chuyển kiểm Side/Front/nền bị che; không coi cờ là lỗi đã chốt."
+r2_L3_T.csv,s04f50,3700,E7,R_CENTER,giu_cho_K2_kiem,Đã xem camera liên kết vật; median lệch vì điểm trên mặt nhìn thấy/che khuất. Không tự dịch XY theo median; chưa có Gold-IoU để kết luận E7.
+r2_L3_T.csv,s04f50,3701,E7,R_CENTER,giu_cho_K2_kiem,Đã xem camera liên kết vật; median lệch vì điểm trên mặt nhìn thấy/che khuất. Không tự dịch XY theo median; chưa có Gold-IoU để kết luận E7.
+r2_L3_T.csv,s04f50,3702,E7,R_CENTER,giu_cho_K2_kiem,Đã xem camera liên kết vật; median lệch vì điểm trên mặt nhìn thấy/che khuất. Không tự dịch XY theo median; chưa có Gold-IoU để kết luận E7.
+r2_L3_T.csv,s04f50,3703,E7,R_CENTER,giu_cho_K2_kiem,Đã xem camera liên kết vật; median lệch vì điểm trên mặt nhìn thấy/che khuất. Không tự dịch XY theo median; chưa có Gold-IoU để kết luận E7.

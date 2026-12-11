@@ -71,3 +71,12 @@ Datumaro import làm tròn hình học và góc đến hai chữ số thập ph�
 Baseline đề xuất trước vòng 2 của Mạnh là **28 E6 đã xác nhận/127 hộp T = 2,20 E6 trên 10 hộp**, mục tiêu ≤1,10/10 hộp (giảm ít nhất 50%). Đây là baseline K1 đã ghi audit; cần cập nhật nếu K2 DUNG phát hiện thêm E6 trước khi khóa vòng 1. Không tính 26 ứng viên là lỗi xác nhận.
 
 [Danh sách đầu ra còn thiếu và người phụ trách](MANH-ban-giao.md).
+
+
+## Vòng 2 · T L5 và K1 L3 · 11/12/2026
+
+Theo lựa chọn của Mạnh, đã kiểm và xuất **CSV/gói import để đồng bộ sau**, không điều khiển cửa sổ khi người dùng làm task khác. L5 T 88→89 hộp (4 căn đáy/chiều cao và thêm van đỏ); L3 K1 92→93 hộp (3 đảo hướng, 1 căn đáy/chiều cao, thêm scooter trong 30 m). Có 87 hộp L3 trong 50 m và 6 hộp ngoài phạm vi giữ nguyên.
+
+Đã thêm 5 dòng audit K1 L3 và sửa lại hai dòng trạng thái audit L5 vòng 1 về `da_sua=co`, không đổi 139 dòng khác. ID mới 900001/900002 tạm offline, cột ID CVAT để trống. [Báo cáo đầy đủ](MANH-r2-review.md), [gói import và bảng nối ID](imports/README.md).
+
+Baseline chốt sau đủ K2 L5 vòng 1 là 42 E6/127 hộp T = 3,31/10 hộp, gồm 28 VINH và 14 DUNG. Giữ mục tiêu đã đặt ≤1,10/10 hộp; chưa có K1/K2 L5 vòng 2 nên chưa chốt cải thiện. Còn K2 L4 vòng 2 chờ VINH, đồng bộ hai gói lên đúng task tác giả, rồi QC5 khi có đủ bản cuối nhóm.

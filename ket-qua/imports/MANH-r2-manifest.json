@@ -1,0 +1,61 @@
+{
+  "review_mode": "offline_user_authorized",
+  "synced_to_cvat": false,
+  "input_commit": "3c9b2d4",
+  "temporary_new_ids": {
+    "900001": "r2_L5_T/s05f05 Car",
+    "900002": "r2_L3_K1/s04f50 Cyclist"
+  },
+  "snapshots": {
+    "r2_L5_T": {
+      "input": "r1_L5_K2.csv",
+      "input_sha256": "942540522b58097b2fb951a9297febe74953497090f382903da1bf90ff2ddf4a",
+      "input_worktree_sha256": "942540522b58097b2fb951a9297febe74953497090f382903da1bf90ff2ddf4a",
+      "sha256": "3f3f6335e9e59f49a8519523b4c20bc05e8d1058a0b4d7f46657a31345b1869e",
+      "rows": 89,
+      "in_range": 89,
+      "classes": {
+        "Car": 71,
+        "Truck": 3,
+        "Cyclist": 6,
+        "Pedestrian": 7,
+        "Bus": 2
+      },
+      "frame_counts": {
+        "s01f30": 8,
+        "s03f18": 24,
+        "s04f08": 18,
+        "s05f05": 19,
+        "s05f29": 12,
+        "s05f38": 8
+      },
+      "import_zip": "r2_L5_T-Datumaro3D.zip",
+      "zip_sha256": "9a82da53ca3ecaa9369a888427580aeaff67e3eead1410c801e3d3a9c5b99936"
+    },
+    "r2_L3_K1": {
+      "input": "r2_L3_T.csv",
+      "input_sha256": "a468225c64d56ec4874a3f44c4b0fa84908f1bf5783484bd06288ca53c1f25df",
+      "input_worktree_sha256": "a468225c64d56ec4874a3f44c4b0fa84908f1bf5783484bd06288ca53c1f25df",
+      "sha256": "deedc46b469b86411aa69a764d12504629844988e9e3826bc089cfec30738090",
+      "rows": 93,
+      "in_range": 87,
+      "classes": {
+        "Car": 71,
+        "Bus": 3,
+        "Pedestrian": 6,
+        "Cyclist": 11,
+        "Truck": 2
+      },
+      "frame_counts": {
+        "s01f22": 17,
+        "s01f25": 26,
+        "s02f05": 15,
+        "s02f28": 9,
+        "s04f07": 17,
+        "s04f50": 9
+      },
+      "import_zip": "r2_L3_K1-Datumaro3D.zip",
+      "zip_sha256": "a8935113dd5ae9b24cbf94e27158e353cc5c0cf0a841a888dc3e03712feb1cb3"
+    }
+  }
+}

@@ -1,0 +1,120 @@
+{
+  "manifest": {
+    "review_mode": "offline_user_authorized",
+    "synced_to_cvat": false,
+    "input_commit": "3c9b2d4",
+    "temporary_new_ids": {
+      "900001": "r2_L5_T/s05f05 Car",
+      "900002": "r2_L3_K1/s04f50 Cyclist"
+    },
+    "snapshots": {
+      "r2_L5_T": {
+        "input": "r1_L5_K2.csv",
+        "input_sha256": "942540522b58097b2fb951a9297febe74953497090f382903da1bf90ff2ddf4a",
+        "input_worktree_sha256": "942540522b58097b2fb951a9297febe74953497090f382903da1bf90ff2ddf4a",
+        "sha256": "3f3f6335e9e59f49a8519523b4c20bc05e8d1058a0b4d7f46657a31345b1869e",
+        "rows": 89,
+        "in_range": 89,
+        "classes": {
+          "Car": 71,
+          "Truck": 3,
+          "Cyclist": 6,
+          "Pedestrian": 7,
+          "Bus": 2
+        },
+        "frame_counts": {
+          "s01f30": 8,
+          "s03f18": 24,
+          "s04f08": 18,
+          "s05f05": 19,
+          "s05f29": 12,
+          "s05f38": 8
+        },
+        "import_zip": "r2_L5_T-Datumaro3D.zip",
+        "zip_sha256": "9a82da53ca3ecaa9369a888427580aeaff67e3eead1410c801e3d3a9c5b99936"
+      },
+      "r2_L3_K1": {
+        "input": "r2_L3_T.csv",
+        "input_sha256": "a468225c64d56ec4874a3f44c4b0fa84908f1bf5783484bd06288ca53c1f25df",
+        "input_worktree_sha256": "a468225c64d56ec4874a3f44c4b0fa84908f1bf5783484bd06288ca53c1f25df",
+        "sha256": "deedc46b469b86411aa69a764d12504629844988e9e3826bc089cfec30738090",
+        "rows": 93,
+        "in_range": 87,
+        "classes": {
+          "Car": 71,
+          "Bus": 3,
+          "Pedestrian": 6,
+          "Cyclist": 11,
+          "Truck": 2
+        },
+        "frame_counts": {
+          "s01f22": 17,
+          "s01f25": 26,
+          "s02f05": 15,
+          "s02f28": 9,
+          "s04f07": 17,
+          "s04f50": 9
+        },
+        "import_zip": "r2_L3_K1-Datumaro3D.zip",
+        "zip_sha256": "a8935113dd5ae9b24cbf94e27158e353cc5c0cf0a841a888dc3e03712feb1cb3"
+      }
+    }
+  },
+  "flags": {
+    "r2_L5_T": {
+      "before_flags": 90,
+      "after_flags": 87,
+      "by_rule_before": {
+        "R_DAY": 15,
+        "R_CENTER": 72,
+        "R_AXIS": 3
+      },
+      "by_rule_after": {
+        "R_DAY": 11,
+        "R_CENTER": 73,
+        "R_AXIS": 3
+      }
+    },
+    "r2_L3_K1": {
+      "before_flags": 68,
+      "after_flags": 67,
+      "by_rule_before": {
+        "R_CENTER": 61,
+        "R_AXIS": 1,
+        "R_DAY": 6
+      },
+      "by_rule_after": {
+        "R_CENTER": 61,
+        "R_AXIS": 1,
+        "R_DAY": 5
+      }
+    }
+  },
+  "audit_r2_rows": 5,
+  "author_changes": 5,
+  "reviewer_changes": 5,
+  "scope": "12 VF frames, 84 camera overview images, 174 in-range source boxes; six out-of-range L3 boxes preserved; AI-assisted offline review, not CVAT sync or QC5",
+  "scoped_K1_L3_script_evaluation": {
+    "input": "r2_L3_T.csv",
+    "audit_comparable": 4,
+    "flags": 68,
+    "matches": 1,
+    "matched_errors": [
+      [
+        "s04f50",
+        "3699",
+        "E2"
+      ]
+    ],
+    "recall": 0.25,
+    "precision_lower_bound": 0.014705882352941176,
+    "E5_outside_box_sample": 1,
+    "not_full_group_round2_evaluation": true
+  },
+  "validation": {
+    "unit_tests": "18/18 PASS with PYTHONUTF8=1",
+    "data_contract": "PASS: exact snapshot edits, all six out-of-range L3 source rows preserved, exactly two audit repairs, five round2 audit rows, CSV/ZIP equality and SHA256",
+    "round1_checkpoint": "PASS structure",
+    "submit_checkpoint": "FAIL: nine round2 snapshots missing; QC5/Gold not completed"
+  }
+}

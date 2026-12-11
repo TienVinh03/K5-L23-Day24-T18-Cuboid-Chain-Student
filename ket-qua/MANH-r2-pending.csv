@@ -1,0 +1,18 @@
+snapshot,frame,source_id,ma_loi_can_kiem,status,ghi_chu
+r2_L5_T,s03f18,8644,E8,cho_quy_tac_occluded,"Người bị che một phần; giữ thuộc tính đầu vào và chờ phân xử R-T18-01, không suy từ số điểm."
+r2_L5_T,s05f05,8686,E6,cho_xac_minh_do_sau,"94 điểm thành một mặt ở x12.1..13.6,y10.1..10.5; cam05 chiếu lên bụi đỏ cạnh Buick, cam09 bị xe gần che. Chưa đủ xác nhận nền/vật; không xóa."
+r2_L5_T,s05f05,8696,E2/E6,cho_xac_minh_vat_va_nen,"Điểm trên cao trong hộp phía sau Buick, 198 điểm; cam09 một phần trên nóc xe gần. Không tự hạ theo percentile hoặc xóa chỉ từ camera bị che."
+r2_L5_T,s05f05,8702,E6,cho_xac_minh_vat,"17 điểm nằm phía sau xe gần, chưa đủ bằng chứng hộp ma."
+r2_L5_T,s05f05,900001,E3/E4,cho_K1_kiem_chieu_dai,Van đỏ mới đã fit theo mặt sau/cạnh bên; phần đầu ít điểm. K1 DUNG kiểm chiều dài 4.40 m và xác minh chở khách/chở hàng để chốt Car/Truck; không suy chức năng từ màu sơn.
+r2_L5_T,s05f29,8719,E4,cho_phan_xu_cong_nang,Van trắng bị cây che; cần rõ chở hàng/chở người trước khi đổi Car/Truck/Bus.
+r2_L5_T,s05f38,16270,E4,cho_phan_xu_cong_nang,"Van xanh cao khoảng 2.24 m, chỉ rõ phần đuôi; chưa đủ bố trí ghế/cửa để chốt Car/Bus/Truck từ kích thước. Giữ Car của K2."
+r2_L5_T,s05f38,8741,pham_vi_ego,cho_Coach_nhom,"Hộp ego kế thừa; ĐX-01 yêu cầu kiểm vật thật, không mặc định cho phép loại mọi ego."
+r2_L5_T,s05f38,8730,E2,giu_Car_kiem_nen,Cam06 và điểm đúng độ sâu cho thấy thân/roof sedan sau bụi đỏ. Không xóa vì bị che; chưa xác minh nền sát footprint để chỉnh đáy.
+r2_L3_K1,s01f22,3745,E8,cho_quy_tac_occluded,"Pedestrian thật sau bụi cây, cam08/cam09 và điểm liên kết thân người. Che khuất cần phân xử R-T18-01; không xóa hộp vì trùng bụi trên ảnh."
+r2_L3_K1,s01f22,3746,E8,cho_quy_tac_occluded,"Giữ hình học NAM đã sửa ở T; người bị xe gần che, chờ quy tắc thuộc tính che khuất."
+r2_L3_K1,s01f25,3676,E6/E2,cho_xac_minh_vat_va_nen,24 điểm hộp xa chiếu sau người/scooter và xe gần; chưa có liên kết vật/nền đủ chắc. Không đổi nhãn theo cờ R_DAY.
+r2_L3_K1,s01f25,3677,E4,cho_K2_kiem_tu_the,Người và xe đạp ở xa; cần xác minh đang ngồi/lái hay dắt để chốt Cyclist/Pedestrian.
+r2_L3_K1,s02f05,3642,E6,cho_K2_kiem_do_sau,"Car xa chiếu qua lan can/cây; cần kiểm cụm đúng độ sâu, không xóa từ hình chiếu 2D."
+r2_L3_K1,s02f05,3762,E6,cho_K2_kiem_do_sau,"43 điểm, camera06 có cột che phía trước. Chưa phân biệt vật phía sau với cột ở độ sâu khác."
+r2_L3_K1,s02f28,,E5,khong_chot_E5_trong_50m,"Scooter xa bên phải SUV 3688: cụm ứng viên theo ROI khoảng 58–59 m, khác các điểm SUV gần khoảng 44 m. Chưa thêm hộp để đếm E5 trong phạm vi 50 m."
+r2_L3_K1,s04f07,3740,E6,cho_K2_kiem_do_sau,"Hộp phía sau SUV gần, hình chiếu qua thân SUV/hàng rào; chưa đủ bằng chứng xóa."

@@ -1,6 +1,6 @@
 # Báo cáo thành viên v0 · T18
 
-Cập nhật 11/12/2026 từ **90 dòng audit vòng 1**: 65 chính, 25 nặng; 31 nguồn T, 59 nguồn PL. Có 18/20 snapshot vòng 1, thiếu L1 K2 và L5 K2. Số liệu là phạm vi nhật ký đã ghi, gồm các lượt kiểm có AI hỗ trợ và bản sửa offline; chưa thay nghiệm thu độc lập trên CVAT.
+Bảng tổng hợp dưới đây là mốc **90 dòng audit vòng 1** trước khi nhận thêm NAM/DUNG; audit hiện 141 dòng. Riêng baseline Mạnh đã chốt lại sau K2 ở bảng hành động. Mốc 90 dòng gồm: 65 chính, 25 nặng; 31 nguồn T, 59 nguồn PL. Ở mốc lịch sử này có 18/20 snapshot vòng 1; hiện đã nhận đủ 20/20. Số liệu là phạm vi nhật ký đã ghi, gồm các lượt kiểm có AI hỗ trợ và bản sửa offline; chưa thay nghiệm thu độc lập trên CVAT.
 
 ## Mã lỗi theo tác giả
 
@@ -36,10 +36,10 @@ Cập nhật 11/12/2026 từ **90 dòng audit vòng 1**: 65 chính, 25 nặng; 3
 | DUNG | L2: 10 E2 (7 PL, 3 T), 2 E3, 1 E4; 95 hộp/6 frame | Kiểm Side/Front từng hộp với nền cục bộ | E2 còn tồn sau T ≤5 ca/6 frame, từ baseline 10; xem DUNG-cai-thien.md |
 | NAM | 13 E5 nguồn T trên L3 | Quét camera từng frame và đối chiếu hộp còn thiếu | **Đã chốt trước vòng 2:** E5 nguồn T ≤6 ca trên cùng 6 frame L3 ở vòng 2 (baseline 13) |
 | KHOI | K2 phát hiện 3 ca E3/E4/E6 còn lại sau K1 L3 | Kiểm kích thước, lớp và nền trên từng hộp trước chuyền | Còn tồn sau K1 ≤1 ca trên cùng L3, đối chiếu vai đổi ở vòng 2 |
-| MANH | 6 ca phát hiện trong hai lượt kiểm, L5 chưa có audit K1/K2 | Kiểm cây, lan can, ego và ghi đủ các cờ được giữ | Chờ baseline lỗi E6 L5 từ người kiểm, dự kiến giảm 50% khi baseline >0 |
+| MANH | Sau đủ K2 vòng 1: 42 E6/127 hộp T L5 = 3,31/10 hộp (28 VINH + 14 DUNG) | Kiểm cây, rào và liên kết đúng độ sâu bằng camera trước lưu | Giữ mục tiêu đã đặt ≤1,10 E6/10 hộp; chờ K1/K2 L5 vòng 2 xác nhận kết quả |
 
 Mục tiêu của người khác vẫn là đề xuất trừ khi có xác nhận riêng. Không dùng các ứng viên chưa phân xử làm baseline lỗi xác nhận. Khi đổi K1/K2 phải tách vai, định nghĩa và mẫu số trước khi tính mức đạt.
 
 ## Đề xuất guideline
 
-Bốn đề xuất trong `cr_form.csv` đều chờ duyệt. Audit hiện có E6=42, E1=16, E4=4, E2=10 làm căn cứ thảo luận về vật thật, hướng, lớp và đáy. Chưa ghi duyệt của Coach. Riêng L5 đã áp dụng 35 thao tác thật lên CVAT, gồm sửa hai lỗi xác nhận còn mở, có bảng nối ID; [báo cáo tiếp nhận](MANH-L5-sync-r1.md).
+Bốn đề xuất trong `cr_form.csv` đã được Coach duyệt theo xác nhận DUNG ngày 11/12; các số căn cứ sau đây giữ mốc 90 dòng lịch sử. Audit hiện có E6=42, E1=16, E4=4, E2=10 làm căn cứ thảo luận về vật thật, hướng, lớp và đáy. Xem cập nhật duyệt trong guideline_v1.md. Riêng L5 đã áp dụng 35 thao tác thật lên CVAT, gồm sửa hai lỗi xác nhận còn mở, có bảng nối ID; [báo cáo tiếp nhận](MANH-L5-sync-r1.md).
