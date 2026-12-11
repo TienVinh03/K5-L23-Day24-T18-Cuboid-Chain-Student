@@ -19,7 +19,7 @@
 
 ## Bắt đầu ở đây
 
-**Nhóm T18:** xem [tiến độ và việc cần nhận tiếp](ket-qua/TEAM.md) · [K2 L4: Mạnh đã ký nhận, 76 hộp offline](ket-qua/MANH-L4-r2-K2.md). Cập nhật 11/12/2026: có 20/20 snapshot vòng 1 và 13/15 snapshot vòng 2; các bản xuất và ca cần phân xử vẫn chờ kiểm độc lập trước nghiệm thu.
+**Nhóm T18:** xem [tiến độ và việc cần nhận tiếp](ket-qua/TEAM.md) · [K2 L4: Mạnh đã ký nhận ứng viên v2, 76 hộp offline](ket-qua/MANH-L4-r2-K2.md). Cập nhật 11/12/2026: có 20/20 snapshot vòng 1 và 13/15 snapshot vòng 2; các bản xuất và ca cần phân xử vẫn chờ kiểm độc lập trước nghiệm thu.
 
 Sau khi clone, mở các tệp HTML bằng trình duyệt từ thư mục `docs/` trên máy. Ví dụ, mở `docs/lab/nhap-mon-day-24.html` để làm bài cá nhân hoặc `docs/qc5.html` để tính quyết định QC5.
 
