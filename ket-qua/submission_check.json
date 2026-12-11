@@ -183,7 +183,7 @@
     }
   ],
   "audit_r1_rows": 139,
-  "audit_r2_rows": 29,
+  "audit_r2_rows": 30,
   "retractions_preserved": 2,
   "script_eval_snapshots_each_round": 10,
   "tool_unittests": {

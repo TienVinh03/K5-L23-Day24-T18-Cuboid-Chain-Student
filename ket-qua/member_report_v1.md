@@ -1,6 +1,6 @@
 # Báo cáo thành viên v1 · T18
 
-Cập nhật 11/12/2026. Đủ 35/35 snapshot, audit hoạt động vòng 1=139 dòng và vòng 2=29 dòng. [Đính chính hai E6](audit_retractions.csv) rút 8685/8711; baseline MANH cập nhật từ 42 xuống 40, giữ nguyên mục tiêu ≤1,10/10 đã đặt, không nới đích sau khi thấy kết quả. Số lỗi là số đã xác minh theo nhật ký, không thay Gold hoặc chứng minh mọi vùng đều đã kiểm.
+Cập nhật 11/12/2026. Đủ 35/35 snapshot, audit hoạt động vòng 1=139 dòng và vòng 2=30 dòng. [Đính chính hai E6](audit_retractions.csv) rút 8685/8711; baseline MANH cập nhật từ 42 xuống 40, giữ nguyên mục tiêu ≤1,10/10 đã đặt, không nới đích sau khi thấy kết quả. Số lỗi là số đã xác minh theo nhật ký, không thay Gold hoặc chứng minh mọi vùng đều đã kiểm.
 
 | Người | Baseline và đích đã lưu | Số vòng 2 hiện có | Cơ sở / hạn chế | Mức đạt dùng tạm |
 | --- | --- | --- | --- | --- |

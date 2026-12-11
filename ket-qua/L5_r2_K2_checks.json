@@ -125,9 +125,18 @@
   "pending_restore_8690": false,
   "final_snapshot": "ket-qua/snapshots/r2_L5_K2.csv",
   "final_snapshot_sha256_utf8_lf": "91b5ed82cf2f58f9c3d47a015491661f0d105fb85c93c0bf27ce7471d374c8bd",
-  "audit_total_round2": 29,
+  "audit_total_round2": 30,
   "historical_E6_retractions_applied": 2,
   "snapshot_lock_commit": "1e2a0757b7fc8ed403594ae1711359329e18b775",
   "QC5_inputs_frozen": true,
-  "QC5_decision": "Hold"
+  "QC5_decision": "Hold",
+  "concurrent_K1_8664_after_snapshot_freeze": {
+    "upstream_commit": "0316f7bf74cc76d2740746aedff271748d8507c8",
+    "upstream_z": -1.308363636363637,
+    "upstream_h": 1.7378181818181795,
+    "K2_z": -1.3338713866126648,
+    "K2_h": 1.8477427732253269,
+    "disposition": "Preserve frozen K2 geometry; current upstream K1/Audit merged for history and metrics, not auto-overwrite user saved K2."
+  },
+  "latest_K1_sha256_after_team_merge": "7f3bd95ce7ba063fe3ff23ef37a33c94cbd5df50b3ed362c72b1c8bd001752d2"
 }

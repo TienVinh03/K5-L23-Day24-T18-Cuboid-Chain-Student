@@ -19,3 +19,7 @@ Ngày 11/12/2026. VINH đã rà/sửa và Save trên task45/job45. AI hỗ trợ
 - **16266:** có hình dạng pickup/Truck và điểm cabin/thùng; đáy K2 khoảng−1,893 m, có điểm thấp gần−1,9 m. Nâng theo K1 mới làm đáy lên khoảng−1,589 m, có nguy cơ cắt các điểm thấp của xe. Giữ nhãn VINH; không coi nền−1,59 m từ heuristic là ground truth. Chưa chốt sai số đáy thật vì bánh bị cây che.
 
 Hai quan sát hỗ trợ quyết định không trộn nhãn theo commit mới hơn; chưa đóng E2 bằng phép đo nền chắc chắn và chưa ghi hai ca là cờ nhầm đã xác minh toàn bộ.
+
+## Cập nhật nhóm trong lúc tổng hợp
+
+Đã ghép commit0316f7b của DUNG: K1 nguồn8664 sửa z/h; DUNG xác nhận giữ8665. K2 của VINH đã có hình học8664 riêng (z−1,333871; h1,847743), không bị chép đè. Snapshot khóa1e2a075 giữ nguyên. Audit mới8664 được giữ nguyên nguồn/lượt, nâng tổng audit vòng2 lên30 và đo lại script trên K1 cập nhật. Số hiện hành:9/25 recall,9/697 precision tối thiểu. DUNG chưa ký mẫu QC5 L1; không ghi như đã kiểm thay.

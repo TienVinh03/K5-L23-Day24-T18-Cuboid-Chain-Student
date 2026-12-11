@@ -14,3 +14,4 @@ s05f05,8745,E1,heuristic_candidate_only,R_AXIS còn cờ; đối chiếu camera/
 s05f29,7040,E2,heuristic_candidate_only,R_DAY còn cờ; đối chiếu camera/Top/Side/Front. Cờ không tự chứng minh lỗi hoặc cho phép dịch hộp theo ground/PCA.
 s05f29,8719,E2,heuristic_candidate_only,R_DAY còn cờ; đối chiếu camera/Top/Side/Front. Cờ không tự chứng minh lỗi hoặc cho phép dịch hộp theo ground/PCA.
 s05f38,8730,E2,heuristic_candidate_only,R_DAY còn cờ; đối chiếu camera/Top/Side/Front. Cờ không tự chứng minh lỗi hoặc cho phép dịch hộp theo ground/PCA.
+s04f08,8664,E2/upstream,concurrent_K1_revision,"DUNG sửa K1 sau mốc khóa K2; giữ hình học K2 VINH đã Save, không tự ghi đè. 8665 được DUNG xác nhận giữ, không coi xác nhận đó là phép đo Gold hoặc thay việc đối chiếu nền theo view."

@@ -1,6 +1,6 @@
 # Báo cáo script · T18 · Hai vòng
 
-Đo lại ngày 11/12/2026 bằng `checks.py`, đủ **10/10 đầu vào T/K1 mỗi vòng**. Audit hoạt động: vòng 1 **139 dòng** sau rút 2 nhận định E6, vòng 2 **29 dòng**. [Lịch sử đính chính](audit_retractions.csv) giữ nguyên nội dung hai dòng cũ; snapshot r0/r1 không sửa. Kết quả: [vòng 1](script_eval_r1.json), [vòng 2](script_eval_r2.json), [cờ vòng 1](flags_eval_r1.csv), [cờ vòng 2](flags_eval_r2.csv).
+Đo lại ngày 11/12/2026 bằng `checks.py`, đủ **10/10 đầu vào T/K1 mỗi vòng**. Audit hoạt động: vòng 1 **139 dòng** sau rút 2 nhận định E6, vòng 2 **30 dòng**. [Lịch sử đính chính](audit_retractions.csv) giữ nguyên nội dung hai dòng cũ; snapshot r0/r1 không sửa. Kết quả: [vòng 1](script_eval_r1.json), [vòng 2](script_eval_r2.json), [cờ vòng 1](flags_eval_r1.csv), [cờ vòng 2](flags_eval_r2.csv).
 
 ## Sáu luật
 
@@ -18,11 +18,11 @@
 | Vòng | T/K1 đã chạy | Recall | Precision tối thiểu | Audit ngoài mẫu hộp |
 | --- | --- | --- | --- | --- |
 | 1 | 10/10 | 30/115 = 26.09% | 30/860 = 3.49% | {'E5': 23} |
-| 2 | 10/10 | 8/24 = 33.33% | 8/698 = 1.15% | {'E5': 5} |
+| 2 | 10/10 | 9/25 = 36.00% | 9/697 = 1.29% | {'E5': 5} |
 
 | Luật | Khớp/cờ vòng 1 | Khớp/cờ vòng 2 |
 | --- | --- | --- |
-| R_DAY | 21/134 = 15.67% | 8/32 = 25.00% |
+| R_DAY | 21/134 = 15.67% | 9/31 = 29.03% |
 | R_SIZE | 6/15 = 40.00% | 0/2 = 0.00% |
 | R_PTS | null (mẫu số 0) | null (mẫu số 0) |
 | R_OVERLAP | null (mẫu số 0) | null (mẫu số 0) |
@@ -31,7 +31,7 @@
 
 Recall dùng lỗi có ID khớp phiên bản đầu vào trước sửa, đếm duy nhất theo snapshot/frame/ID/mã. Không chạy K2 để đo lỗi đã sửa. E5 không có hộp báo ngoài mẫu số recall; `null` khi mẫu số bằng 0. Precision là cận dưới theo audit; cờ chưa khớp audit chưa được coi đồng loạt là báo nhầm. Vòng 2 có ít lỗi và phân bố khác, không suy chênh recall thành hiệu quả nhân quả của script.
 
-Luật có precision tối thiểu cao nhất vòng 1 là R_SIZE 6/15=40%; vòng 2 là R_DAY 8/32=25%. R_PTS không bắt E6 có nhiều điểm trên cây/rào, R_AXIS không bắt quay ngược 180°. Vì vậy phải kiểm camera và quét E5 ngoài hộp.
+Luật có precision tối thiểu cao nhất vòng 1 là R_SIZE 6/15=40%; vòng 2 là R_DAY 9/31=29,03%. R_PTS không bắt E6 có nhiều điểm trên cây/rào, R_AXIS không bắt quay ngược 180°. Vì vậy phải kiểm camera và quét E5 ngoài hộp.
 
 ## Ví dụ và cổng QC
 

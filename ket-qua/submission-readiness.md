@@ -5,8 +5,8 @@ Ngày 11/12/2026. **Đủ cấu trúc hồ sơ để bàn giao bản Hold; chưa
 | Yêu cầu | Bằng chứng | Trạng thái |
 | --- | --- | --- |
 | Hai vòng snapshot và lịch | 35/35; đủ5 K2; schedule/schedule_r2 | Đủ tệp |
-| Audit và guideline | 139/29 dòng;2 kết luận rút có lưu gốc;4 CR duyệt | Đã đối soát theo bằng chứng hiện có |
-| Script ≥6 luật, số đo hai vòng | 10/10 T/K1 mỗi vòng; recall30/115 và8/24 | Đã đo |
+| Audit và guideline | 139/30 dòng;2 kết luận rút có lưu gốc;4 CR duyệt | Đã đối soát theo bằng chứng hiện có |
+| Script ≥6 luật, số đo hai vòng | 10/10 T/K1 mỗi vòng; recall30/115 và9/25 | Đã đo |
 | Cải thiện thành viên | Báo cáo đủ5 người;1,40/7 được chứng minh theo hồ sơ, phần còn thiếu ghi0 | Chưa chốt điểm Coach |
 | QC5 | 60 hộp được rà AI,5frame;32hộp và2ca quét chờ | Hold; cần QA/phân xử |
 | Frame khó Coach | Lead xác nhận chưa cấp;0/6 hộp hạn ngạch | Chờ Coach |

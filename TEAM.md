@@ -7,7 +7,7 @@
 - Lead: Vũ Tiến Vinh.
 - SEED: `T18` (lead cung cấp; giữ nguyên dạng chuỗi).
 - Dữ liệu: dùng bản Data-VF đã giải nén từ Day 13, đã đối chiếu đủ 2.405 tệp khớp kích thước và CRC32 với ZIP trong Downloads; đã chép vào `data/Data-VF/`. ZIP vẫn có mật khẩu, không cần giải mã để dùng bản dữ liệu khớp này.
-- Trạng thái hiện hành: **35/35 snapshot** (20 vòng1,15 vòng2), audit hoạt động **139/29 dòng**, 4/4 đề xuất duyệt. Đủ5 K2 khóa tại `1e2a075`; QC rà AI60 hộp/5frame, còn32 hộp/2ca quét chờ; **Hold**, chưa ký QA/Gold. Xem [quyết định](ket-qua/decision.md), [hồ sơ nộp](ket-qua/submission-readiness.md).
+- Trạng thái hiện hành: **35/35 snapshot** (20 vòng1,15 vòng2), audit hoạt động **139/30 dòng**, 4/4 đề xuất duyệt. Đủ5 K2 khóa tại `1e2a075`; QC rà AI60 hộp/5frame, còn32 hộp/2ca quét chờ; **Hold**, chưa ký QA/Gold. Xem [quyết định](ket-qua/decision.md), [hồ sơ nộp](ket-qua/submission-readiness.md).
 - Môi trường máy Vinh: CVAT và SDK cùng phiên bản `2.74.1`; theo lead, Coach cho phép dùng bản này thay yêu cầu tối thiểu 2.83 trong tài liệu gốc. Dùng Python trong `.venv/` cho công cụ Day 24; PointPillars dùng môi trường Day 14 đã kiểm tra.
 - Căn cứ: `README.md`, `docs/lab-day24.html`, `RULES.md`, `RUBRIC.md`, `SUBMISSION.md` và `scripts/session.py`.
 
@@ -25,7 +25,7 @@
 
 **Mạnh đã tiếp nhận L5:** đã pull commit `6f9c701`, áp dụng 28 xóa + 5 đảo hướng, thêm scooter `8879` ở `s03f18`, đổi/căn Truck nguồn `8673` ở `s04f08`, lưu CVAT và đối chiếu đủ 100 Shape. [61 dòng phản hồi](ket-qua/MANH-L5-feedback-r1.csv) gồm 35 thao tác đã lưu và 26 ca nghi vấn tại mốc bàn giao K1. Người kiểm theo lịch vẫn là VINH, người thao tác là MANH. [Bảng nối ID nguồn → CVAT](ket-qua/L5_K1_id_map.csv). R0/T giữ nguyên; sau đó DUNG đã bàn giao K2 vòng 1 gồm 88 hộp, xem [DUNG-L5-K2-review.md](ket-qua/DUNG-L5-K2-review.md). MANH đã tiếp nhận làm T vòng 2 offline, xem [báo cáo mới](ket-qua/MANH-r2-review.md).
 
-Audit hoạt động hiện139 dòng vòng1 và29 dòng vòng2; hai E6 được rút có lưu lịch sử. Đã đủ35 snapshot, trong đó K2 L3 của KHOI và K2 L5 của VINH đã có. Các đoạn mô tả kiểm offline phía trên giữ lịch sử, không thay quyết định Hold hiện hành.
+Audit hoạt động hiện139 dòng vòng1 và30 dòng vòng2; hai E6 được rút có lưu lịch sử. Đã đủ35 snapshot, trong đó K2 L3 của KHOI và K2 L5 của VINH đã có. Các đoạn mô tả kiểm offline phía trên giữ lịch sử, không thay quyết định Hold hiện hành.
 
 ## Thành viên và trách nhiệm
 
